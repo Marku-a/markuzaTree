@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ספרון משפחת מרקוזה</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Assistant:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: quiet and respectful, a family heirloom
+   IDEA: a small bound booklet lying on a desk, pages turned one at a time, right to left
+   PICTURE: the cover is Yitzchak Meir's passport photo; inside, the actual records and a drawn family tree
+   COLOUR: deep iron-gall blue cover and desk, white paper, dark ink; amber only for hypotheses
+   TYPE: Frank Ruhl Libre for titles, Assistant for text
+   LAYOUT: one sheet per screen, swipe or arrows to turn; long pages scroll inside the sheet */
+:root{color-scheme:light dark;--desk:light-dark(#243447,#0f1620);--paper:light-dark(#ffffff,#1c1f24);--ink:light-dark(#1b1d21,#e9e6df);--mute:light-dark(#5a5e66,#a5a8ad);--rule:light-dark(#dcdcd8,#34383f);--blue:light-dark(#1f4e86,#8db6ea);--blue-t:light-dark(#e9f0f8,#1d2a3a);--amber:light-dark(#a8670c,#e7a94b);--amber-t:light-dark(#fbf2e3,#2e2618);--cover:light-dark(#1e3a5f,#152a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{display:flex;flex-direction:column;height:100vh;height:100dvh;padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--desk);color:var(--ink);font:17px/1.65 Assistant,"Segoe UI",Arial,sans-serif;overflow:hidden}
+h1,h2,h3{font-family:"Frank Ruhl Libre",Georgia,serif;line-height:1.1;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4.4vw,44px);font-weight:700;margin-bottom:14px}
+h3{font-size:22px;font-weight:700;margin:26px 0 8px}
+p{margin:0 0 12px}
+a{color:var(--blue)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+.book{display:flex;flex:1 1 auto;min-height:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none}
+.book::-webkit-scrollbar{display:none}
+.page{flex:0 0 100%;scroll-snap-align:start;scroll-snap-stop:always;display:grid;place-items:center;padding:18px 14px 6px}
+.sheet{position:relative;width:min(880px,100%);height:100%;overflow-y:auto;background:var(--paper);border-radius:3px 3px 3px 3px;box-shadow:0 14px 40px rgba(0,0,0,.35);padding:clamp(26px,5vw,60px) clamp(20px,5.5vw,64px) 28px;background-image:linear-gradient(to left,rgba(0,0,0,.13),rgba(0,0,0,0) 34px)}
+.run{font-size:13px;color:var(--mute);border-bottom:1px solid var(--rule);padding-bottom:8px;margin-bottom:26px;display:flex;justify-content:space-between;gap:12px}
+.folio{margin-top:30px;text-align:center;font:500 14px "Frank Ruhl Libre",serif;color:var(--mute)}
+.lead{font-size:19px;line-height:1.6;margin-bottom:18px}
+.bar{flex:none;min-height:62px;padding-bottom:calc(env(safe-area-inset-bottom,0px) + 6px)!important;padding-top:6px!important;display:flex;align-items:center;justify-content:center;gap:14px;color:#e8edf3;padding:0 12px}
+.bar button{min-height:44px;min-width:44px;padding:0 18px;border-radius:22px;border:1px solid rgba(255,255,255,.35);background:transparent;color:#fff;font:600 16px Assistant,sans-serif;cursor:pointer}
+.bar button:hover{background:rgba(255,255,255,.12)}
+.bar button:focus-visible,.toc button:focus-visible,figure img:focus-visible{outline:3px solid #9cc3f5;outline-offset:2px}
+.bar button:disabled{opacity:.35;cursor:default}
+.count{font:500 16px "Frank Ruhl Libre",serif;min-width:110px;text-align:center;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-size:15.5px;margin:6px 0 16px}
+th{text-align:start;font-weight:700;border-bottom:2px solid var(--ink);padding:7px 8px}
+td{border-bottom:1px solid var(--rule);padding:8px;vertical-align:top}
+.scroll{overflow-x:auto}
+.nw{white-space:nowrap}
+.tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:10px;white-space:nowrap;vertical-align:1px}
+.tag.p{background:var(--blue-t);color:var(--blue)}
+.tag.s{background:var(--blue-t);color:var(--blue);border:1px dashed var(--blue)}
+.tag.h{background:var(--amber-t);color:var(--amber);border:1px dashed var(--amber)}
+figure{margin:18px 0 22px}
+figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:#fff;cursor:zoom-in}
+figcaption{font-size:14.5px;color:var(--mute);margin-top:8px;line-height:1.5}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:18px}
+.note{border-inline-start:3px solid var(--amber);background:var(--amber-t);padding:10px 14px;margin:14px 0;font-size:16px}
+ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
+@media(max-width:600px){body{font-size:16px}.sheet{padding-bottom:40px}.bar{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 14px)!important}table{font-size:13.5px}th,td{padding:6px 4px}.page{padding:10px 8px 4px}.bar button{padding:0 12px}}
+</style>
+</head>
+<body>
+<main class="book" id="book" aria-label="ספרון משפחת מרקוזה">
+
+<style>
+.cover .sheet{background:var(--cover);color:#f3f1ec;display:grid;grid-template-rows:1fr auto;gap:24px;background-image:linear-gradient(to left,rgba(0,0,0,.28),rgba(0,0,0,0) 34px)}
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,auto);gap:clamp(22px,5vw,56px);align-items:center}
+.cv h1{font-size:clamp(44px,8vw,84px);font-weight:700;letter-spacing:-.01em;margin-bottom:14px}
+.cv .sub{font:500 clamp(21px,2.8vw,28px)/1.3 "Frank Ruhl Libre",serif;margin-bottom:26px;color:#d9e3ef}
+.cv .by{font-size:16px;color:#b9c7d8;line-height:1.7}
+.photo{background:#f4f1ea;padding:14px 14px 10px;transform:rotate(-2deg);box-shadow:0 18px 40px rgba(0,0,0,.45);width:clamp(190px,26vw,260px);justify-self:center}
+.photo img{display:block;width:100%;filter:sepia(.15) contrast(1.05);cursor:zoom-in;border:0}
+.photo p{color:#3b3a36;font-size:13.5px;margin:8px 0 0;text-align:center;line-height:1.35}
+.cvfoot{border-top:1px solid rgba(255,255,255,.25);padding-top:14px;font-size:14.5px;color:#b9c7d8}
+@media(max-width:640px){.cv{grid-template-columns:1fr}.photo{order:-1;width:200px}.cv{text-align:center}}
+</style>
+<section class="page cover" aria-label="שער">
+ <div class="sheet">
+  <div class="cv">
+   <div>
+    <h1>משפחת מרקוזה</h1>
+    <p class="sub">מוורשה וטרצ׳ין לארץ ישראל: חנוך ויצחק מאיר מרקוזה</p>
+    <p class="by">ספרון מחקר משפחתי<br>על פי רשומות, מסמכים וארכיונים בפולין ובישראל<br>המחקר נעשה על ידי אסף מרקוזה, נינו של יצחק מאיר · דצמבר 2026</p>
+   </div>
+   <div class="photo"><img src="img/cover.jpg" data-full="img/passport-3.jpg" alt="יצחק מאיר מרקוזה, תמונת הדרכון" tabindex="0"><p>יצחק מאיר מרקוזה<br>מתוך דרכונו הפולני, 1934</p></div>
+  </div>
+  <div class="cvfoot">להחלפת דף: החלקה, החצים בתחתית, או מקשי החצים במקלדת</div>
+ </div>
+</section>
+
+<style>
+.toc{display:grid;gap:8px;margin:8px 0 26px}
+.toc button{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:14px;align-items:baseline;width:100%;text-align:start;background:none;border:0;border-bottom:1px solid var(--rule);padding:12px 2px;font:inherit;color:inherit;cursor:pointer;min-height:44px}
+.toc button:hover b{color:var(--blue)}
+.toc .n{font:700 22px "Frank Ruhl Libre",serif;color:var(--blue);min-width:1.4em}
+.toc b{font:700 20px "Frank Ruhl Libre",serif}
+.toc span{color:var(--mute);font-size:15px}
+.toc .pg{font-variant-numeric:tabular-nums;color:var(--mute)}
+.legend{display:grid;gap:8px;font-size:15.5px}
+</style>
+<section class="page" aria-label="תוכן">
+ <div class="sheet">
+  <div class="run"><span>משפחת מרקוזה</span><span>תוכן</span></div>
+  <h2>תוכן הספרון</h2>
+  <p class="lead">יצחק מאיר מרקוזה עלה לארץ מוורשה ב-1933. הספרון מספר מאיפה הוא בא: מקור השם, המקומות שבהם חיה המשפחה, ומה שמצאנו עליו ועל אביו חנוך עד העלייה.</p>
+  <div class="toc">
+   <button data-go="2"><span class="n">1</span><span><b>השם מרקוזה</b><br><span>מה הוא אומר, מתי נוצר, ואיפה חיו משפחות מרקוזה בפולין</span></span><span class="pg">3</span></button>
+   <button data-go="5"><span class="n">2</span><span><b>טרצ׳ין וורשה</b><br><span>העיירה של משפחת האם והעיר של משפחת האב</span></span><span class="pg">6</span></button>
+   <button data-go="7"><span class="n">3</span><span><b>חנוך ויצחק מאיר</b><br><span>החתונה, הילדים והאחים, חנויות הבדים, הבית ברחוב פאביה, הדרכון ועץ המשפחה</span></span><span class="pg">8</span></button>
+   <button data-go="15"><span class="n"></span><span><b>מה עוד פתוח, ומקורות</b></span><span class="pg">16</span></button>
+  </div>
+  <h3>איך לקרוא את הממצאים</h3>
+  <div class="legend">
+   <div><span class="tag p">מוכח</span> כתוב במפורש במסמך מקורי שקראנו.</div>
+   <div><span class="tag s">השערה חזקה</span> כמה מסמכים מתאימים זה לזה, אבל אין מסמך אחד שקובע את זה.</div>
+   <div><span class="tag h">השערה</span> כיוון סביר שעוד צריך לבדוק.</div>
+  </div>
+  <p style="margin-top:16px;font-size:15px;color:var(--mute)">לחיצה על כל תמונה או מסמך פותחת אותם בגודל מלא.</p>
+  <div class="folio">2</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 1, השם">
+ <div class="sheet">
+  <div class="run"><span>פרק 1</span><span>השם מרקוזה</span></div>
+  <h2>פרק 1: השם מרקוזה</h2>
+  <p class="lead">מרקוזה (Markuze) הוא הכתיב הפולני של שם המשפחה היהודי Marcuse, שבא מהשם הלטיני Marcus. אצל יהודי אשכנז שימש Marcus ככינוי הלועזי של השם מרדכי. לכן משמעות השם היא כנראה "של מרדכי".</p>
+  <h3>מה פירוש השם</h3>
+  <ul>
+   <li><b>השורש:</b> בתפוצות שימש השם Marcus ככינוי (שם לועזי) לשמות משה, מרדכי, מנשה ומנחם. מהכינויים האלה נוצרו שמות משפחה, והקשר החזק ביותר הוא למרדכי.</li>
+   <li><b>מגרמנית לפולנית:</b> בגרמניה נכתב השם Marcuse, כמו אצל הפילוסוף הרברט מרקוזה. בפולין כתבו אותו לפי הכתיב הפולני, Markuze, כי z בפולנית נשמעת כמו ז.</li>
+   <li><b>אצלנו במשפחה:</b> השם מרדכי חוזר. אביו של חנוך נקרא מרדכי לייב, ועזריאל מרקוזה מוורשה (נפטר 1889) היה בן מרדכי. זה מתאים להסבר, אבל לא מוכיח שהשם ניתן על שם אב קדמון מסוים. <span class="tag h">השערה</span></li>
+  </ul>
+  <h3>הכתיבים שנמצאו ברשומות</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>שפה</th><th>כתיב</th></tr></thead>
+   <tbody>
+    <tr><td>פולנית</td><td>Markuze, Markuza, Markuzy, Markuse, Markusy</td></tr>
+    <tr><td>רוסית (הרשומות עד 1918)</td><td>Маркузе</td></tr>
+    <tr><td>יידיש</td><td>מארקוזע</td></tr>
+    <tr><td>עברית</td><td>מרקוזה, מרקוזי</td></tr>
+    <tr><td>גרמנית</td><td>Marcuse</td></tr>
+   </tbody></table></div>
+  <p style="font-size:15.5px;color:var(--mute)">הצורה Markuzy היא לפעמים צורת יחסה פולנית ("של מרקוזה"), ולפעמים פשוט כתיב אחר.</p>
+  <h3>מתי נוצר השם</h3>
+  <p>יהודי פרוסיה קיבלו שמות משפחה קבועים משנות ה-1790. ביהודי מרכז פולין (דוכסות ורשה ואחריה פולין הקונגרסאית) זה קרה בעיקר בשנים 1808–1821. כלומר, השם בן כמאתיים שנה, ומקורו כנראה באזורים שדיברו גרמנית או בפרוסיה.</p>
+  <div class="folio">3</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 1, האזכורים המוקדמים">
+ <div class="sheet">
+  <div class="run"><span>פרק 1</span><span>השם מרקוזה</span></div>
+  <h2>האזכורים המוקדמים ביותר</h2>
+  <h3>משה מרקוזה, רופא, 1790</h3>
+  <p>משה מרקוזה (Moses Marcuse) נולד בשנות ה-1740, למד רפואה בקניגסברג, ובשנת 1774 הגיע לפולין. הוא עבד כרופא בקופיס שליד שקלוב, ואחר כך בטוריסק שבווהלין (<a href="https://yleksikon.blogspot.com/2017/08/moyshe-markuze-moses-marcuse.html">לקסיקון היידיש</a>).</p>
+  <ul>
+   <li>ב-1790 הדפיס בפוריצק את "ספר רפואות הנקרא עזר ישראל", ספר רפואה ביידיש לאנשים שאין לידם רופא (<a href="https://www.deutsche-digitale-bibliothek.de/item/ASLVGO6BH6FPES6A5M3HFX4V6GPRRKEM">הספרייה הדיגיטלית הגרמנית</a>). הוא נחשב לאחד מחלוצי ההשכלה במזרח אירופה (<a href="https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/marcuse-moses">Encyclopedia.com</a>).</li>
+   <li>בהסכמות לספר הוא נקרא "משה בן מרדכי", וזו עדות ישירה לקשר בין Marcuse לבין השם מרדכי (<a href="https://onthemainline.blogspot.com/2012/04/when-hocus-pocus-peddlers-would.html">On the Main Line</a>).</li>
+   <li>על מקום הולדתו יש מחלוקת: גרמניה לפי האנציקלופדיה, סלונים לפי מקור אחר.</li>
+   <li>הוא <b>לא קשור</b> באופן מוכח למשפחה שלנו. הוא רק מראה שהשם נכתב "מרקוזה" ביידיש כבר ב-1790.</li>
+  </ul>
+  <h3>בוורשה, מאז 1836</h3>
+  <p>הרשומה הקדומה ביותר של השם בוורשה במאגר JRI-Poland היא <b>פטירתו של הרשל מרקוזה, בן מרדך ושיינדלה, ב-1836</b>. במאגר יש 41 רשומות מרקוזה מוורשה (נבדק ב-7.12.2026), והן מתחלקות לכמה ענפים: דניאל וחנה, עזריאל ומטלה, פלטה ושרה, ומרדכי לבק, שהוא כנראה הענף שלנו.</p>
+  <ul>
+   <li><b>עזריאל מרקוזה</b>, נולד בערך ב-1812, נפטר ב-1889. בן מרדכי (בנימין) ולאה, גר ברחוב מילה. <span class="tag p">מוכח</span> (רשומת פטירה 105/1889)</li>
+   <li><b>ישראל מרקוזי</b>, נולד בערך ב-1821, נפטר ב-1894. קבור בבית הקברות היהודי באוקופובה (<a href="https://cemetery.jewish.org.pl/id_79455/info/">מצבה 79455</a>). המצבה צולמה ב-2011 במסגרת המחקר.</li>
+   <li><b>משפחת Markuse, בני מרדכי</b>, עם קבורות באוקופובה מ-1840 עד 1911.</li>
+  </ul>
+  <div class="folio">4</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 1, תפוצת השם">
+ <div class="sheet">
+  <div class="run"><span>פרק 1</span><span>השם מרקוזה</span></div>
+  <h2>איפה חיו משפחות מרקוזה בפולין</h2>
+  <p class="lead">אין ספירה מלאה של כל מי שנשא את השם. הטבלה מרכזת את המקומות שבהם מצאנו משפחות מרקוזה בתיעוד. ורשה בולטת מעל כולם.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>מקום</th><th>מה מצאנו</th><th>קשר אלינו</th></tr></thead>
+   <tbody>
+    <tr><td><b>ורשה</b></td><td>הריכוז הגדול ביותר, משנות ה-1830 ועד השואה. עשרות קבורות באוקופובה.</td><td><span class="tag p">הענף שלנו</span> מרדכי לייב, חנוך ויצחק מאיר</td></tr>
+    <tr><td><b>טרצ׳ין</b></td><td>רק דרך הענף שלנו: נישואי חנוך (1899) ולידות ילדיו.</td><td><span class="tag p">הענף שלנו</span></td></tr>
+    <tr><td><b>ויילון</b> (Wieluń)</td><td>שלמה מרקוזה, נולד 1876 לאם בשם מטלה, נרצח בטרבלינקה (<a href="https://base.memoryoftreblinka.org/?p=57176">זיכרון טרבלינקה</a>). משפחה מוויילון עלתה לארץ: משה-צבי, מטלה ועזריאל.</td><td>לא מוכח. שמות חוזרים (עזריאל, מטלה).</td></tr>
+    <tr><td><b>ביאליסטוק</b></td><td>יצחק וחיה מרקוזה, ברשימה בעיתונות היידית מ-1929.</td><td>לא קשורים</td></tr>
+    <tr><td><b>קוברין</b></td><td>רבקה מרקוזה, נולדה 1927 (ארכיון המדינה).</td><td>לא קשורה</td></tr>
+    <tr><td><b>קרקוב, לובלין</b></td><td>רשומות שנמצאו לאורך השנים במחקר המשפחתי.</td><td>לא נבדק</td></tr>
+    <tr><td><b>ווהלין ובלארוס</b></td><td>משה מרקוזה הרופא, 1774–1790.</td><td>לא קשור</td></tr>
+   </tbody></table></div>
+  <h3>הכפר Markuzy לא קשור לשם</h3>
+  <p>בצפון-מזרח פולין יש כפר קטן בשם Markuzy. שמו בגרמנית היה Markhausen, "בתים בגבול", ואת שמו הפולני הוא קיבל רק ב-1945. שם המשפחה מתועד הרבה לפני כן ובא ממרקוס, ולכן <b>אין קשר</b> בין הכפר לשם המשפחה.</p>
+  <div class="folio">5</div>
+ </div>
+</section>
+
+<style>
+.mapfig{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:22px;align-items:center;margin:6px 0 10px}
+.mapfig svg{width:100%;height:auto;display:block;direction:ltr}
+.mapfig svg text{font-family:Assistant,sans-serif;fill:var(--ink)}
+@media(max-width:640px){.mapfig{grid-template-columns:1fr}}
+.bars{display:grid;gap:8px;margin:8px 0 18px}
+.br{display:grid;grid-template-columns:3.2em minmax(0,1fr);gap:10px;align-items:center;font-size:15px}
+.br i{display:block;height:22px;background:var(--blue);border-radius:2px;position:relative}
+.br i span{position:absolute;inset-inline-start:calc(100% + 8px);top:0;line-height:22px;font-style:normal;white-space:nowrap;color:var(--ink)}
+</style>
+<section class="page" aria-label="פרק 2, טרצ'ין">
+ <div class="sheet">
+  <div class="run"><span>פרק 2</span><span>טרצ׳ין וורשה</span></div>
+  <h2>פרק 2: טרצ׳ין וורשה</h2>
+  <div class="mapfig">
+   <p class="lead" style="margin:0">המשפחה חיה בין שני מקומות שהמרחק ביניהם כ-30 ק"מ: ורשה, העיר של משפחת מרקוזה, וטרצ׳ין, העיירה של משפחת רצימור, משפחת האם. חנוך, איש ורשה, התחתן בטרצ׳ין וגר שם עם אשתו רוב השנים עד 1909. שם נולדו כל ארבעת ילדיו. מ-1920 לכל המאוחר המשפחה חזרה לוורשה.</p>
+   <svg viewBox="0 0 360 250" role="img" aria-label="ורשה וטרצ'ין, כ-30 ק״מ זו מזו">
+    <rect x="0" y="0" width="360" height="250" fill="var(--blue-t)" rx="4"/>
+    <path d="M250 0 C 236 50 262 90 246 140 C 232 190 258 220 250 250" fill="none" stroke="var(--blue)" stroke-width="6" opacity=".35"/>
+    <text x="258" y="40" font-size="13" fill="var(--mute)" style="fill:var(--mute)">ויסלה</text>
+    <circle cx="232" cy="72" r="34" fill="var(--blue)" opacity=".18"/>
+    <circle cx="232" cy="72" r="8" fill="var(--blue)"/>
+    <text x="214" y="76" font-size="19" font-weight="700" text-anchor="end">ורשה</text>
+    <line x1="226" y1="80" x2="150" y2="190" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <text x="198" y="146" font-size="15" text-anchor="start">כ-30 ק"מ</text>
+    <circle cx="146" cy="196" r="7" fill="var(--amber)"/>
+    <text x="134" y="201" font-size="19" font-weight="700" text-anchor="end">טרצ׳ין</text>
+    <text x="300" y="232" font-size="13" text-anchor="middle" style="fill:var(--mute)">↑ צפון</text>
+   </svg>
+  </div>
+  <h3>טרצ׳ין (Tarczyn)</h3>
+  <p><b>העיירה:</b> עיירת שוק קטנה במזוביה, כ-30 ק"מ דרומית-מערבית לוורשה. היא מוזכרת לראשונה ב-1259 וקיבלה זכויות עיר ב-1353 (<a href="https://en.wikipedia.com/wiki/Tarczyn">ויקיפדיה</a>). בזמן שהמשפחה חיה בה היא הייתה חלק מ"פולין הקונגרסאית", תחת שלטון רוסיה הצארית, ולכן הרשומות כתובות ברוסית.</p>
+  <p><b>מקור היישוב היהודי:</b> היהודים החלו להתיישב בטרצ׳ין אחרי 1795, עם חלוקת פולין, והקהילה גדלה מהר (<a href="https://www.esjf-cemeteries.org/survey/tarczyn-jewish-cemetery/">ESJF</a>):</p>
+  <div class="bars" aria-label="מספר היהודים בטרצ'ין">
+   <div class="br"><span>1808</span><i style="width:8.8%"><span>126</span></i></div>
+   <div class="br"><span>1857</span><i style="width:44%"><span>630</span></i></div>
+   <div class="br"><span>1921</span><i style="width:84%"><span>1,427 · 56% מהעיירה</span></i></div>
+  </div>
+  <p><b>אופי החיים:</b> שטעטל טיפוסי, שבו יותר ממחצית התושבים יהודים. הם דיברו יידיש, והיו בעיירה בית כנסת ובית קברות יהודי. כבר בפנקסי קרן בית הכנסת מהשנים 1847–1849 מופיעים דמי קבורה. רוב היהודים התפרנסו ממסחר וממלאכה סביב השוק. אבי הכלה, אברהם משה רצימור, נרשם כסוחר.</p>
+  <p><b>משפחת רצימור:</b> המשפחה מופיעה ברשומות העיירה לפחות מ-1875. כנראה זו הייתה המשפחה המקומית, וחנוך הגיע אליה מוורשה. <span class="tag h">השערה</span></p>
+  <p><b>סוף הקהילה:</b> בסוף 1940 הוקם בטרצ׳ין גטו פתוח. ב-28 בפברואר 1941 הועברו כ-1,600 יהודי העיירה לגטו ורשה, ורובם נשלחו משם לטרבלינקה בקיץ 1942 (<a href="https://muse.jhu.edu/document/2614">אנציקלופדיית USHMM</a>).</p>
+  <p style="font-size:15.5px;color:var(--mute)">פרט מעניין: אירנה סנדלר, שעמדה בראש מחלקת הילדים של "ז׳גוטה" והצילה כ-2,500 ילדים יהודים, גדלה בטרצ׳ין.</p>
+  <div class="folio">6</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 2, ורשה">
+ <div class="sheet">
+  <div class="run"><span>פרק 2</span><span>טרצ׳ין וורשה</span></div>
+  <h2>ורשה והרובע היהודי הצפוני</h2>
+  <p class="lead">כל הכתובות של משפחת מרקוזה שמצאנו בוורשה נמצאות ברובע היהודי הצפוני, בין נלבקי לגנשה, שהיה מרכז מסחר הבדים של העיר.</p>
+  <p><b>מקור היישוב היהודי:</b> נוכחות יהודית בוורשה ידועה כבר מהמאה ה-15, אבל עד המאה ה-19 היא הוגבלה מאוד. רק תחת השלטון הרוסי, אחרי מלחמות נפוליאון, הפכה ורשה למרכז היהודי הגדול באירופה (<a href="https://www.cambridge.org/core/product/identifier/CBO9781909821545A016/type/BOOK_PART">Polin, Cambridge</a>). אחרי האמנציפציה של יהודי פולין ב-1862 הקהילה גדלה כמעט פי חמישה.</p>
+  <p><b>הגודל:</b> בינואר 1914 חיו בוורשה כ-337 אלף יהודים, כמעט שניים מכל חמישה תושבים. ב-1931 היו בה 352,659 יהודים, 30.1% מהעיר.</p>
+  <p><b>הרובע:</b> רחוב נלבקי התפתח בשנות ה-1820 והפך לעורק המסחר של הרובע היהודי (<a href="https://en.wikipedia.org/wiki/Nalewki_Street,_Warsaw">ויקיפדיה</a>). אלה הכתובות של המשפחה שמצאנו:</p>
+  <div class="scroll"><table>
+   <thead><tr><th>רחוב</th><th>מי ומתי</th></tr></thead>
+   <tbody>
+    <tr><td>פרנצישקנסקה (Franciszkańska)</td><td>כאן נולד מרדכי לבק, 1847</td></tr>
+    <tr><td>ורובלה (Wróbla)</td><td>לידת שיינדל, 1865</td></tr>
+    <tr><td>מילה (Miła)</td><td>עזריאל מרקוזה, נפטר 1889</td></tr>
+    <tr><td>טווארדה 10 (Twarda)</td><td>"Markuzy Sz.", סוחר בדים, 1909–1914</td></tr>
+    <tr><td>גנשה 5 (Gęsia)</td><td>שותפות הטקסטיל של חנוך, 1920–1921</td></tr>
+    <tr><td>כיכר קז׳ימייז׳ הגדול 10</td><td>חנות הטקסטיל של חנוך, מ-1924</td></tr>
+    <tr><td>פאביה 36 (Pawia)</td><td>הבית שבבעלות חנוך, 1930</td></tr>
+    <tr><td>גנשה 7</td><td>"מארקוזע און אייזענבערג", עד 1937</td></tr>
+   </tbody></table></div>
+  <p><b>פרנסה:</b> ב-1931 כ-47% מיהודי ורשה עבדו בייצור ובתעשייה, וכ-33% במסחר. משפחת מרקוזה הייתה חלק מהעולם הזה: מרדכי לבק היה יצרן צמר גפן ב-1871, וחנוך היה סוחר טקסטיל.</p>
+  <p><b>תרבות:</b> הרובע היה מרכז של יידיש, של עיתונות יהודית ("היינט", "דער מאמענט", "פאלקסצייטונג"), של חסידים, ציונים ובונדיסטים.</p>
+  <p><b>סוף הרובע:</b> הרובע כולו נכלל בגטו ורשה. פאביה 36 עמד בתוך הגטו, ליד כלא פאביאק. ב-1943 ערכו הגרמנים הוצאות להורג המוניות של אסירי פאביאק בקטע פאביה 36–42, והרחוב נהרס ב-1943–1944.</p>
+  <div class="folio">7</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 3, החתונה">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>פרק 3: חנוך ויצחק מאיר</h2>
+  <p class="lead">חנוך מרקוזה, בן למשפחה ורשאית, התחתן ב-1899 בטרצ׳ין עם חיה פרל רצימור. הזוג גר בעיקר בטרצ׳ין, ושם נולדו להם ארבעה בנים. אחר כך חזרו לוורשה, וחנוך נעשה בה סוחר טקסטיל ובעל בית. יצחק מאיר, שנולד ב-1904, יצא מוורשה לארץ ישראל ב-1933, ואחיו הצעיר שמחה היגר לקנדה שלוש שנים לפניו.</p>
+  <h3>החתונה בטרצ׳ין, 27 ביולי 1899 <span class="tag p">מוכח</span></h3>
+  <p>רשומת נישואים מספר 13 בספר הנישואים של הקהילה היהודית בטרצ׳ין, 15/27 ביולי 1899, בשעה עשר בבוקר. הרשומה כתובה ברוסית.</p>
+  <ul>
+   <li><b>החתן:</b> חנוך מרקוזה, רווק בן 20, בן מרדכי לייב וגינדה מיכלה (שניהם בחיים). גר עם הוריו בוורשה.</li>
+   <li><b>הכלה:</b> חיה פרלה רצימור, בתולה בת 19, בת אברהם משה ושרה לבית אלפוס. גרה עם הוריה בטרצ׳ין.</li>
+   <li><b>ההכרזות</b> על הנישואים נקראו בבית התפילה בוורשה ובבית הכנסת של טרצ׳ין.</li>
+   <li><b>העדים:</b> ישראל דובינסקי, שמש בית הכנסת, וחיים יוסק סמלסון, תושבי טרצ׳ין.</li>
+  </ul>
+  <figure><img src="img/marriage-1899.jpg" data-full="img/marriage-1899-scan.jpg" alt="רשומת הנישואים של חנוך מרקוזה וחיה פרלה רצימור, טרצ'ין 1899" loading="lazy" tabindex="0"><figcaption>רשומת הנישואים, טרצ׳ין 1899, רשומה 13, עם סימון ותרגום. בלחיצה נפתחת הסריקה המלאה. מקור: Skanoteka, אוסף 1400 (טרצ׳ין).</figcaption></figure>
+  <p>החתונה נערכה בעיירת הכלה, כמקובל. מהגילים עולה שחנוך נולד בערך ב-1879, וחיה פרל בערך ב-1880. את שם הנעורים של אמו של חנוך קשה לקרוא: האות הראשונה היא Ш, ואולי השם הוא Szyfłower.</p>
+  <div class="folio">8</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 3, הילדים">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>ארבעת הבנים</h2>
+  <p class="lead">לחנוך ולחיה פרל נולדו ארבעה בנים, כולם בטרצ׳ין. הבכור, ישראל, נפטר כתינוק. את חיים פלטה המשפחה לא הכירה. ספרי הלידות והפטירות של טרצ׳ין נבדקו לכל השנים 1900–1913, ואין בהם ילדים נוספים של המשפחה.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>ילד</th><th>לידה</th><th>מה ידוע</th><th>מקור</th></tr></thead>
+   <tbody>
+    <tr><td><b>ישראל</b></td><td class="nw">3.9.1900, טרצ׳ין</td><td>הבכור. נפטר ב-21.12.1900, בגיל שלושה וחצי חודשים</td><td>רשומת לידה 63/1900, רשומת פטירה 23/1900</td></tr>
+    <tr><td><b>יצחק מאיר</b></td><td class="nw">27.4.1904, טרצ׳ין</td><td>סבא רבא שלנו</td><td>רשומת לידה 4/1904</td></tr>
+    <tr><td><b>חיים פלטה</b></td><td class="nw">6.2.1908, טרצ׳ין</td><td>בן שלא היה ידוע במשפחה. מה עלה בגורלו לא ידוע</td><td>רשומת לידה 2/1908</td></tr>
+    <tr><td><b>שמחה</b></td><td class="nw">21.6.1909, טרצ׳ין</td><td>כובען. היגר לקנדה ב-1930. לפי המשפחה גר בטורונטו ושינה את שמו ל-Markus</td><td>רשומת לידה 20/1909, רשימת הנוסעים 1930</td></tr>
+   </tbody></table></div>
+  <h3>ישראל, הבן הבכור, 1900 <span class="tag p">מוכח</span></h3>
+  <ul>
+   <li><b>הלידה:</b> רשומה 63 בספר הלידות של טרצ׳ין, 1900. ישראל נולד ב-21 באוגוסט לפי הלוח הרוסי, שהוא 3 בספטמבר 1900, בארבע אחר הצהריים.</li>
+   <li><b>האב:</b> חנוך מרקוזה, סוחר, גר בטרצ׳ין, בן 21. <b>האם:</b> חיה פרלה לבית רצימור, בת 20.</li>
+   <li><b>הפטירה:</b> רשומה 23 בספר הפטירות של טרצ׳ין, 1900. ישראל נפטר ב-8 בדצמבר לפי הלוח הרוסי, שהוא 21 בדצמבר 1900, "בן שלושה חודשים, בן חנוך-גנוך וחיה פרלה לבית רצימור".</li>
+  </ul>
+  <div class="duo">
+   <figure><img src="img/israel-birth-1900.jpg" data-full="img/israel-birth-1900-scan.jpg" alt="רשומת הלידה של ישראל מרקוזה, טרצ'ין 1900" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של ישראל, טרצ׳ין 1900, רשומה 63.</figcaption></figure>
+   <figure><img src="img/israel-death-1900.jpg" data-full="img/israel-death-1900-scan.jpg" alt="רשומת הפטירה של ישראל מרקוזה, טרצ'ין 1900" loading="lazy" tabindex="0"><figcaption>רשומת הפטירה של ישראל, טרצ׳ין 1900, רשומה 23.</figcaption></figure>
+  </div>
+  <h3>רשומת הלידה של יצחק מאיר <span class="tag p">מוכח</span></h3>
+  <p>רשומה מספר 4 בספר הלידות של טרצ׳ין, 1904. חנוך עצמו התייצב לרשום את בנו, ובתחתית הרשומה הוא חתום בכתב ידו: "Генох Маркузе".</p>
+  <ul>
+   <li><b>התאריך:</b> יצחק מאיר נולד ב-14 באפריל לפי הלוח הרוסי, שהוא 27 באפריל 1904, בשש בבוקר.</li>
+   <li><b>האב:</b> "חנוך מרקוזה, סוחר, בן 24, המתגורר בעיר ורשה".</li>
+   <li><b>האם:</b> "אשתו החוקית חיה פרלה לבית רצימור, בת 24".</li>
+   <li><b>השם:</b> "יצחק מאיר" (Ицек Маер).</li>
+  </ul>
+  <figure><img src="img/birth-1904.jpg" data-full="img/birth-1904-scan.jpg" alt="רשומת הלידה של יצחק מאיר מרקוזה, טרצ'ין 1904" loading="lazy" tabindex="0"><figcaption>רשומת הלידה, טרצ׳ין 1904, רשומה 4, עם סימון ותרגום. בלחיצה נפתחת הסריקה המלאה. מקור: Skanoteka, אוסף 1400 (טרצ׳ין).</figcaption></figure>
+  <h3>איפה גרה המשפחה</h3>
+  <p>בכל רשומה כתוב איפה גר חנוך באותה שנה. לפי הסדר:</p>
+  <ul>
+   <li><b>עד החתונה (1899):</b> חנוך גר עם הוריו בוורשה.</li>
+   <li><b>1900:</b> בני הזוג גרים <b>בטרצ׳ין</b>, העיירה של משפחת פרל. שם נולד ומת ישראל.</li>
+   <li><b>1904:</b> חנוך רשום כתושב <b>ורשה</b>. יצחק מאיר נולד בכל זאת בטרצ׳ין, אולי בבית ההורים של פרל. <span class="tag h">השערה</span></li>
+   <li><b>1908–1909:</b> שוב <b>בטרצ׳ין</b>. שם נולדו חיים פלטה ושמחה.</li>
+   <li><b>מ-1920 לכל המאוחר:</b> ב<b>וורשה</b>, עם עסקי הטקסטיל. ב-1930 חנוך גר בכיכר קז׳ימייז׳ הגדול 10.</li>
+  </ul>
+  <p>כלומר, המשפחה חיה בעיקר בטרצ׳ין עד 1909, עם תקופה בוורשה בסביבות 1904, ואחר כך חזרה לוורשה. על השנים שבין הרשומות אין לנו מסמכים, ולכן לא ידוע מתי בדיוק היו המעברים ולמה.</p>
+  <p>השם "יצחק מאיר" מופיע גם במשפחת רצימור, ואולי הוא נקרא על שם קרוב מצד האם. <span class="tag h">השערה</span></p>
+  <div class="folio">9</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 3, האחים">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>האחים: חיים פלטה ושמחה</h2>
+  <p class="lead">בספרי הלידות של טרצ׳ין נמצאו עוד שני בנים של חנוך וחיה פרל. בשתי הרשומות חנוך רשום כ"סוחר, גר בטרצ׳ין".</p>
+  <h3>חיים פלטה, נולד 6 בפברואר 1908 <span class="tag p">מוכח</span></h3>
+  <ul>
+   <li><b>הרשומה:</b> מספר 2 בספר הלידות של טרצ׳ין, 1908. הוא נולד ב-24 בינואר לפי הלוח הרוסי, שהוא 6 בפברואר 1908, בחמש בבוקר.</li>
+   <li><b>האב:</b> "חנוך מרקוזה, סוחר, בן 27, גר בטרצ׳ין". <b>האם:</b> חיה פרלה לבית רצימור, בת 27.</li>
+   <li><b>הערה ברשומה:</b> "המצהיר אמר שאינו יודע קרוא וכתוב", כלומר ברוסית, ולכן לא חתם. ב-1904 חנוך חתם בעצמו, כך שכנראה הכוונה לכתיבה ברוסית.</li>
+   <li><b>מה ידוע עליו:</b> בן שלא היה ידוע במשפחה. אין לו רשומת פטירה בטרצ׳ין בשנים 1908–1913, ולא נמצא עליו שום תיעוד אחר.</li>
+  </ul>
+  <figure><img src="img/birth-1908-chaim.jpg" alt="רשומת הלידה של חיים פלטה מרקוזה, טרצ'ין 1908" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של חיים פלטה, טרצ׳ין 1908, רשומה 2, עם סימון ותרגום. מקור: Skanoteka, אוסף 1400 (טרצ׳ין).</figcaption></figure>
+  <div class="note"><b>השם פלטה:</b> זה שמו של מי שהיה כנראה סבו של חנוך, פלטה מרקוזה (ראו "הורי חנוך"). לפי המנהג האשכנזי קוראים לילד על שם קרוב שנפטר, ולכן השם מחזק את ההשערה שפלטה הוא אב קדמון של המשפחה. <span class="tag s">השערה חזקה</span></div>
+  <h3>שמחה, נולד 21 ביוני 1909 <span class="tag p">מוכח</span></h3>
+  <ul>
+   <li><b>הרשומה:</b> מספר 20 בספר הלידות של טרצ׳ין, 1909. הוא נולד ב-8 ביוני לפי הלוח הרוסי, שהוא 21 ביוני 1909, באחת-עשרה בבוקר.</li>
+   <li><b>האב:</b> "חנוך מרקוזה, סוחר, בן 28, גר בטרצ׳ין". <b>האם:</b> חיה פרלה לבית רצימור, בת 27.</li>
+   <li><b>העדים בשתי הרשומות:</b> אברהם לוין וחיים יוסק סמלסון, השמשים של הקהילה.</li>
+  </ul>
+  <figure><img src="img/birth-1909-simcha.jpg" alt="רשומת הלידה של שמחה מרקוזה, טרצ'ין 1909" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של שמחה, טרצ׳ין 1909, רשומה 20, עם סימון ותרגום. מקור: Skanoteka, אוסף 1400 (טרצ׳ין).</figcaption></figure>
+  <h3>שמחה מהגר לקנדה, 1930 <span class="tag p">מוכח</span></h3>
+  <p>רשימת הנוסעים המקורית נמצאה ב-FamilySearch. שמחה הפליג מליברפול ב-5 בספטמבר 1930 באונייה Laurentic, והגיע לקוויבק ב-12 בספטמבר (<a href="https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=paslisandborent&amp;IdNumber=5819197">ארכיון קנדה, פריט 5819197</a>).</p>
+  <ul>
+   <li><b>מי הוא:</b> "MARKUZE SYMCHA", בן 21, רווק, נולד ב-"Torczyn", כלומר טרצ׳ין. פולני, יהודי, דובר פולנית. שילם על הנסיעה בעצמו.</li>
+   <li><b>מקצוע:</b> בפולין <b>כובען</b>. בקנדה נרשם כפועל חקלאי, אצל מעסיק ביורקטון שבססקצ׳ואן.</li>
+   <li><b>מסמכים:</b> דרכון שהוצא בוורשה ב-4 במרץ 1930, וויזה מדנציג מ-22 באוגוסט 1930.</li>
+   <li><b>הקרוב שנשאר בפולין:</b> "Father – Henoch Markuze, Plac Kazimierza Wielkiego 10".</li>
+  </ul>
+  <figure><img src="img/simcha-1930-list.jpg" alt="רשימת הנוסעים לקנדה 1930, שורה 17: שמחה מרקוזה" loading="lazy" tabindex="0"><figcaption>רשימת הנוסעים, ספטמבר 1930, כרך 20, עמוד 139, שורה 17, עם הגדלה ותרגום. מקור: FamilySearch, סרט 008399606.</figcaption></figure>
+  <div class="note"><b>למה זה חשוב:</b> בכתובת הזאת, כיכר קז׳ימייז׳ הגדול 10, הייתה חנות הטקסטיל של "Henoch Markuze" לפי ההודעה הרשמית מ-1925. הרשימה של שמחה <b>מוכיחה</b> שבעל החנות הוא חנוך שלנו, אביהם של שמחה ויצחק מאיר, ושב-1930 הוא עדיין גר שם.</div>
+  <p style="font-size:15.5px;color:var(--mute)">חיפשנו את חיים פלטה ואת שמחה גם במאגרים אחרים: FamilySearch, Geneteka, מאגר השמות של יד ושם, מאגר גטו ורשה, ארכיון ארולסן וארכיון המדינה בישראל. לא נמצא שום תיעוד נוסף. אחרי 1908 חיים פלטה לא מופיע באף מאגר.</p>
+  <div class="folio">10</div>
+ </div>
+</section>
+
+<style>
+.tl{list-style:none;padding:0;margin:10px 0 20px;border-inline-start:2px solid var(--blue)}
+.tl li{position:relative;padding:0 18px 16px 0;margin:0}
+.tl li::before{content:"";position:absolute;inset-inline-start:-7px;top:7px;width:12px;height:12px;border-radius:50%;background:var(--paper);border:2px solid var(--blue)}
+.tl li.hy::before{border-color:var(--amber);border-style:dashed}
+.tl .y{font:700 19px "Frank Ruhl Libre",serif;color:var(--blue);display:block}
+.tl li.hy .y{color:var(--amber)}
+.tl small{display:block;color:var(--mute);font-size:14px}
+</style>
+<section class="page" aria-label="פרק 3, חנויות הבדים">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>חנוך, סוחר הטקסטיל מוורשה</h2>
+  <p class="lead">כל מה שמצאנו על חנוך בוורשה קשור למסחר בבדים, ברחובות הרובע היהודי הצפוני. בהודעות הרשמיות עסקיו רשומים בענף "towary manufakturowe", כלומר בדים ואריגים מתוצרת מפעלים (ביידיש: "מאנופאקטור").</p>
+  <ol class="tl">
+   <li><span class="y">1900–1909</span>חנוך רשום כסוחר ברשומות הלידה של ילדיו, בטרצ׳ין ובוורשה. <span class="tag p">מוכח</span><small>רשומות טרצ׳ין 1900, 1904, 1908, 1909</small></li>
+   <li class="hy"><span class="y">1909–1914</span>"Markuzy Sz., Twarda 10, t. łokc.": סוחר בבדים הנמכרים לפי אורך, ברחוב טווארדה 10. זה <b>לא חנוך</b>. אולי שלמה, אחיו הגדול. <span class="tag h">השערה</span><small>הלוח המסחרי של ורשה (Kalendarz Informacyjno-Encyklopedyczny), 1913, עמ׳ 854</small></li>
+   <li><span class="y">1920–1921</span>החברה "Henoch Markuze, Pinches-Dawid Kagan i S-ka" בגנשה 5, שעסקה בטקסטיל. השותפים היו חנוך מרקוזה, שמחה בורשטיין, דוד-פנחס כגן וחיים אוסיאש, כולם מוורשה. החברה פעלה מ-27.3.1920. <span class="tag p">מוכח</span><small>הודעות ציבוריות (Obwieszczenia Publiczne) X 379, 27.4.1921, עמ׳ 21</small></li>
+   <li><span class="y">1924–1925</span>"Henoch Markuze w Warszawie, pl. Kazimierza Wielkiego 10": חנות טקסטיל בבעלותו של חנוך לבדו, קיימת מ-1924. <span class="tag p">מוכח</span><small>הודעות ציבוריות XVIII 367, 27.6.1925, עמ׳ 26</small></li>
+   <li><span class="y">1930</span>הבעלים של פאביה 36 הוא "Markuze Enoch" (ראו בדף הבא). <span class="tag s">השערה חזקה</span><small>מדריך "כל ורשה" 1930</small></li>
+   <li><span class="y">1930</span>ברשימת הנוסעים של בנו שמחה רשום: "האב, חנוך מרקוזה, כיכר קז׳ימייז׳ הגדול 10". זו הכתובת של החנות מ-1925, ולכן היא <b>מוכיחה</b> שבעל החנות הוא חנוך שלנו. <span class="tag p">מוכח</span><small>רשימת הנוסעים לקנדה, ספטמבר 1930</small></li>
+   <li class="hy"><span class="y">1937</span>החברה "מארקוזע און אייזענבערג" בגנשה 7 נסגרה. לפי העיתון, "הפירמה התקיימה זמן קצר". אין בכתבה שם פרטי. <span class="tag h">השערה</span><small>נייע פאלקסצייטונג, 5.1.1938 (<a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">הספרייה הלאומית</a>)</small></li>
+  </ol>
+  <figure><img src="img/obw-1921.jpg" alt="ההודעה הציבורית מ-1921 על שותפות הטקסטיל בגנשה 5" loading="lazy" tabindex="0"><figcaption>1921: ההודעה הרשמית על השותפות "Henoch Markuze, Pinches-Dawid Kagan i S-ka", גנשה 5.</figcaption></figure>
+  <figure><img src="img/obw-1925.jpg" alt="ההודעה הציבורית מ-1925 על חנות הטקסטיל בכיכר קז'ימייז' 10" loading="lazy" tabindex="0"><figcaption>1925: ההודעה הרשמית על החנות של חנוך בכיכר קז׳ימייז׳ הגדול 10.</figcaption></figure>
+  <ul>
+   <li><b>השותף שמחה בורשטיין:</b> השם "שמחה" זהה לשמו של הבן הצעיר של חנוך. אולי זה מקרה, ואולי הוא קרוב משפחה. <span class="tag h">השערה</span></li>
+   <li><b>גם הבן בענף:</b> שמחה רשום ב-1930 ככובען, כך שגם הוא עבד בתחום הבגדים.</li>
+   <li><b>עוד עסק בשם המשפחה:</b> בספר כתובות של ורשה מאותה תקופה מופיע בית המסחר "Markuze, Kirszrot i Sp." ברחוב מוניושקי 4. אין לו קשר מוכח לחנוך.</li>
+   <li><b>ההמשך בארץ:</b> המשפחה נשארה בענף. ליצחק מאיר היה בתל אביב מפעל סריגה ברחוב נחלת בנימין.</li>
+  </ul>
+  <figure><img src="img/kal-1913.jpg" alt="הרישום של Markuzy Sz. בטווארדה 10, 1913" loading="lazy" tabindex="0"><figcaption>1913: "Markuzy Sz., Twarda 10", סוחר בדים בשם מרקוזה, שאינו חנוך.</figcaption></figure>
+  <div class="folio">11</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 3, פאביה 36">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>הבית ברחוב פאביה 36</h2>
+  <p class="lead">במדריך "כל ורשה" מ-1930 רשום "Markuze Enoch" כבעלים של הבית ברחוב פאביה 36. "Enoch" הוא הצורה הפולנית של חנוך. <span class="tag s">השערה חזקה</span></p>
+  <figure><img src="img/cala-1930.jpg" alt="מדריך כל ורשה 1930, רשימת בעלי הבתים ברחוב פאביה" loading="lazy" tabindex="0"><figcaption>"כל ורשה" (Cała Warszawa), 1930, פרק VI, עמ׳ 71. השורה המסומנת: בית מספר 36, מספר משכנתאות 6770, הבעלים Markuze Enoch.</figcaption></figure>
+  <ul>
+   <li><b>למה זה כנראה חנוך שלנו:</b> השם, הענף והרובע מתאימים. עם זאת, עוד אין מסמך שמקשר במפורש בין בעל הבית לחנוך שלנו.</li>
+   <li><b>ספר המשכנתאות:</b> ספר מספר 6770 יגלה מתי חנוך קנה את הבית ומה עלה בגורלו. הספר כנראה נמצא בבית המשפט המחוזי ורשה-מוקוטוב, ועוד צריך להזמין אותו.</li>
+   <li><b>הבניין:</b> בתקופת הגטו היו בבניין לפחות 37 דירות. טובה מילרד גרה בדירה 15 משנת 1930, כלומר הייתה דיירת אצל חנוך. בדירה 12 פעל ב-1942 מטבח ארוחות צהריים. הרחוב נהרס ב-1943–1944.</li>
+  </ul>
+  <figure><img src="img/pawia.jpg" alt="רחוב פאביה בתקופת הגטו" loading="lazy" tabindex="0"><figcaption>רחוב פאביה בתקופת המלחמה, הצד של המספרים הזוגיים (<a href="https://www.warszawa1939.pl/widok/pawia-0">warszawa1939.pl</a>). לפי הכיתוב באתר, בית 36 הוא האחרון לפני הפינה. הסימון משוער.</figcaption></figure>
+  <div class="folio">12</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 3, הורי חנוך">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>הורי חנוך: מרדכי לייב וגינדה מיכלה</h2>
+  <p class="lead">רשומת הנישואים מוכיחה שהוריו של חנוך נקראו מרדכי לייב וגינדה מיכלה, ושב-1899 הם גרו בוורשה. <span class="tag p">מוכח</span> בוורשה היו שני גברים בשם מרדכי לייב מרקוזה, ורק אחד מהם יכול להיות האב.</p>
+  <div class="scroll"><table>
+   <thead><tr><th></th><th>מרדכי לבק בן פלטה</th><th>מרדכי לייב בן עזריאל</th></tr></thead>
+   <tbody>
+    <tr><td><b>לידה</b></td><td>1847, רחוב פרנצישקנסקה (רשומה 174)</td><td>בערך 1838</td></tr>
+    <tr><td><b>אשתו</b></td><td>הינדה מחלה לבית Goldfeld</td><td>מלכה</td></tr>
+    <tr><td><b>ילדים ידועים</b></td><td>שיינדל (1865), שלמה יצחק (1866)</td><td>מרדכי בנימין (1865), שרה רבקה (1871)</td></tr>
+    <tr><td><b>מקצוע</b></td><td>לא ידוע</td><td>יצרן צמר גפן (1871), מלמד (1904)</td></tr>
+    <tr><td><b>מתאים לחנוך?</b></td><td><span class="tag s">השערה חזקה</span> "גינדה מיכלה" היא כנראה "הינדה מחלה"</td><td>פחות סביר: שם האישה לא מתאים</td></tr>
+   </tbody></table></div>
+  <ul>
+   <li><b>אם ההשערה נכונה,</b> הסבא של חנוך היה <b>פלטה מרקוזה</b>, סוחר, וסבתו <b>שרה לבית פייבל</b>. שלמה יצחק ושיינדל היו אז אחיו הגדולים של חנוך.</li>
+   <li><b>חיזוק חדש:</b> ב-1908 קרא חנוך לבנו "חיים פלטה". שם כזה ניתן בדרך כלל על שם קרוב שנפטר, וזה מתאים לפלטה כסבו של חנוך.</li>
+   <li><b>הסתירה שנשארה:</b> ב-1866 שם הנעורים של האם הוא Goldfeld, וב-1899 הוא נקרא כמו Szyfłower. רשומת הנישואים של מרדכי לבק והינדה מחלה (בערך 1862–1864) תכריע.</li>
+   <li><b>שאלה נוספת על פלטה:</b> פלטה מופיע כאב גם ב-1847 וגם בשנים 1865–1880. זה פער של 33 שנה, ולכן אולי היו שני אנשים בשם פלטה.</li>
+  </ul>
+  <div class="note"><b>המסקנה לגבי מקור המשפחה:</b> משפחת מרקוזה שלנו ורשאית לפחות מאמצע המאה ה-19. לא מצאנו עדות לעיירה אחרת שממנה הגיעה.</div>
+  <div class="folio">13</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 3, יצחק מאיר והדרכון">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>יצחק מאיר בוורשה, עד העלייה</h2>
+  <p><b>מהמשפחה:</b> יצחק מאיר נקרא תמיד "יצחק" או "יצחק מאיר", ואף פעם לא "מאיר" לבד. בוורשה הוא התחתן עם אשתו הראשונה, <b>דבורה לבית זילברשטיין</b>, שעלתה איתו לארץ ונפטרה זמן מה אחרי העלייה. רשומת הנישואים שלהם עוד לא נמצאה.</p>
+  <h3>הדרכון הפולני <span class="tag p">מוכח</span></h3>
+  <p>הדרכון נשמר בארכיון המדינה (פריט 000csz7). הוא הוצא בקונסוליה הפולנית בתל אביב ב-7 באפריל 1934.</p>
+  <ul>
+   <li><b>השם:</b> "Obywatel polski: ICEK-MAJER MARKUZE", אזרח פולני. המגורים: תל אביב, פלשתינה.</li>
+   <li><b>הלידה:</b> 1904, טרצ׳ין. <b>המקצוע:</b> סוחר (kupiec). <b>המצב המשפחתי:</b> נשוי.</li>
+   <li><b>על מה הדרכון נשען:</b> דרכון הגירה III/1-678/33, שהוצא ב-17.3.1933 בנפת צפון ורשה (Starostwo Grodzkie Warszawa-Północ). זו הנפה של מוראנוב ונלבקי, הרובע שבו פעל חנוך.</li>
+  </ul>
+  <div class="duo">
+   <figure><img src="img/passport-1.jpg" alt="דרכון, עמוד השם" loading="lazy" tabindex="0"><figcaption>עמוד השם: ICEK-MAJER MARKUZE</figcaption></figure>
+   <figure><img src="img/passport-3.jpg" alt="דרכון, התמונה והחתימה" loading="lazy" tabindex="0"><figcaption>התמונה והחתימה "I. M. Markuze"</figcaption></figure>
+   <figure><img src="img/passport-2.jpg" alt="דרכון, פרטי הלידה" loading="lazy" tabindex="0"><figcaption>פרטים אישיים: נולד 1904 בטרצ׳ין</figcaption></figure>
+   <figure><img src="img/passport-4.jpg" alt="דרכון, הערת דרכון ההגירה" loading="lazy" tabindex="0"><figcaption>ההערה על דרכון ההגירה מוורשה, 17.3.1933</figcaption></figure>
+  </div>
+  <p>מכאן שיצחק מאיר יצא מוורשה כמהגר באביב 1933, בגיל 28. כנראה עבד לפני כן בעסק הטקסטיל של אביו, וכך המשיך גם בארץ, בענף הסריגה. <span class="tag h">השערה</span></p>
+  <div class="folio">14</div>
+ </div>
+</section>
+
+<style>
+.tree{width:100%;height:auto;display:block;direction:ltr}
+.tree text{font-family:Assistant,sans-serif}
+.tree .nm{font-size:15px;font-weight:700;fill:var(--ink)}
+.tree .dt{font-size:12.5px;fill:var(--mute)}
+.tree .lb{font-size:12.5px;fill:var(--mute)}
+.tree .bx{fill:var(--paper);stroke:var(--mute);stroke-width:1.2}
+.tree .bx.h{stroke:var(--amber);stroke-dasharray:6 5}
+.tree .bx.me{fill:var(--blue-t);stroke:var(--blue);stroke-width:2.2}
+.tree .s{stroke:var(--mute);stroke-width:1.4;fill:none}
+.tree .hl{stroke:var(--amber);stroke-width:1.5;stroke-dasharray:6 5;fill:none}
+</style>
+<section class="page" aria-label="עץ המשפחה">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>עץ המשפחה</span></div>
+  <h2>עץ המשפחה: הענף של חנוך</h2>
+  <p>העץ מציג רק את הענף של חנוך. קו רציף נשען על מסמך, וקו מקווקו הוא השערה שעוד צריך להוכיח. כל ארבעת הבנים מתועדים ברשומות הלידה של טרצ׳ין.</p>
+  <div class="scroll"><svg class="tree" viewBox="0 0 860 690" role="img" aria-label="עץ משפחת מרקוזה, הענף של חנוך" style="min-width:640px">
+   <path class="hl" d="M470 128V164"/>
+   <path class="s" d="M470 252V276H405V300"/>
+   <path class="hl" d="M470 276H643V300"/>
+   <path class="s" d="M145 236V300"/>
+   <path class="s" d="M250 328H290"/>
+   <path class="s" d="M270 328V428M90 428H740M90 428V450M310 428V450M535 428V450M740 428V450"/>
+   <path class="s" d="M310 538V600"/>
+   <text class="lb" x="480" y="150" style="fill:var(--amber)">השערה, מחוזקת בשם חיים פלטה</text>
+   <text class="lb" x="398" y="294" text-anchor="end">רשומת 1899</text>
+   <text class="lb" x="153" y="272">רשומת 1899</text>
+   <text class="lb" x="278" y="412">נישאו בטרצ׳ין, 27.7.1899</text>
+   <rect class="bx h" x="340" y="56" width="260" height="72" rx="8"/>
+   <text class="nm" x="470" y="80" text-anchor="middle">פלטה ושרה (לבית פייבל) מרקוזה</text>
+   <text class="dt" x="470" y="97" text-anchor="middle">הורי מרדכי לבק, ורשה 1847</text>
+   <text class="dt" x="470" y="114" text-anchor="middle">פלטה: סוחר</text>
+   <rect class="bx" x="330" y="164" width="280" height="88" rx="8"/>
+   <text class="nm" x="470" y="188" text-anchor="middle">מרדכי לייב וגינדה מיכלה מרקוזה</text>
+   <text class="dt" x="470" y="205" text-anchor="middle">הורי חנוך · גרו בוורשה ב-1899</text>
+   <text class="dt" x="470" y="221" text-anchor="middle">כנראה מרדכי לבק (נולד 1847)</text>
+   <text class="dt" x="470" y="237" text-anchor="middle">והינדה מחלה לבית גולדפלד</text>
+   <rect class="bx" x="40" y="164" width="210" height="72" rx="8"/>
+   <text class="nm" x="145" y="188" text-anchor="middle">אברהם משה ושרה רצימור</text>
+   <text class="dt" x="145" y="205" text-anchor="middle">שרה לבית אלפוס</text>
+   <text class="dt" x="145" y="221" text-anchor="middle">סוחר · טרצ׳ין</text>
+   <rect class="bx" x="40" y="300" width="210" height="56" rx="8"/>
+   <text class="nm" x="145" y="324" text-anchor="middle">חיה פרל רצימור</text>
+   <text class="dt" x="145" y="341" text-anchor="middle">נולדה בערך 1880, טרצ׳ין</text>
+   <rect class="bx" x="290" y="300" width="230" height="88" rx="8"/>
+   <text class="nm" x="405" y="324" text-anchor="middle">חנוך מרקוזה</text>
+   <text class="dt" x="405" y="341" text-anchor="middle">נולד בערך 1879, ורשה</text>
+   <text class="dt" x="405" y="357" text-anchor="middle">סוחר טקסטיל, טרצ׳ין ווורשה</text>
+   <text class="dt" x="405" y="373" text-anchor="middle">בעל פאביה 36 (1930)</text>
+   <rect class="bx h" x="550" y="300" width="186" height="72" rx="8"/>
+   <text class="nm" x="643" y="324" text-anchor="middle">אחים (השערה)</text>
+   <text class="dt" x="643" y="341" text-anchor="middle">שיינדל, 1865</text>
+   <text class="dt" x="643" y="357" text-anchor="middle">שלמה יצחק, 1866</text>
+   <rect class="bx" x="15" y="450" width="150" height="72" rx="8"/>
+   <text class="nm" x="90" y="474" text-anchor="middle">ישראל</text>
+   <text class="dt" x="90" y="491" text-anchor="middle">נולד 3.9.1900, טרצ׳ין</text>
+   <text class="dt" x="90" y="507" text-anchor="middle">נפטר 21.12.1900</text>
+   <rect class="bx me" x="185" y="450" width="250" height="88" rx="8"/>
+   <text class="nm" x="310" y="474" text-anchor="middle">יצחק מאיר מרקוזה</text>
+   <text class="dt" x="310" y="491" text-anchor="middle" style="fill:var(--ink)">נולד 27.4.1904, טרצ׳ין</text>
+   <text class="dt" x="310" y="507" text-anchor="middle" style="fill:var(--ink)">סוחר בוורשה · עלה לארץ ב-1933</text>
+   <text class="dt" x="310" y="523" text-anchor="middle" style="fill:var(--ink)">אשתו הראשונה: דבורה זילברשטיין</text>
+   <rect class="bx" x="455" y="450" width="160" height="72" rx="8"/>
+   <text class="nm" x="535" y="474" text-anchor="middle">חיים פלטה</text>
+   <text class="dt" x="535" y="491" text-anchor="middle">נולד 6.2.1908, טרצ׳ין</text>
+   <text class="dt" x="535" y="507" text-anchor="middle">גורלו לא ידוע</text>
+   <rect class="bx" x="635" y="450" width="210" height="88" rx="8"/>
+   <text class="nm" x="740" y="474" text-anchor="middle">שמחה מרקוזה</text>
+   <text class="dt" x="740" y="491" text-anchor="middle">נולד 21.6.1909, טרצ׳ין</text>
+   <text class="dt" x="740" y="507" text-anchor="middle">כובען · היגר לקנדה ב-1930</text>
+   <text class="dt" x="740" y="523" text-anchor="middle" direction="rtl">טורונטו (שם חדש: Markus)</text>
+   <rect class="bx" x="225" y="600" width="170" height="56" rx="8"/>
+   <text class="nm" x="310" y="624" text-anchor="middle">חיים מרקוזה</text>
+   <text class="dt" x="310" y="641" text-anchor="middle">בנו של יצחק מאיר</text>
+  </svg></div>
+  <div class="folio">15</div>
+ </div>
+</section>
+
+<section class="page" aria-label="מה עוד פתוח, ומקורות">
+ <div class="sheet">
+  <div class="run"><span>נספח</span><span>מה עוד פתוח, ומקורות</span></div>
+  <h2>מה עוד פתוח</h2>
+  <ol>
+   <li><b>מי היו הוריו של מרדכי לייב?</b> רשומת הנישואים של מרדכי לבק והינדה מחלה (ורשה, בערך 1862–1864) תכריע.</li>
+   <li><b>לידת חנוך:</b> ורשה, בערך 1878–1881. לספרים אין אינדקס, וצריך לעבור עליהם ידנית.</li>
+   <li><b>פאביה 36:</b> ספר המשכנתאות 6770 יגלה מתי חנוך קנה את הבית ומה קרה לו.</li>
+   <li><b>מה עלה בגורלם של חנוך וחיה פרל?</b> עדיין לא נמצא עליהם שום תיעוד אחרי 1930.</li>
+   <li><b>יצחק מאיר בוורשה, 1920–1933:</b> כתובת, עבודה, ורשומת הנישואים עם דבורה זילברשטיין.</li>
+   <li><b>מה עלה בגורל חיים פלטה?</b> אחרי רשומת הלידה מ-1908 אין עליו שום תיעוד. אם נספה בשואה, אפשר למלא עליו דף עד ביד ושם.</li>
+   <li><b>תיק ההתאזרחות של שמחה בקנדה</b> (מספר 437710, ארכיון קנדה): בתיקים כאלה מפורטים בדרך כלל המגורים והעבודה במולדת.</li>
+   <li><b>רישום הדרכון של שמחה בוורשה, 1930:</b> בארכיון המדינה בוורשה.</li>
+   <li><b>"מארקוזע און אייזענבערג":</b> הרישום במרשם המסחרי יגלה אם זה היה חנוך.</li>
+  </ol>
+  <p>הפניות לארכיון המדינה בוורשה ולמכון ההיסטורי היהודי (ŻIH) נשלחו בנובמבר 2026, ועדיין ממתינות לתשובה. ארכיון גרודז׳יסק ענה ב-3.12.2026 שספרי האוכלוסין של טרצ׳ין מלפני 1947 לא נשמרו.</p>
+  <h3>מקורות ראשיים</h3>
+  <div class="scroll"><table>
+   <thead><tr><th>מקור</th><th>מה נמצא בו</th></tr></thead>
+   <tbody>
+    <tr><td><a href="https://skanoteka.genealodzy.pl/id1124">Skanoteka, ספרי הקהילה היהודית של טרצ׳ין</a></td><td>הנישואים ב-1899, לידות 1900, 1904, 1908 ו-1909, פטירה 1900, משפחת רצימור</td></tr>
+    <tr><td><a href="https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=paslisandborent&amp;IdNumber=5819197">ארכיון קנדה, רשימות נוסעים, פריט 5819197</a></td><td>שמחה מרקוזה מגיע לקוויבק, 1930</td></tr>
+    <tr><td>FamilySearch, סרט 008399606, תמונה 143</td><td>רשימת הנוסעים המקורית של שמחה</td></tr>
+    <tr><td>ארכיון המדינה, פריט 000csz7</td><td>הדרכון הפולני של יצחק מאיר</td></tr>
+    <tr><td>Polona: "כל ורשה" 1930, הודעות ציבוריות 1921 ו-1925, הלוח המסחרי 1913</td><td>עסקי חנוך ופאביה 36</td></tr>
+    <tr><td>JRI-Poland</td><td>41 רשומות מרקוזה בוורשה</td></tr>
+    <tr><td><a href="https://cemetery.jewish.org.pl/id_79455/info/">מצבת ישראל מרקוזי, אוקופובה</a></td><td>מרקוזה מוקדם בוורשה</td></tr>
+    <tr><td><a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">נייע פאלקסצייטונג, 5.1.1938</a></td><td>"מארקוזע און אייזענבערג"</td></tr>
+    <tr><td><a href="https://www.warszawa1939.pl/widok/pawia-0">warszawa1939.pl, רחוב פאביה</a></td><td>צילום הרחוב בתקופת המלחמה</td></tr>
+   </tbody></table></div>
+  <p style="font-size:15px;color:var(--mute);margin-top:18px">המחקר נערך בנובמבר–דצמבר 2026. הספרון יעודכן כשיגיעו תשובות מהארכיונים.</p>
+  <div class="folio">16</div>
+ </div>
+</section>
+
+</main>
+<nav class="bar" aria-label="ניווט בין הדפים">
+ <button id="prev" aria-label="הדף הקודם">→ הקודם</button>
+ <span class="count" id="count">דף 1 מתוך 16</span>
+ <button id="next" aria-label="הדף הבא">הבא ←</button>
+</nav>
+
+<style>
+.lb-wrap{position:fixed;inset:0;background:rgba(8,12,18,.92);display:none;z-index:9;flex-direction:column}
+.lb-wrap.on{display:flex}
+.lb-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 14px;color:#e8edf3;font-size:14px}
+.lb-top button{min-height:44px;min-width:44px;border-radius:22px;border:1px solid rgba(255,255,255,.4);background:transparent;color:#fff;font:600 16px Assistant,sans-serif;cursor:pointer;padding:0 16px}
+.lb-img{flex:1;overflow:auto;display:grid;place-items:center;padding:8px}
+.lb-img img{max-width:100%;max-height:100%;cursor:zoom-in;background:#fff}
+.lb-img.big img{max-width:none;max-height:none;cursor:zoom-out}
+</style>
+<div class="lb-wrap" id="lb" role="dialog" aria-modal="true" aria-label="תצוגה מוגדלת">
+ <div class="lb-top"><span id="lbcap"></span><span><button id="lbzoom">הגדלה</button> <button id="lbclose">סגירה ✕</button></span></div>
+ <div class="lb-img" id="lbbox"><img id="lbimg" alt=""></div>
+</div>
+
+<script>
+{
+const book=document.getElementById('book');
+const pages=[...book.querySelectorAll('.page')];
+const count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
+let cur=0;
+const show=i=>{cur=i;count.textContent='דף '+(i+1)+' מתוך '+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;};
+const go=i=>{i=Math.max(0,Math.min(pages.length-1,i));pages[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});show(i);};
+const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>.6)show(pages.indexOf(e.target));}},{root:book,threshold:[.6]});
+pages.forEach(p=>io.observe(p));
+prev.addEventListener('click',()=>go(cur-1));
+next.addEventListener('click',()=>go(cur+1));
+document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.go)));
+const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbbox=document.getElementById('lbbox'),lbcap=document.getElementById('lbcap'),lbzoom=document.getElementById('lbzoom');
+const open=img=>{lbimg.src=img.dataset.full||img.src;lbimg.alt=img.alt;lbcap.textContent=img.alt;lbbox.classList.remove('big');lbzoom.textContent='הגדלה';lb.classList.add('on');document.getElementById('lbclose').focus();};
+const close=()=>{lb.classList.remove('on');lbimg.removeAttribute('src');};
+const zoom=()=>{const b=lbbox.classList.toggle('big');lbzoom.textContent=b?'הקטנה':'הגדלה';};
+document.querySelectorAll('figure img,.photo img').forEach(img=>{img.addEventListener('click',()=>open(img));img.addEventListener('keydown',e=>{if(e.key==='Enter')open(img);});});
+document.getElementById('lbclose').addEventListener('click',close);
+lbzoom.addEventListener('click',zoom);
+lbimg.addEventListener('click',zoom);
+document.addEventListener('keydown',e=>{
+ if(lb.classList.contains('on')){if(e.key==='Escape')close();return;}
+ if(e.key==='ArrowLeft'){e.preventDefault();go(cur+1);}
+ else if(e.key==='ArrowRight'){e.preventDefault();go(cur-1);}
+});
+show(0);
+}
+</script>
+</body>
+</html>
