@@ -2,8 +2,8 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
 <title>ספרון משפחת מרקוזה</title>
 <meta name="claude:search" content="ספרון משפחתי מאויר בעברית: דפים שמדפדפים בהם מימין לשמאל, עם רשומות מקור, סימון ותרגום, ועץ משפחה. Family history booklet, genealogy book with page turning.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -50,6 +50,7 @@ td{border-bottom:1px solid var(--rule);padding:8px;vertical-align:top}
 .tag{display:inline-block;font-size:13px;font-weight:700;padding:1px 9px;border-radius:10px;white-space:nowrap;vertical-align:1px}
 .tag.p{background:var(--blue-t);color:var(--blue)}
 .tag.s{background:var(--blue-t);color:var(--blue);border:1px dashed var(--blue)}
+.tag.c{background:var(--blue-t);color:var(--blue);border:1px solid var(--blue)}
 .tag.h{background:var(--amber-t);color:var(--amber);border:1px dashed var(--amber)}
 figure{margin:18px 0 22px}
 figure img{display:block;width:100%;height:auto;border:1px solid var(--rule);background:#fff;cursor:zoom-in}
@@ -58,6 +59,20 @@ figcaption{font-size:14.5px;color:var(--mute);margin-top:8px;line-height:1.5}
 .note{border-inline-start:3px solid var(--amber);background:var(--amber-t);padding:10px 14px;margin:14px 0;font-size:16px}
 ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 @media(max-width:600px){body{font-size:16px}.sheet{padding-bottom:40px}.bar{padding-bottom:calc(env(safe-area-inset-bottom,0px) + 14px)!important}table{font-size:13.5px}th,td{padding:6px 4px}.page{padding:10px 8px 4px}.bar button{padding:0 12px}}
+</style>
+<style>
+.rg{max-width:640px;margin:16px auto 22px;font-size:15.5px;line-height:1.5}
+.rg .n{border:1.5px solid var(--ink);border-radius:8px;padding:8px 12px;text-align:center;background:var(--paper)}
+.rg .n b{display:block;font:700 18px/1.3 "Frank Ruhl Libre",serif}
+.rg .n small{display:block;font-size:14px;color:var(--mute)}
+.rg .n.me{border-color:var(--blue);background:var(--blue-t)}
+.rg .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rg .two .n{height:100%}
+.rg .e{margin-inline-start:26px;border-inline-start:4px solid var(--blue);padding:12px 16px}
+.rg .e.c{border-inline-start-style:dashed}
+.rg .e.s{border-inline-start:4px dotted var(--amber)}
+.rg .e ul{list-style:none;padding:0;margin:6px 0 0}.rg .e li{margin:0 0 6px}
+.rg .m{border:1.5px solid var(--blue);border-top:0;border-radius:0 0 8px 8px;margin:0 14px;padding:8px 12px;font-size:14.5px}
 </style>
 </head>
 <body>
@@ -81,11 +96,11 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <div>
     <h1>משפחת מרקוזה</h1>
     <p class="sub">מוורשה וטרצ׳ין לארץ ישראל: חנוך ויצחק מאיר מרקוזה</p>
-    <p class="by">ספרון מחקר משפחתי<br>על פי רשומות, מסמכים וארכיונים בפולין ובישראל<br>המחקר נעשה על ידי אסף מרקוזה, נינו של יצחק מאיר · דצמבר 2026</p>
+    <p class="by">ספרון מחקר משפחתי<br>על פי רשומות, מסמכים וארכיונים בפולין, בישראל ובקנדה<br>המחקר נעשה על ידי אסף מרקוזה, נינו של יצחק מאיר · דצמבר 2026</p>
    </div>
    <div class="photo"><img src="img/cover.jpg" data-full="img/passport-3.jpg" alt="יצחק מאיר מרקוזה, תמונת הדרכון" tabindex="0"><p>יצחק מאיר מרקוזה<br>מתוך דרכונו הפולני, 1934</p></div>
   </div>
-  <div class="cvfoot">להחלפת דף: החלקה, החצים בתחתית, או מקשי החצים במקלדת<br><span style="font-size:12.5px;opacity:.8">עודכן לאחרונה: 22 בדצמבר 2026</span></div>
+  <div class="cvfoot">להחלפת דף: החלקה, החצים בתחתית, או מקשי החצים במקלדת<br><span style="font-size:12.5px;opacity:.8">עודכן לאחרונה: 24 בדצמבר 2026</span></div>
  </div>
 </section>
 
@@ -106,35 +121,42 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
  <div class="sheet">
   <div class="run"><span>משפחת מרקוזה</span><span>עץ המשפחה</span></div>
   <h2>עץ המשפחה: הענף של חנוך</h2>
-  <p>על האנשים האלה מספר הספרון, והמסמכים עצמם מופיעים בפרק 3. העץ מציג רק את הענף של חנוך. קו רציף נשען על מסמך, וקו מקווקו הוא השערה שעוד צריך להוכיח. ארבעת הבנים מתועדים ברשומות הלידה של טרצ׳ין, והבת גינדה-מחלה בספר הלידות של ורשה (נמצאה בדצמבר 2026).</p>
+  <p>על האנשים האלה מספר הספרון, והמסמכים עצמם מופיעים בפרק 3. העץ מציג רק את הענף של חנוך. קו רציף נשען על מסמך, וקו מקווקו הוא קשר שעוד לא מוכח, ולידו כתוב כמה הוא בטוח. קרובים שהקשר אליהם פחות בטוח מופיעים במסגרת מקווקוות. ארבעת הבנים מתועדים ברשומות הלידה של טרצ׳ין, והבת גינדה-מחלה בספר הלידות של ורשה (נמצאה בדצמבר 2026).</p>
   <p class="treehint">אפשר לגרור את העץ לצדדים.</p>
-  <div class="scroll" id="treebox"><svg class="tree" viewBox="0 -65 1050 755" role="img" aria-label="עץ משפחת מרקוזה, הענף של חנוך" style="min-width:780px">
+  <div class="scroll" id="treebox"><svg class="tree" viewBox="0 -65 1050 755" role="img" aria-label="עץ משפחת מרקוזה, הענף של חנוך" style="min-width:740px">
    <path class="hl" d="M470 128V164"/>
    <path class="hl" d="M470 22V56"/>
-   <rect class="bx h" x="330" y="-50" width="280" height="72" rx="8"/>
-   <text class="nm" x="470" y="-26" text-anchor="middle">מרדכי שעיה ושיינדלה מרקוזה</text>
-   <text class="dt" x="470" y="-9" text-anchor="middle">רחוב ריבאקי, ורשה, 1830</text>
-   <text class="dt" x="470" y="8" text-anchor="middle">כנראה הורי פלטה · הקשר מהאינדקס בלבד</text>
-   <text class="lb" x="480" y="44" style="fill:var(--amber)">השערה</text>
+   <path class="hl" d="M470 39H800V56"/>
+   <rect class="bx" x="330" y="-50" width="280" height="72" rx="8"/>
+   <text class="nm" x="470" y="-26" text-anchor="middle" direction="rtl">מרדכי שעיה ושיינדלה מרקוזה</text>
+   <text class="dt" x="470" y="-9" text-anchor="middle" direction="rtl">הוא: נולד בערך 1778, לבלר · היא: כנראה בת יואל</text>
+   <text class="dt" x="470" y="8" text-anchor="middle" direction="rtl">ורשה, רחוב ריבאקי 1830, קלופוט 1836</text>
+   <text class="lb" x="460" y="34" text-anchor="end" style="fill:var(--blue)">מוכח במצבה: חיים פלטיאל בן מרדכי</text>
+   <text class="lb" x="460" y="49" text-anchor="end" style="fill:var(--amber)">כמעט ודאי: שזה פלטה, ושאביו מרדכי שעיה</text>
+   <text class="lb" x="810" y="51" style="fill:var(--amber)">השערה</text>
+   <rect class="bx h" x="690" y="56" width="220" height="56" rx="8"/>
+   <text class="nm" x="800" y="80" text-anchor="middle" direction="rtl">דניאל מרקוזה</text>
+   <text class="dt" x="800" y="97" text-anchor="middle" direction="rtl">נולד בערך 1817 · אולי אח של פלטה</text>
    <path class="s" d="M470 252V276H405V300"/>
-   <path class="hl" d="M470 276H643V300"/>
+   <path class="hl" d="M470 276H665V300"/>
    <path class="s" d="M145 236V300"/>
    <path class="s" d="M250 328H290"/>
    <path class="s" d="M270 328V428M90 428H930M90 428V450M270 428V450M500 428V450M725 428V450M930 428V450"/>
    <path class="s" d="M500 538V600"/>
-   <text class="lb" x="480" y="150" style="fill:var(--amber)">השערה חזקה, מחוזקת במצבה ובשם חיים פלטה</text>
+   <text class="lb" x="480" y="142" style="fill:var(--blue)">מוכח: מרדכי אריה הוא בן חיים פלטיאל</text>
+   <text class="lb" x="480" y="157" style="fill:var(--amber)">כמעט ודאי: שהוא מרדכי לייב, אביו של חנוך</text>
    <text class="lb" x="398" y="294" text-anchor="end">רשומת 1899</text>
    <text class="lb" x="153" y="272">רשומת 1899</text>
    <text class="lb" x="278" y="412">נישאו בטרצ׳ין, 27.7.1899</text>
-   <rect class="bx h" x="340" y="56" width="260" height="72" rx="8"/>
-   <text class="nm" x="470" y="80" text-anchor="middle">פלטה ושרה מרקוזה</text>
-   <text class="dt" x="470" y="97" text-anchor="middle">הורי מרדכי לבק, ורשה 1847</text>
-   <text class="dt" x="470" y="114" text-anchor="middle">נקרא גם פלטה מרקוס, אורדינצקה 7</text>
+   <rect class="bx" x="330" y="56" width="280" height="72" rx="8"/>
+   <text class="nm" x="470" y="80" text-anchor="middle" direction="rtl">פלטה (חיים פלטיאל) ושרה מרקוזה</text>
+   <text class="dt" x="470" y="97" text-anchor="middle" direction="rtl">הוא: נולד בערך 1827 · נקרא גם מרקוס</text>
+   <text class="dt" x="470" y="114" text-anchor="middle" direction="rtl">נפטר כנראה בין 1905 ל-1908</text>
    <rect class="bx" x="330" y="164" width="280" height="88" rx="8"/>
    <text class="nm" x="470" y="188" text-anchor="middle">מרדכי לייב וגינדה מיכלה מרקוזה</text>
    <text class="dt" x="470" y="205" text-anchor="middle">הורי חנוך · גרו בוורשה ב-1899</text>
-   <text class="dt" x="470" y="221" text-anchor="middle">הוא: כנראה מרדכי לבק, 1847–1911</text>
-   <text class="dt" x="470" y="237" text-anchor="middle">היא: לבית שידלובר, נפטרה 11.1.1901</text>
+   <text class="dt" x="470" y="221" text-anchor="middle">הוא: כמעט ודאי מרדכי לבק (מרדכי אריה), 1847–1911</text>
+   <text class="dt" x="470" y="237" text-anchor="middle">היא: כמעט ודאי לבית שידלובר, נפטרה 11.1.1901</text>
    <rect class="bx" x="40" y="164" width="210" height="72" rx="8"/>
    <text class="nm" x="145" y="188" text-anchor="middle">אברהם משה ושרה רצימור</text>
    <text class="dt" x="145" y="205" text-anchor="middle">שרה לבית אלפוס</text>
@@ -146,11 +168,11 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <text class="nm" x="405" y="324" text-anchor="middle">חנוך מרקוזה</text>
    <text class="dt" x="405" y="341" text-anchor="middle">נולד בערך 1879, ורשה</text>
    <text class="dt" x="405" y="357" text-anchor="middle">סוחר טקסטיל, טרצ׳ין ווורשה</text>
-   <text class="dt" x="405" y="373" text-anchor="middle">בעל פאביה 36 (1930)</text>
-   <rect class="bx h" x="550" y="300" width="186" height="72" rx="8"/>
-   <text class="nm" x="643" y="324" text-anchor="middle">אחים (השערה)</text>
-   <text class="dt" x="643" y="341" text-anchor="middle">שיינדל, 1865</text>
-   <text class="dt" x="643" y="357" text-anchor="middle">שלמה יצחק, 1866</text>
+   <text class="dt" x="405" y="373" text-anchor="middle">כנראה בעל פאביה 36 (1930)</text>
+   <rect class="bx h" x="550" y="300" width="230" height="72" rx="8"/>
+   <text class="nm" x="665" y="324" text-anchor="middle" direction="rtl">אחים (השערה)</text>
+   <text class="dt" x="665" y="341" text-anchor="middle" direction="rtl">יעקב שולים, 1865–1935</text>
+   <text class="dt" x="665" y="357" text-anchor="middle" direction="rtl">שלמה יצחק, 1866</text>
    <rect class="bx" x="15" y="450" width="150" height="72" rx="8"/>
    <text class="nm" x="90" y="474" text-anchor="middle">ישראל</text>
    <text class="dt" x="90" y="491" text-anchor="middle">נולד 3.9.1900, טרצ׳ין</text>
@@ -168,11 +190,12 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <text class="nm" x="725" y="474" text-anchor="middle">חיים פלטה</text>
    <text class="dt" x="725" y="491" text-anchor="middle">נולד 6.2.1908, טרצ׳ין</text>
    <text class="dt" x="725" y="507" text-anchor="middle">גורלו לא ידוע</text>
-   <rect class="bx" x="825" y="450" width="210" height="88" rx="8"/>
+   <rect class="bx me" x="825" y="450" width="210" height="106" rx="8"/>
    <text class="nm" x="930" y="474" text-anchor="middle">שמחה מרקוזה</text>
-   <text class="dt" x="930" y="491" text-anchor="middle">נולד 21.6.1909, טרצ׳ין</text>
-   <text class="dt" x="930" y="507" text-anchor="middle">כובען · היגר לקנדה ב-1930</text>
-   <text class="dt" x="930" y="523" text-anchor="middle" direction="rtl">טורונטו (שם חדש: Marcus)</text>
+   <text class="dt" x="930" y="491" text-anchor="middle">נולד 21.4.1909, טרצ׳ין</text>
+   <text class="dt" x="930" y="507" text-anchor="middle" direction="rtl">היגר לקנדה ב-1930 · Samuel Marcus</text>
+   <text class="dt" x="930" y="523" text-anchor="middle" direction="rtl">נפטר 28.2.1983, טורונטו</text>
+   <text class="dt" x="930" y="539" text-anchor="middle" direction="rtl">אשתו: אסתר מרקוס</text>
    <rect class="bx" x="415" y="600" width="170" height="56" rx="8"/>
    <text class="nm" x="500" y="624" text-anchor="middle">חיים מרקוזה</text>
    <text class="dt" x="500" y="641" text-anchor="middle">בנו של יצחק מאיר</text>
@@ -200,13 +223,16 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <button data-go="1"><span class="n"></span><span><b>עץ המשפחה</b><br><span>הענף של חנוך, במבט אחד</span></span><span class="pg">2</span></button>
    <button data-go="3"><span class="n">1</span><span><b>השם מרקוזה</b><br><span>מה הוא אומר, מתי נוצר, ואיפה חיו משפחות מרקוזה בפולין</span></span><span class="pg">4</span></button>
    <button data-go="6"><span class="n">2</span><span><b>טרצ׳ין וורשה</b><br><span>העיירה של משפחת האם והעיר של משפחת האב</span></span><span class="pg">7</span></button>
-   <button data-go="8"><span class="n">3</span><span><b>חנוך ויצחק מאיר</b><br><span>החתונה, הילדים והאחים, חנויות הבדים, הבית ברחוב פאביה, הורי חנוך, רחוב אורדינצקה, הדורות שלפני כן והדרכון</span></span><span class="pg">9</span></button>
-   <button data-go="17"><span class="n"></span><span><b>מה עוד פתוח, ומקורות</b></span><span class="pg">18</span></button>
+   <button data-go="8"><span class="n">3</span><span><b>חנוך ויצחק מאיר</b><br><span>החתונה, הילדים והאחים, שמחה ואסתר בקנדה, חנויות הבדים, הבית ברחוב פאביה, הורי חנוך, רחוב אורדינצקה, הדורות שלפני כן והדרכון</span></span><span class="pg">9</span></button>
+   <button data-go="19"><span class="n"></span><span><b>מה עוד פתוח, ומקורות</b></span><span class="pg">20</span></button>
   </div>
   <h3>איך לקרוא את הממצאים</h3>
   <div class="legend">
-   <div><span class="tag p">מוכח</span> כתוב במפורש במסמך מקורי שקראנו.</div>
+   <div><span class="tag p">מוכח</span> כתוב במפורש במסמך מקורי שקראנו, או במקור שארכיון או צוות מאגר בתי הקברות בדקו ותיארו לנו במכתב.</div>
+   <div><span class="tag c">כמעט ודאי</span> כמה מסמכים נפרדים מתאימים זה לזה כמעט בכל פרט, וחסר רק מסמך אחד שמחבר ביניהם.</div>
    <div><span class="tag s">השערה חזקה</span> כמה מסמכים מתאימים זה לזה, אבל אין מסמך אחד שקובע את זה.</div>
+   <div><span class="tag s">אושר במשפחה</span> המסמכים מתאימים והמשפחה מאשרת, אבל אין מסמך אחד שקובע את זה.</div>
+   <div><span class="tag s">עדות משפחתית</span> כך מספרים במשפחה. אין לכך צילום של מסמך.</div>
    <div><span class="tag h">השערה</span> כיוון סביר שעוד צריך לבדוק.</div>
    <div><span class="tag h">אינדקס בלבד</span> ראינו שורה באינדקס, ולא את המסמך עצמו.</div>
   </div>
@@ -219,13 +245,21 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
  <div class="sheet">
   <div class="run"><span>פרק 1</span><span>השם מרקוזה</span></div>
   <h2>פרק 1: השם מרקוזה</h2>
-  <p class="lead">מרקוזה (Markuze) הוא הכתיב הפולני של שם המשפחה היהודי Marcuse, שבא מהשם הלטיני Marcus. אצל יהודי אשכנז שימש Marcus ככינוי הלועזי של השם מרדכי. לכן משמעות השם היא כנראה "של מרדכי".</p>
+  <p class="lead">מרקוזה (Markuze) הוא הכתיב הפולני של שם המשפחה היהודי Marcuse, שבא מהשם הלטיני Marcus. אצל יהודי אשכנז שימש Marcus ככינוי הלועזי של השם מרדכי. לכן משמעות השם היא כנראה "של מרדכי". זה לא שינוי שם: Marcus היה שם לועזי שנשאו לצד השם העברי, וממנו נוצר שם המשפחה.</p>
   <h3>מה פירוש השם</h3>
   <ul>
-   <li><b>השורש:</b> בתפוצות שימש השם Marcus ככינוי (שם לועזי) לשמות משה, מרדכי, מנשה ומנחם. מהכינויים האלה נוצרו שמות משפחה, והקשר החזק ביותר הוא למרדכי.</li>
+   <li><b>השורש:</b> בתפוצות שימש השם Marcus ככינוי (שם לועזי) לשמות מרדכי, משה, מנשה ומנחם. מהכינויים האלה נוצרו שמות משפחה, והקשר החזק ביותר הוא למרדכי (ראו "מאיפה זה ידוע").</li>
    <li><b>מגרמנית לפולנית:</b> בגרמניה נכתב השם Marcuse, כמו אצל הפילוסוף הרברט מרקוזה. בפולין כתבו אותו לפי הכתיב הפולני, Markuze, כי z בפולנית נשמעת כמו ז.</li>
    <li><b>אצלנו במשפחה:</b> השם מרדכי חוזר. אביו של חנוך נקרא מרדכי לייב, ועזריאל מרקוזה מוורשה (נפטר 1889) היה בן מרדכי. זה מתאים להסבר, אבל לא מוכיח שהשם ניתן על שם אב קדמון מסוים. <span class="tag h">השערה</span></li>
   </ul>
+  <h3 id="name-source">מאיפה זה ידוע</h3>
+  <ul>
+   <li><b>המילונים של אלכסנדר ביידר</b>, חוקר שמות משפחה יהודיים: Marcus הוא לרוב הכינוי הלועזי של מרדכי. השימוש בו למשה או למנחם נדיר. כך לפי מאמרה של מישלין גוטמן באתר <a href="https://www.genami.org/en/culture/origin-of-jewish-names.php">GenAmi</a>. את המילונים עצמם לא ראינו.</li>
+   <li><b>אנו, מוזיאון העם היהודי</b> (בית התפוצות): Marcus בא מלטינית ושימש ככינוי למשה, מרדכי, מנשה ומנחם, ומהכינויים נוצרו שמות משפחה (<a href="https://dbs.anumuseum.org.il/skn/en/c6/e142020/Family_Name/MARCEAU">הערך Marceau</a>).</li>
+   <li><b>דוגמה מ-1790, מודפסת:</b> הרופא משה מרקוזה (<a href="#marcuse-1790">דף 5</a>). בספר שלו כתוב שכולם קראו לו "מרקוזי", ושאביו היה הרב מרדכי. זה מתאים להסבר, אבל לא מוכיח אותו לבדו, כי Marcus שימש לפעמים גם ככינוי למשה.</li>
+  </ul>
+  <figure><img src="img/name-1790-approbation-ann.jpg" alt="הסכמת הרב מטוריסק: משה הנקרא בפי כל מרקוזי, בן הרב מרדכי" loading="lazy" tabindex="0"><figcaption>הסכמת הרב מטוריסק לספר, 1790: "משה הנקרא בפי כל מארקוזי", בן הרב מרדכי, עם סימון והסבר. מקור: <a href="https://sammlungen.ub.uni-frankfurt.de/jd/content/pageview/1737894">ספריית האוניברסיטה פרנקפורט</a>.</figcaption></figure>
+  <figure><img src="img/name-1790-title-ann.jpg" alt="שער ספר רפואות עזר ישראל, פוריצק 1790, משה הנקרא מרקוזי" loading="lazy" tabindex="0"><figcaption>שער הספר, פוריצק 1790, עם סימון והסבר. מקור: <a href="https://sammlungen.ub.uni-frankfurt.de/jd/content/pageview/1737893">ספריית האוניברסיטה פרנקפורט</a>.</figcaption></figure>
   <h3>הכתיבים שנמצאו ברשומות</h3>
   <div class="scroll"><table>
    <thead><tr><th>שפה</th><th>כתיב</th></tr></thead>
@@ -238,17 +272,17 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    </tbody></table></div>
   <h3 id="spelling">אותה משפחה, סיומות שונות: E, A, I ו-S</h3>
   <p>במסמכים שקראנו השם מסתיים לפעמים ב-E, לפעמים ב-A ולפעמים ב-I או Y, ויש גם "מרקוס". כך הוא נראה במסמכים עצמם:</p>
-  <figure><img src="img/spelling-ann.jpg" alt="קטעים משמונה מסמכים, עם שם המשפחה בסיומות שונות" loading="lazy" tabindex="0"><figcaption>שם המשפחה בשמונה מסמכים, 1847–1913. המסגרת מסמנת את השם. המסמכים המלאים, עם המקורות, נמצאים בדפים שמצוינים ליד כל קטע.</figcaption></figure>
+  <figure><img src="img/spelling-ann.jpg" alt="קטעים משמונה מסמכים, עם שם המשפחה בסיומות שונות" loading="lazy" tabindex="0"><figcaption>שם המשפחה בשמונה מסמכים, 1847–1913. המסגרת מסמנת את השם. המסמכים המלאים, עם המקורות, נמצאים בדפים שמצוינים ליד כל קטע. תצלום המצבה שייך ל<a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>, ומופיע כאן באישורם, לשימוש לא מסחרי.</figcaption></figure>
 
   <p><b>איך יודעים שאלה אותם אנשים?</b> לא לפי הדמיון בשם, אלא לפי שאר הפרטים ברשומות:</p>
   <ul>
    <li><b>פלטה:</b> "מרקוס" ב-1865 ו-"Маркуз[и?]" ב-1880. אותו מקצוע, אותה אישה ואותו מספר בית. <span class="tag p">מוכח</span></li>
    <li><b>הינדא מיכלא (גינדה):</b> "מרקוס" ברשומת הפטירה ו"מארקאזע" על המצבה. אותו אב, אותו בעל ואותו תאריך. <span class="tag p">מוכח</span></li>
-   <li><b>מרדכי לבק:</b> Markuza ב-1847 ו-Markuzy ב-1866. אותו שם כפול וגיל קרוב. <span class="tag s">השערה חזקה</span></li>
-   <li><b>חנוך:</b> חתם עם E. הקשר שלו לפלטה ולמרדכי לבק הוא <span class="tag s">השערה חזקה</span> (ראו <a href="#ginda-1901">דף 14</a>).</li>
+   <li><b>מרדכי לבק:</b> Markuza ב-1847 ו-Markuzy ב-1866. אותו שם כפול וגיל קרוב. <span class="tag c">כמעט ודאי</span></li>
+   <li><b>חנוך:</b> חתם עם E. הקשר שלו לפלטה ולמרדכי לבק הוא <span class="tag c">כמעט ודאי</span> (ראו <a href="#ginda-1901">דף 16</a>).</li>
   </ul>
   <p><b>למה זה קרה?</b> כנראה כי הפקידים רשמו את השם לפי השמיעה, בפולנית או ברוסית. <span class="tag h">השערה</span> בנוסף, בפולנית הסיומת משתנה לפי הדקדוק, ולכן לא תמיד אפשר לדעת מה הייתה צורת היסוד.</p>
-  <div class="note"><b>חשוב:</b> כתיב דומה לבדו לא מוכיח קרבה. למשל, "Markuzy Sz." מרחוב טווארדה 10 לא מוכר לנו כבן משפחה, וגם "מרקוס" היה שם נפוץ.</div>
+  <div class="note"><b>חשוב:</b> כתיב דומה לבדו לא מוכיח קרבה. למשל, "מרקוס" היה שם נפוץ, ורוב בני מרקוס בוורשה אינם קשורים אלינו.</div>
   <h3>מתי נוצר השם</h3>
   <p>יהודי פרוסיה קיבלו שמות משפחה קבועים משנות ה-1790. ביהודי מרכז פולין (דוכסות ורשה ואחריה פולין הקונגרסאית) זה קרה בעיקר בשנים 1808–1821. כלומר, השם בן כמאתיים שנה, ומקורו כנראה באזורים שדיברו גרמנית או בפרוסיה.</p>
   <div class="folio">4</div>
@@ -259,19 +293,19 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
  <div class="sheet">
   <div class="run"><span>פרק 1</span><span>השם מרקוזה</span></div>
   <h2>האזכורים המוקדמים ביותר</h2>
-  <h3>משה מרקוזה, רופא, 1790</h3>
+  <h3 id="marcuse-1790">משה מרקוזה, רופא, 1790</h3>
   <p>משה מרקוזה (Moses Marcuse) נולד בשנות ה-1740, למד רפואה בקניגסברג, ובשנת 1774 הגיע לפולין. הוא עבד כרופא בקופיס שליד שקלוב, ואחר כך בטוריסק שבווהלין (<a href="https://yleksikon.blogspot.com/2017/08/moyshe-markuze-moses-marcuse.html">לקסיקון היידיש</a>).</p>
   <ul>
    <li>ב-1790 הדפיס בפוריצק את "ספר רפואות הנקרא עזר ישראל", ספר רפואה ביידיש לאנשים שאין לידם רופא (<a href="https://www.deutsche-digitale-bibliothek.de/item/ASLVGO6BH6FPES6A5M3HFX4V6GPRRKEM">הספרייה הדיגיטלית הגרמנית</a>). הוא נחשב לאחד מחלוצי ההשכלה במזרח אירופה (<a href="https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/marcuse-moses">Encyclopedia.com</a>).</li>
-   <li>בהסכמות לספר הוא נקרא "משה בן מרדכי", וזו עדות ישירה לקשר בין Marcuse לבין השם מרדכי (<a href="https://onthemainline.blogspot.com/2012/04/when-hocus-pocus-peddlers-would.html">On the Main Line</a>).</li>
+   <li>בהסכמות לספר הוא נקרא "משה בן מרדכי", וזה מתאים לקשר בין Marcuse לבין השם מרדכי. הצילום <a href="#name-source">בדף 4</a> (<a href="https://onthemainline.blogspot.com/2012/04/when-hocus-pocus-peddlers-would.html">On the Main Line</a>).</li>
    <li>על מקום הולדתו יש מחלוקת: גרמניה לפי האנציקלופדיה, סלונים לפי מקור אחר.</li>
    <li>הוא <b>לא קשור</b> באופן מוכח למשפחה שלנו. הוא רק מראה שהשם נכתב "מרקוזה" ביידיש כבר ב-1790.</li>
   </ul>
   <h3>בוורשה, מאז 1830</h3>
-  <p>הרשומה הקדומה ביותר שראינו היא מ-<b>10 בינואר 1830</b>: רישום הלידה המאוחר של שרה, בת מרדכי שעיה מרקוזה ושיינדלה, שנולדה ב-1820 (ראו <a href="#generations">"הדורות שלפני כן"</a>). <span class="tag p">מוכח</span> באינדקס של JRI-Poland מופיעה גם פטירתו של הרשל מרקוזה, בן מרדך ושיינדלה, ב-1836. לפי שמות ההורים, אולי הוא אחיה. <span class="tag h">השערה</span> במאגר יש 41 רשומות מרקוזה מוורשה (נבדק ב-7.12.2026), והן מתחלקות לכמה ענפים: דניאל וחנה, עזריאל ומטלה, פלטה ושרה, ומרדכי לבק, שהוא כנראה הענף שלנו.</p>
+  <p>הרשומה הקדומה ביותר שראינו היא מ-<b>10 בינואר 1830</b>: רישום הלידה המאוחר של שרה, בת מרדכי שעיה מרקוזה ושיינדלה, שנולדה ב-1820 (ראו <a href="#generations">"הדורות שלפני כן"</a>). <span class="tag p">מוכח</span> גם רשומת הפטירה של אחיה הקטן, הרשק מרקוזה, נמצאה: הוא נפטר ב-1836 בגיל שלוש. <span class="tag p">מוכח</span> במאגר יש 41 רשומות מרקוזה מוורשה (נבדק ב-7.12.2026), והן מתחלקות לכמה ענפים: דניאל וחנה, עזריאל ומטלה, פלטה ושרה, ומרדכי לבק. פלטה ומרדכי לבק הם כמעט ודאי הענף שלנו.</p>
   <ul>
-   <li><b>עזריאל מרקוזה</b>, נולד בערך ב-1812, נפטר ב-1889. בן מרדכי (בנימין) ולאה, גר ברחוב מילה. <span class="tag p">מוכח</span> (רשומת פטירה 105/1889)</li>
-   <li><b>ישראל מרקוזי</b>, נולד בערך ב-1821, נפטר ב-1894. קבור בבית הקברות היהודי באוקופובה (<a href="https://cemetery.jewish.org.pl/id_79455/info/">מצבה 79455</a>). המצבה צולמה ב-2011 במסגרת המחקר.</li>
+   <li><b>עזריאל מרקוזה</b>, נולד בערך ב-1812, נפטר ב-1889. בן מרדכי (בנימין) ולאה, גר ברחוב מילה (רשומת פטירה 105/1889). <span class="tag h">אינדקס בלבד</span> הפטירה מופיעה גם ב"הצפירה", 14.3.1889: "עזריאל מארקוזע, שכיר יום", בן 77.</li>
+   <li><b>ישראל מרקוזי</b>, נולד בערך ב-1821, נפטר ב-1894. קבור בבית הקברות היהודי באוקופובה (<a href="https://cemetery.jewish.org.pl/id_79455/info/">מצבה 79455</a>). אסף צילם את המצבה ב-2011.</li>
    <li><b>משפחת Markuse, בני מרדכי</b>, עם קבורות באוקופובה מ-1840 עד 1911.</li>
   </ul>
   <div class="folio">5</div>
@@ -296,6 +330,23 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    </tbody></table></div>
   <h3>הכפר Markuzy לא קשור לשם</h3>
   <p>בצפון-מזרח פולין יש כפר קטן בשם Markuzy. שמו בגרמנית היה Markhausen, "בתים בגבול", ואת שמו הפולני הוא קיבל רק ב-1945. שם המשפחה מתועד הרבה לפני כן ובא ממרקוס, ולכן <b>אין קשר</b> בין הכפר לשם המשפחה.</p>
+  <figure><svg viewBox="0 0 385 350" role="img" aria-label="מפת פולין: ורשה, טרצ'ין והכפר Markuzy, כ-225 ק״מ צפונית לוורשה" style="display:block;width:100%;max-width:470px;height:auto;margin:0 auto;direction:ltr;font-family:Assistant,sans-serif">
+    <rect x="0" y="0" width="385" height="350" fill="var(--blue-t)" rx="4"/>
+    <path d="M333.5 203.1 L335.2 206.7 L335.9 209.5 L335.2 211.7 L335.4 213.9 L336.9 216.2 L341.8 223.4 L344.2 230.4 L345.7 233.1 L349.2 236.6 L349.5 238.1 L348.1 239.4 L347.0 239.6 L346.1 239.9 L345.5 241.1 L346.4 242.5 L347.6 244.4 L349.2 249.9 L349.0 254.4 L347.8 255.6 L346.3 258.2 L345.3 260.7 L336.9 262.4 L334.9 265.0 L330.3 270.0 L327.2 273.0 L322.6 278.2 L315.3 287.2 L312.6 291.0 L310.6 294.2 L304.7 302.5 L302.9 306.0 L303.3 308.8 L305.2 315.6 L305.6 318.7 L305.2 321.5 L304.6 324.0 L304.7 325.1 L306.5 326.9 L309.2 329.8 L309.4 330.7 L309.0 332.0 L308.0 332.9 L304.6 331.9 L300.7 330.0 L299.4 330.2 L297.3 329.8 L288.6 326.0 L282.8 323.1 L282.2 321.2 L281.1 318.4 L278.6 316.1 L272.9 314.1 L270.6 312.6 L261.3 311.7 L257.3 311.7 L254.5 312.3 L252.6 312.3 L250.1 316.3 L248.4 317.5 L245.9 317.6 L243.7 316.9 L241.4 314.8 L237.8 313.6 L235.2 314.2 L233.3 313.7 L231.6 313.6 L231.0 314.0 L229.7 314.0 L227.8 315.0 L225.7 316.4 L223.3 317.5 L221.5 319.9 L219.9 324.6 L215.4 322.5 L213.9 323.4 L211.8 324.0 L210.3 323.4 L210.6 321.8 L211.3 320.0 L211.3 317.4 L210.8 314.6 L209.4 313.7 L207.3 313.4 L206.2 312.9 L206.1 311.9 L205.1 310.7 L203.2 307.8 L201.4 304.0 L200.2 302.9 L198.4 304.7 L195.8 306.7 L194.1 307.4 L190.9 313.2 L185.1 313.4 L184.7 310.7 L184.1 308.1 L180.7 307.4 L180.6 305.9 L179.9 302.1 L173.1 294.6 L172.3 291.5 L172.5 290.3 L172.1 288.3 L170.6 287.1 L165.2 285.6 L163.8 286.5 L162.6 285.6 L160.6 283.8 L157.2 282.4 L156.9 281.6 L155.6 280.3 L155.0 280.2 L154.5 280.9 L153.5 282.0 L150.0 283.4 L148.7 282.9 L147.4 281.7 L145.9 279.0 L143.8 276.8 L142.1 275.9 L141.1 274.7 L140.9 273.8 L144.8 271.9 L145.6 270.0 L145.1 266.5 L144.5 266.0 L143.0 267.2 L139.8 268.3 L136.8 268.8 L135.3 268.8 L126.9 262.3 L121.4 260.4 L118.2 259.8 L117.9 260.4 L119.3 264.0 L121.8 268.5 L121.7 269.7 L118.7 271.5 L117.0 272.3 L115.0 273.8 L113.2 276.0 L111.8 276.9 L110.5 276.7 L109.1 275.7 L105.6 269.1 L101.2 264.0 L100.7 262.9 L99.4 262.7 L97.4 261.5 L96.8 260.0 L97.7 258.4 L99.1 256.9 L101.4 256.0 L102.2 255.1 L102.6 253.8 L103.5 252.2 L103.2 251.6 L101.6 249.7 L99.1 247.9 L92.2 249.2 L90.3 250.2 L89.2 249.0 L88.4 247.1 L86.6 246.8 L84.2 245.1 L81.4 243.5 L78.6 243.1 L72.9 240.7 L70.6 240.6 L69.4 239.8 L68.0 238.0 L66.9 236.1 L66.3 232.2 L62.0 230.4 L57.8 229.3 L57.5 229.8 L57.7 233.8 L57.5 235.9 L54.7 237.2 L51.9 237.3 L52.1 236.7 L55.4 229.5 L56.9 225.1 L58.5 216.9 L56.5 210.4 L56.0 207.4 L55.0 205.9 L49.2 202.8 L48.8 201.7 L49.6 197.4 L49.2 195.6 L47.8 193.7 L46.0 189.9 L45.3 186.7 L47.6 182.9 L48.2 180.2 L49.2 176.4 L50.0 174.3 L50.1 173.7 L48.6 172.3 L48.2 170.2 L48.6 167.2 L47.8 165.0 L45.7 163.6 L44.4 161.7 L43.8 159.3 L44.2 155.6 L45.8 150.5 L42.5 144.4 L34.1 137.3 L30.1 132.3 L30.4 129.5 L32.2 126.9 L35.4 124.6 L37.8 120.5 L39.2 115.7 L39.2 114.7 L39.3 111.3 L35.6 97.1 L35.0 93.5 L34.5 89.2 L34.3 88.1 L41.6 91.1 L44.7 92.8 L44.3 90.9 L43.7 89.2 L44.1 86.8 L43.9 83.2 L37.2 81.3 L32.8 80.7 L32.3 78.2 L32.8 76.6 L34.0 77.5 L38.3 77.9 L48.9 73.0 L67.2 66.7 L86.8 60.8 L91.4 60.1 L96.0 58.9 L97.7 56.7 L99.4 55.2 L102.1 51.3 L107.9 45.2 L118.4 43.0 L122.3 40.1 L130.4 36.1 L149.0 31.5 L156.8 30.5 L164.4 30.4 L171.2 34.0 L178.4 38.4 L179.7 41.1 L175.8 39.4 L170.1 35.4 L168.0 35.3 L172.9 47.3 L175.5 51.6 L180.8 54.8 L185.3 55.9 L199.1 53.9 L204.0 51.4 L205.4 50.1 L206.7 50.8 L215.7 51.4 L224.8 52.1 L239.4 52.9 L254.6 53.6 L270.4 54.4 L287.5 55.3 L305.5 55.8 L306.6 55.4 L308.5 53.4 L310.7 53.7 L313.4 54.9 L314.6 55.9 L315.2 57.0 L315.5 58.2 L316.9 58.4 L319.6 59.4 L323.2 61.5 L326.0 63.6 L328.7 66.5 L329.5 69.9 L329.6 73.7 L329.4 76.1 L329.6 77.1 L333.3 94.8 L339.4 111.9 L341.6 120.2 L342.5 124.6 L343.2 130.9 L343.5 135.4 L343.4 137.9 L343.0 141.4 L341.2 143.5 L329.5 149.3 L327.3 151.2 L323.8 155.7 L320.7 160.4 L319.9 162.0 L319.7 163.1 L320.4 164.6 L324.6 167.2 L328.8 169.2 L330.2 170.7 L333.3 172.6 L334.4 174.4 L335.0 175.9 L335.0 179.4 L333.6 184.3 L334.2 187.9 L332.7 190.4 L331.6 193.1 L331.4 197.8 L333.5 203.1Z" fill="var(--paper)" stroke="var(--mute)" stroke-width="1.5"/>
+    <path d="M180.0 285.9 L184.1 285.5M182.2 300.5 L179.3 291.5 L178.7 287.8 L180.0 285.9M184.1 285.5 L188.3 284.5 L190.6 282.7 L192.5 279.8 L197.2 279.6 L204.8 282.0 L213.3 281.7 L227.4 277.0 L234.8 274.9 L238.7 272.2 L241.7 268.4 L246.4 266.0 L252.7 265.0 L259.4 262.0 L266.3 256.8 L271.6 251.5 L275.2 246.2 L276.5 238.0 L275.4 227.0 L275.2 220.2 L275.9 217.6 L277.5 215.0 L280.0 212.6 L280.9 209.9 L280.0 207.0 L278.8 205.4 L277.4 205.1 L276.7 203.9 L276.5 201.8 L273.5 199.3 L267.8 196.3 L264.6 193.4 L263.9 190.3 L262.0 187.3 L259.0 184.4 L257.8 182.2 L258.6 180.9 L258.4 178.3 L257.2 174.5 L254.1 169.2 L249.3 162.3 L245.0 158.0 L241.5 156.3 L234.9 156.2 L225.2 157.6 L216.9 156.1 L206.5 149.4 L192.5 144.5 L184.8 138.5 L178.6 129.7 L171.3 124.0 L162.8 121.4 L160.5 117.0 L164.1 110.8 L168.9 106.1 L174.7 102.9 L177.7 99.0 L177.9 94.4 L178.9 91.0 L180.8 88.8 L181.9 85.6 L182.3 81.4 L182.0 76.8 L180.9 71.8 L181.4 67.3 L183.4 63.4 L184.4 59.9 L185.3 55.9" fill="none" stroke="var(--blue)" stroke-width="3.5" opacity=".35"/>
+    <text x="154.1" y="97.4" font-size="13" text-anchor="end" style="fill:var(--mute)">ויסלה</text>
+    <text x="246.9" y="36.6" font-size="13" text-anchor="middle" style="fill:var(--mute)">רוסיה (מחוז קלינינגרד)</text>
+    <text x="141.3" y="214.4" font-size="17" text-anchor="middle" style="fill:var(--mute)">פולין</text>
+    <line x1="250.4" y1="157.0" x2="261.5" y2="69.0" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="5 5"/>
+    <text x="245.95" y="113.5" font-size="15" text-anchor="end" style="fill:var(--ink)">כ-225 ק"מ</text>
+    <circle cx="261.5" cy="61.0" r="6.5" fill="var(--amber)"/>
+    <text x="264.5" y="80.0" font-size="15" font-weight="700" text-anchor="start" style="fill:var(--ink)">Markuzy</text>
+    <circle cx="250.4" cy="166.0" r="7.5" fill="var(--blue)"/>
+    <text x="264.4" y="171.0" font-size="18" font-weight="700" text-anchor="start" style="fill:var(--ink)">ורשה</text>
+    <circle cx="244.7" cy="179.0" r="4.5" fill="var(--blue)"/>
+    <text x="235.7" y="187.0" font-size="15" text-anchor="end" style="fill:var(--ink)">טרצ׳ין</text>
+    <text x="333.3" y="315.8" font-size="13" text-anchor="middle" style="fill:var(--mute)">↑ צפון</text>
+   </svg><figcaption>הכפר Markuzy נמצא בנפת קנטשין (Kętrzyn), סמוך לגבול עם רוסיה, כ-225 ק"מ בקו אוויר מצפון לוורשה. המפה מראה את גבולות פולין של היום. מיקום הכפר: ויקיפדיה, הערך <a href="https://en.wikipedia.org/wiki/Markuzy">Markuzy</a>. קו הגבול: Natural Earth, נחלת הכלל.</figcaption></figure>
   <div class="folio">6</div>
  </div>
 </section>
@@ -315,7 +366,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <div class="run"><span>פרק 2</span><span>טרצ׳ין וורשה</span></div>
   <h2>פרק 2: טרצ׳ין וורשה</h2>
   <div class="mapfig">
-   <p class="lead" style="margin:0">המשפחה חיה בין שני מקומות שהמרחק ביניהם כ-30 ק"מ: ורשה, העיר של משפחת מרקוזה, וטרצ׳ין, העיירה של משפחת רצימור, משפחת האם. חנוך, איש ורשה, התחתן בטרצ׳ין וגר שם עם אשתו רוב השנים עד 1909. שם נולדו ארבעת בניו, ובתו נולדה ב-1901 בוורשה. מ-1920 לכל המאוחר המשפחה חזרה לוורשה.</p>
+   <p class="lead" style="margin:0">המשפחה חיה בין שני מקומות שהמרחק ביניהם כ-30 ק"מ: ורשה, העיר של משפחת מרקוזה, וטרצ׳ין, העיירה של משפחת רצימור, משפחת האם. חנוך, איש ורשה, התחתן בטרצ׳ין וגר שם עם אשתו רוב השנים עד 1909. שם נולדו ארבעת בניו, ובתו נולדה ב-1901 בוורשה. ב-1913 חנוך כבר גר שוב בוורשה.</p>
    <svg viewBox="0 0 360 250" role="img" aria-label="ורשה וטרצ'ין, כ-30 ק״מ זו מזו">
     <rect x="0" y="0" width="360" height="250" fill="var(--blue-t)" rx="4"/>
     <path d="M250 0 C 236 50 262 90 246 140 C 232 190 258 220 250 250" fill="none" stroke="var(--blue)" stroke-width="6" opacity=".35"/>
@@ -331,12 +382,12 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    </svg>
   </div>
   <h3>טרצ׳ין (Tarczyn)</h3>
-  <p><b>העיירה:</b> עיירת שוק קטנה במזוביה, כ-30 ק"מ דרומית-מערבית לוורשה. היא מוזכרת לראשונה ב-1259 וקיבלה זכויות עיר ב-1353 (<a href="https://en.wikipedia.com/wiki/Tarczyn">ויקיפדיה</a>). בזמן שהמשפחה חיה בה היא הייתה חלק מ"פולין הקונגרסאית", תחת שלטון רוסיה הצארית, ולכן הרשומות כתובות ברוסית.</p>
+  <p><b>העיירה:</b> עיירת שוק קטנה במזוביה, כ-30 ק"מ דרומית-מערבית לוורשה. היא מוזכרת לראשונה ב-1259 וקיבלה זכויות עיר ב-1353 (<a href="https://en.wikipedia.org/wiki/Tarczyn">ויקיפדיה</a>). בזמן שהמשפחה חיה בה היא הייתה חלק מ"פולין הקונגרסאית", תחת שלטון רוסיה הצארית, ולכן הרשומות כתובות ברוסית.</p>
   <p><b>מקור היישוב היהודי:</b> היהודים החלו להתיישב בטרצ׳ין אחרי 1795, עם חלוקת פולין, והקהילה גדלה מהר (<a href="https://www.esjf-cemeteries.org/survey/tarczyn-jewish-cemetery/">ESJF</a>):</p>
   <div class="bars" aria-label="מספר היהודים בטרצ'ין">
-   <div class="br"><span>1808</span><i style="width:8.8%"><span>126</span></i></div>
-   <div class="br"><span>1857</span><i style="width:44%"><span>630</span></i></div>
-   <div class="br"><span>1921</span><i style="width:84%"><span>1,427 · 56% מהעיירה</span></i></div>
+   <div class="br"><span>1808</span><i style="width:5%"><span>126</span></i></div>
+   <div class="br"><span>1857</span><i style="width:25%"><span>630</span></i></div>
+   <div class="br"><span>1921</span><i style="width:56%"><span>1,427 · 56% מהעיירה</span></i></div>
   </div>
   <p><b>אופי החיים:</b> שטעטל טיפוסי, שבו יותר ממחצית התושבים יהודים. הם דיברו יידיש, והיו בעיירה בית כנסת ובית קברות יהודי. כבר בפנקסי קרן בית הכנסת מהשנים 1847–1849 מופיעים דמי קבורה. רוב היהודים התפרנסו ממסחר וממלאכה סביב השוק. אבי הכלה, אברהם משה רצימור, נרשם כסוחר.</p>
   <p><b>משפחת רצימור:</b> המשפחה מופיעה ברשומות העיירה לפחות מ-1875. כנראה זו הייתה המשפחה המקומית, וחנוך הגיע אליה מוורשה. <span class="tag h">השערה</span></p>
@@ -357,20 +408,23 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <div class="scroll"><table>
    <thead><tr><th>רחוב</th><th>מי ומתי</th></tr></thead>
    <tbody>
-    <tr><td>ריבאקי (Rybaki) 2538, ליד הוויסלה</td><td>מרדכי שעיה ושיינדלה, 1830 (<a href="#generations">כנראה הוריו של פלטה</a>)</td></tr>
-    <tr><td>מריינשטט (Mariensztat), מחוץ לרובע הצפוני</td><td>כאן נולד מרדכי לבק, 1847</td></tr>
-    <tr><td>ורובלה (Wróbla)</td><td>לידת שיינדל, 1865</td></tr>
-    <tr><td>אורדינצקה (Ordynacka), מחוץ לרובע הצפוני</td><td>לבק, פלטה ומרדכי, 1869–1870, רובם בשם "מרקוס" (<a href="#ordynacka">כנראה בני המשפחה</a>)</td></tr>
+    <tr><td>ריבאקי (Rybaki) 2538, ליד הוויסלה</td><td>מרדכי שעיה ושיינדלה, 1830 (<a href="#generations">כמעט ודאי הוריו של פלטה</a>)</td></tr>
+    <tr><td>קלופוט (Kłopot) 2137</td><td>מרדכי שעיה ושיינדלה, 1836 (<a href="#generations">דף 18</a>)</td></tr>
+    <tr><td>טווארדה (Twarda) 1101</td><td>דניאל בן מרדכי מרקוזה, 1838 וכנראה גם 1854, אולי אח של פלטה. כאן נולד יעקב שולים, 1865 (<a href="#yaakov">כנראה קרוב שלנו</a>)</td></tr>
+    <tr><td>מריינשטט (Mariensztat), מחוץ לרובע הצפוני</td><td>כאן נולד מרדכי לבק, 1847. כנראה כאן גר גם פלטה ב-1854 (<a href="#generations">דף 18</a>)</td></tr>
+    <tr><td>ורובלה (Wróbla)</td><td>לידת שיינדל, 1864, בתם של לבק ומלכה. ענף אחר, לא של מרדכי לבק</td></tr>
+    <tr><td>אורדינצקה (Ordynacka), מחוץ לרובע הצפוני</td><td>לבק, פלטה ומרדכי, 1869–1870, רובם בשם "מרקוס" (פלטה הוא כמעט ודאי סבא של חנוך. שמרדכי מהבית הזה הוא אביו של חנוך זו השערה, <a href="#ordynacka">דף 17</a>)</td></tr>
+    <tr><td>נובי שוויאט (Nowy Świat) 1312, מחוץ לרובע הצפוני</td><td>פלטה, 1865 (<a href="#ordynacka">דף 17</a>). אותו מספר בית רשום אצלו גם ב-1870</td></tr>
     <tr><td>מילה (Miła)</td><td>עזריאל מרקוזה, נפטר 1889</td></tr>
-    <tr><td>טווארדה 10 (Twarda)</td><td>"Markuzy Sz.", סוחר בדים, 1909–1914</td></tr>
+    <tr><td>טווארדה 10 (Twarda)</td><td>"Markuzy Sz.", סוחר בדים, 1909–1914. זה יעקב שולים (<a href="#yaakov">אולי אח של חנוך</a>)</td></tr>
     <tr><td>גנשה 5 (Gęsia)</td><td>שותפות הטקסטיל של חנוך, 1920–1921</td></tr>
     <tr><td>כיכר ויטקובסקי 8–10, מ-1921 כיכר קז׳ימייז׳ הגדול 10</td><td>הבית של חנוך מ-1913, והחנות שלו מ-1924 (<a href="#same-address">כנראה אותו מקום</a>)</td></tr>
-    <tr><td>פאביה 36 (Pawia)</td><td>הבית שבבעלות חנוך, 1930</td></tr>
-    <tr><td>גנשה 7</td><td>"מארקוזע און אייזענבערג", עד 1937</td></tr>
+    <tr><td>פאביה 36 (Pawia)</td><td>הבניין שהיה כנראה בבעלות חנוך, 1930 (<a href="#pawia36">דף 15</a>)</td></tr>
+    <tr><td>גנשה 7</td><td>"מארקוזע און אייזענבערג", נסגרה בתחילת 1938</td></tr>
    </tbody></table></div>
   <p><b>פרנסה:</b> ב-1931 כ-47% מיהודי ורשה עבדו בייצור ובתעשייה, וכ-33% במסחר. משפחת מרקוזה הייתה חלק מהעולם הזה: לבק מרקוזה היה יצרן צמר גפן ב-1869, וחנוך היה סוחר טקסטיל.</p>
   <p><b>תרבות:</b> הרובע היה מרכז של יידיש, של עיתונות יהודית ("היינט", "דער מאמענט", "פאלקסצייטונג"), של חסידים, ציונים ובונדיסטים.</p>
-  <p><b>סוף הרובע:</b> הרובע כולו נכלל בגטו ורשה. פאביה 36 עמד בתוך הגטו, ליד כלא פאביאק. ב-1943 ערכו הגרמנים הוצאות להורג המוניות של אסירי פאביאק בקטע פאביה 36–42, והרחוב נהרס ב-1943–1944.</p>
+  <p><b>סוף הרובע:</b> הרובע כולו נכלל בגטו ורשה. פאביה 36 (הבניין שהיה כנראה בבעלות חנוך ב-1930, ראו <a href="#pawia36">דף 15</a>) עמד בתוך הגטו, ליד כלא פאביאק. ב-1943 ערכו הגרמנים הוצאות להורג המוניות של אסירי פאביאק בקטע פאביה 36–42, והרחוב נהרס ב-1943–1944.</p>
   <div class="folio">8</div>
  </div>
 </section>
@@ -379,8 +433,8 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
  <div class="sheet">
   <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
   <h2>פרק 3: חנוך ויצחק מאיר</h2>
-  <p class="lead">חנוך מרקוזה, בן למשפחה ורשאית, התחתן ב-1899 בטרצ׳ין עם חיה פרל רצימור. הזוג גר בעיקר בטרצ׳ין, ושם נולדו להם ארבעה בנים. בת אחת נולדה להם בוורשה ב-1901. אחר כך חזרו לוורשה, וחנוך נעשה בה סוחר טקסטיל ובעל בית. יצחק מאיר, שנולד ב-1904, יצא מוורשה לארץ ישראל ב-1933, ואחיו הצעיר שמחה היגר לקנדה שלוש שנים לפניו.</p>
-  <h3>החתונה בטרצ׳ין, 27 ביולי 1899 <span class="tag p">מוכח</span></h3>
+  <p class="lead">חנוך מרקוזה, בן למשפחה ורשאית, התחתן ב-1899 בטרצ׳ין עם חיה פרל רצימור. הזוג גר בעיקר בטרצ׳ין, ושם נולדו להם ארבעה בנים. בת אחת נולדה להם בוורשה ב-1901. אחר כך חזרו לוורשה, וחנוך נעשה בה סוחר טקסטיל, וכנראה גם בעל בית. יצחק מאיר, שנולד ב-1904, יצא מוורשה לארץ ישראל ב-1933, ואחיו הצעיר שמחה היגר לקנדה שלוש שנים לפניו.</p>
+  <h3 id="wedding-1899">החתונה בטרצ׳ין, 27 ביולי 1899 <span class="tag p">מוכח</span></h3>
   <p>רשומת נישואים מספר 13 בספר הנישואים של הקהילה היהודית בטרצ׳ין, 15/27 ביולי 1899, בשעה עשר בבוקר. הרשומה כתובה ברוסית.</p>
   <ul>
    <li><b>החתן:</b> חנוך מרקוזה, רווק בן 20, בן מרדכי לייב וגינדה מיכלה (שניהם בחיים). גר עם הוריו בוורשה.</li>
@@ -406,7 +460,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
     <tr><td><b>גינדה-מחלה</b></td><td class="nw">22.11.1901, ורשה</td><td>בת שלא הייתה ידועה במשפחה. מה עלה בגורלה לא ידוע</td><td>רשומת לידה 140/1902, ורשה רובע VI</td></tr>
     <tr><td><b>יצחק מאיר</b></td><td class="nw">27.4.1904, טרצ׳ין</td><td>סבא רבא שלנו</td><td>רשומת לידה 4/1904</td></tr>
     <tr><td><b>חיים פלטה</b></td><td class="nw">6.2.1908, טרצ׳ין</td><td>בן שלא היה ידוע במשפחה. מה עלה בגורלו לא ידוע</td><td>רשומת לידה 2/1908</td></tr>
-    <tr><td><b>שמחה</b></td><td class="nw">21.6.1909, טרצ׳ין</td><td>כובען. היגר לקנדה ב-1930. לפי המשפחה גר בטורונטו ושינה את שמו ל-Marcus</td><td>רשומת לידה 20/1909, רשימת הנוסעים 1930</td></tr>
+    <tr><td><b>שמחה</b></td><td class="nw">21.4.1909, טרצ׳ין</td><td>כובען. היגר לקנדה ב-1930, וחי בטורונטו בשם Samuel Marcus. נפטר 28.2.1983 (ראו <a href="#canada">דף 12</a>)</td><td>רשומת לידה 20/1909, רשימת הנוסעים 1930, מצבה</td></tr>
    </tbody></table></div>
   <h3>ישראל, הבן הבכור, 1900 <span class="tag p">מוכח</span></h3>
   <ul>
@@ -418,18 +472,18 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <figure><img src="img/israel-birth-1900.jpg" data-full="img/israel-birth-1900-scan.jpg" alt="רשומת הלידה של ישראל מרקוזה, טרצ'ין 1900" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של ישראל, טרצ׳ין 1900, רשומה 63.</figcaption></figure>
    <figure><img src="img/israel-death-1900.jpg" data-full="img/israel-death-1900-scan.jpg" alt="רשומת הפטירה של ישראל מרקוזה, טרצ'ין 1900" loading="lazy" tabindex="0"><figcaption>רשומת הפטירה של ישראל, טרצ׳ין 1900, רשומה 23.</figcaption></figure>
   </div>
-  <h3>גינדה-מחלה, הבת מוורשה, 1901</h3>
+  <h3 id="birth-1901">גינדה-מחלה, הבת מוורשה, 1901</h3>
   <p>בספר הלידות של רובע VI בוורשה לשנת 1902 נמצאה רשומה 140: חנוך מרקוזה רשם באיחור בת שנולדה לו בנובמבר 1901. <span class="tag p">מוכח</span> האב בן 23, והאם היא חיה פרל, בת 22, אשתו של חנוך. שם הנעורים שלה, רצימור, מוכח מרשומת הנישואים מ-1899 ומרשומות הלידה בטרצ׳ין. <span class="tag p">מוכח</span> רק ברשומה הזאת המילה כתובה בכתב יד קשה לקריאה, ומה שנראה מתאים ל"רצימור". השמות והגילים מתאימים בדיוק לחנוך ולחיה פרל שלנו, שהתחתנו ב-1899 בגילאים 20 ו-19.</p>
   <ul>
    <li><b>השם:</b> גינדה-מחלה, ברוסית "Гинда-Махля". <span class="tag p">מוכח</span> בגרסה קודמת של הספרון נכתב בטעות "גינדה-מלכה". השם דומה מאוד לשמה של אמו של חנוך, גינדה מיכלה.</li>
-   <li><b>מה זה אומר על הסבתא:</b> במנהג האשכנזי קוראים לילד רק על שם קרוב שנפטר. ב-1899 גינדה מיכלה עוד הייתה בחיים, ולכן אם הבת נקראה על שמה, היא נפטרה בין יולי 1899 לנובמבר 1901. זה מתאים לרשומת הפטירה ולמצבה שמצאנו, מינואר 1901 (ראו <a href="#ginda-1901">"הורי חנוך"</a>). <span class="tag s">השערה חזקה</span></li>
+   <li><b>מה זה אומר על הסבתא:</b> במנהג האשכנזי קוראים לילד רק על שם קרוב שנפטר. ב-1899 גינדה מיכלה עוד הייתה בחיים, ולכן אם הבת נקראה על שמה, היא נפטרה בין יולי 1899 לנובמבר 1901. זה מתאים לרשומת הפטירה ולמצבה שמצאנו, מינואר 1901 (ראו <a href="#ginda-1901">"הורי חנוך"</a>). <span class="tag c">כמעט ודאי</span></li>
    <li><b>המשפחה גרה אז בוורשה,</b> בבית מספר 1147, והבת נולדה בדירה שלהם. <span class="tag p">מוכח</span> באותו יום חנוך היה גם עד ברשומה 139 של משפחה אחרת. הגיל 23 ב-1902 מתאים ללידה בערך ב-1878–1879.</li>
    <li><b>מה עלה בגורלה:</b> לא ידוע. בטרצ׳ין אין לה רשומת פטירה. בוורשה, ספרי הפטירות של רובע VI מ-1901–1905 לא סרוקים ברשת.</li>
   </ul>
   <figure><img src="img/birth-1901-ginda-ann.jpg" data-full="img/birth-1901-ginda.jpg" alt="רשומת לידה 140, רובע VI בוורשה, 1902: הבת של חנוך מרקוזה" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של גינדה-מחלה, ורשה 1902, רשומה 140, עם סימון ותרגום. בלחיצה נפתחת הסריקה. מקור: szukajwarchiwach, אוסף 72/200.</figcaption></figure>
   <figure><img src="img/witness-1902-139-ann.jpg" data-full="img/witness-1902-139.jpg" alt="רשומה 139, ורשה 1902, חנוך מרקוזה עד" loading="lazy" tabindex="0"><figcaption>רשומה 139, ורשה 1902: חנוך עד באותו בוקר, עם סימון ותרגום. <span class="tag p">מוכח</span></figcaption></figure>
-  <div class="note"><b>אולי עוד קרובת משפחה:</b> ששה ימים אחר כך, ברשומה 146, נרשם דוד, בנם של מורדקה-זלמן ליפשיץ ושל אשתו "פוצה(?) <b>לבית מרקוזה</b>", בת 36. <span class="tag p">מוכח</span> אחד העדים היה מנהל הבית של בית 1147, הבית שבו גר חנוך. אולי היא אחותו הגדולה של חנוך או דודתו, אבל אין לכך שום הוכחה. <span class="tag h">השערה</span></div>
-  <figure><img src="img/birth-1902-146-ann.jpg" data-full="img/birth-1902-146.jpg" alt="רשומה 146, ורשה 1902, אם לבית מרקוזה" loading="lazy" tabindex="0"><figcaption>רשומה 146, ורשה 1902: אם "לבית מרקוזה", עם סימון ותרגום.</figcaption></figure>
+  <div class="note"><b>אולי עוד קרובת משפחה, אבל הקשר חלש:</b> ששה ימים אחר כך, ברשומה 146, נרשם דוד, בנם של מורדקה-זלמן ליפשיץ ושל אשתו "פוצה(?) <b>לבית מרקוס</b>", בת 36. <span class="tag p">מוכח</span> אחד העדים היה מנהל הבית של בית 1147, הבית שבו גר חנוך. גם המשפחה שלנו נרשמה לפעמים בשם מרקוס, אבל זה היה שם נפוץ. שהיא קרובה של חנוך זו רק <span class="tag h">השערה</span></div>
+  <figure><img src="img/birth-1902-146-ann.jpg" data-full="img/birth-1902-146.jpg" alt="רשומה 146, ורשה 1902, אם לבית מרקוס" loading="lazy" tabindex="0"><figcaption>רשומה 146, ורשה 1902: אם "לבית מרקוס", עם סימון ותרגום.</figcaption></figure>
   <h3>רשומת הלידה של יצחק מאיר <span class="tag p">מוכח</span></h3>
   <p>רשומה מספר 4 בספר הלידות של טרצ׳ין, 1904. חנוך עצמו התייצב לרשום את בנו, ובתחתית הרשומה הוא חתום בכתב ידו: "Генох Маркузе".</p>
   <ul>
@@ -450,7 +504,13 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <li><b>1913–1930:</b> ב<b>וורשה</b>, כנראה כל הזמן באותה כתובת: כיכר ויטקובסקי 8–10, שמ-1921 נקראה כיכר קז׳ימייז׳ הגדול. ראו <a href="#same-address">"כתובת אחת, 1913–1930"</a> בפרק על עסקי הטקסטיל.</li>
   </ul>
   <p>כלומר, המשפחה חיה בעיקר בטרצ׳ין עד 1909, עם תקופות בוורשה ב-1901–1902 ובסביבות 1904, ואחר כך חזרה לוורשה. על השנים שבין הרשומות אין לנו מסמכים, ולכן לא ידוע מתי בדיוק היו המעברים ולמה.</p>
-  <p>השם "יצחק מאיר" מופיע גם במשפחת רצימור, ואולי הוא נקרא על שם קרוב מצד האם. <span class="tag h">השערה</span></p>
+  <h3 id="names">על שם מי נקראו יצחק מאיר ושמחה</h3>
+  <ul>
+   <li><b>יצחק מאיר:</b> במשפחה קראו לו "איצ׳ה מאיר", על שם הרב <a href="https://en.wikipedia.org/wiki/Yitzchak_Meir_Alter">יצחק מאיר אלתר</a>, מייסד חסידות גור. <span class="tag s">עדות משפחתית</span></li>
+   <li><b>שמחה:</b> במשפחה קראו לו "שמחה בונים", על שם הרב <a href="https://en.wikipedia.org/wiki/Simcha_Bunim_of_Peshischa">שמחה בונים מפשיסחה</a>, שיצחק מאיר אלתר היה תלמידו. <span class="tag s">עדות משפחתית</span> השם "שמחה בונים" כתוב גם על מצבתו (<a href="#canada">דף 12</a>).</li>
+   <li><b>מה זה אולי אומר:</b> ייתכן שהבית של חנוך וחיה פרל היה קרוב לחסידות גור. <span class="tag h">השערה</span> מתאימה לכך גם התרומה של "ח. מרקוזה", שהוא כנראה חנוך, בבית המדרש של גור ב-1930 (<a href="#ger-1930">דף 14</a>).</li>
+   <li><b>אפשרות נוספת:</b> השם "יצחק מאיר" מופיע גם במשפחת רצימור, ואולי הוא נקרא על שם קרוב מצד האם. <span class="tag h">השערה</span></li>
+  </ul>
   <div class="folio">10</div>
  </div>
 </section>
@@ -460,7 +520,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
   <h2>האחים: חיים פלטה ושמחה</h2>
   <p class="lead">בספרי הלידות של טרצ׳ין נמצאו עוד שני בנים של חנוך וחיה פרל. בשתי הרשומות חנוך רשום כ"סוחר, גר בטרצ׳ין".</p>
-  <h3>חיים פלטה, נולד 6 בפברואר 1908 <span class="tag p">מוכח</span></h3>
+  <h3 id="birth-1908">חיים פלטה, נולד 6 בפברואר 1908 <span class="tag p">מוכח</span></h3>
   <ul>
    <li><b>הרשומה:</b> מספר 2 בספר הלידות של טרצ׳ין, 1908. הוא נולד ב-24 בינואר לפי הלוח הרוסי, שהוא 6 בפברואר 1908, בחמש בבוקר.</li>
    <li><b>האב:</b> "חנוך מרקוזה, סוחר, בן 27, גר בטרצ׳ין". <b>האם:</b> חיה פרלה לבית רצימור, בת 27.</li>
@@ -468,10 +528,10 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <li><b>מה ידוע עליו:</b> בן שלא היה ידוע במשפחה. אין לו רשומת פטירה בטרצ׳ין בשנים 1908–1913, ולא נמצא עליו שום תיעוד אחר.</li>
   </ul>
   <figure><img src="img/birth-1908-chaim.jpg" alt="רשומת הלידה של חיים פלטה מרקוזה, טרצ'ין 1908" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של חיים פלטה, טרצ׳ין 1908, רשומה 2, עם סימון ותרגום. מקור: Skanoteka, אוסף 1400 (טרצ׳ין).</figcaption></figure>
-  <div class="note"><b>השם פלטה:</b> זה שמו של מי שהיה כנראה סבו של חנוך, פלטה מרקוזה (ראו "הורי חנוך"). לפי המנהג האשכנזי קוראים לילד על שם קרוב שנפטר, ולכן השם מחזק את ההשערה שפלטה הוא אב קדמון של המשפחה. <span class="tag s">השערה חזקה</span></div>
-  <h3>שמחה, נולד 21 ביוני 1909 <span class="tag p">מוכח</span></h3>
+  <div class="note"><b>השם פלטה:</b> זה שמו של סבו של חנוך, פלטה מרקוזה (ראו "הורי חנוך"). לפי המנהג האשכנזי קוראים לילד על שם קרוב שנפטר, ולכן גם השם תומך בקשר הזה. <span class="tag c">כמעט ודאי</span></div>
+  <h3>שמחה, נולד 21 באפריל 1909 <span class="tag p">מוכח</span></h3>
   <ul>
-   <li><b>הרשומה:</b> מספר 20 בספר הלידות של טרצ׳ין, 1909. הוא נולד ב-8 ביוני לפי הלוח הרוסי, שהוא 21 ביוני 1909, באחת-עשרה בבוקר.</li>
+   <li><b>הרשומה:</b> מספר 20 בספר הלידות של טרצ׳ין, 1909. הוא נולד ב-8 באפריל לפי הלוח הרוסי, שהוא 21 באפריל 1909, באחת-עשרה בבוקר.</li>
    <li><b>האב:</b> "חנוך מרקוזה, סוחר, בן 28, גר בטרצ׳ין". <b>האם:</b> חיה פרלה לבית רצימור, בת 27.</li>
    <li><b>העדים בשתי הרשומות:</b> אברהם לוין וחיים יוסק סמלסון, השמשים של הקהילה.</li>
   </ul>
@@ -485,11 +545,99 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <li><b>הקרוב שנשאר בפולין:</b> "Father – Henoch Markuze, Plac Kazimierza Wielkiego 10".</li>
   </ul>
   <figure><img src="img/simcha-1930-list.jpg" alt="רשימת הנוסעים לקנדה 1930, שורה 17: שמחה מרקוזה" loading="lazy" tabindex="0"><figcaption>רשימת הנוסעים, ספטמבר 1930, כרך 20, עמוד 139, שורה 17, עם הגדלה ותרגום. מקור: FamilySearch, סרט 008399606.</figcaption></figure>
+  <p>המשך חייו של שמחה בטורונטו: <a href="#canada">בדפים 12 ו-13</a>.</p>
   <div class="note"><b>למה זה חשוב:</b> בכתובת הזאת, כיכר קז׳ימייז׳ הגדול 10, הייתה חנות הטקסטיל של "Henoch Markuze" לפי ההודעה הרשמית מ-1925. הרשימה של שמחה <b>מוכיחה</b> שבעל החנות הוא חנוך שלנו, אביהם של שמחה ויצחק מאיר, ושב-1930 הוא עדיין גר שם.</div>
   <p style="font-size:15.5px;color:var(--mute)">חיפשנו את חיים פלטה ואת שמחה גם במאגרים אחרים: FamilySearch, Geneteka, מאגר השמות של יד ושם, מאגר גטו ורשה, ארכיון ארולסן וארכיון המדינה בישראל. לא נמצא שום תיעוד נוסף. אחרי 1908 חיים פלטה לא מופיע באף מאגר.</p>
   <div class="folio">11</div>
  </div>
 </section>
+
+<section class="page" aria-label="פרק 3, שמחה בקנדה" id="canada">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>שמחה בקנדה: סמואל מרקוס</h2>
+  <p class="lead">שמחה מרקוזה, אחיו הצעיר של יצחק מאיר, חי בטורונטו בשם סמואל מרקוס (Samuel Marcus). הוא עבד כגזרן, התאזרח ב-1936, והיה נשוי לאסתר (ראו <a href="#esther">בדף 13</a>). הוא נפטר ב-28 בפברואר 1983 ונקבר בטורונטו.</p>
+  <h3>איך יודעים שזה הוא <span class="tag s">אושר במשפחה</span></h3>
+  <p>הזיהוי אושר ב-23 בדצמבר 2026, אחרי שאסף מרקוזה בדק עם המשפחה. במשפחה זכרו שקראו לו "שמחה בונים", והשם הזה כתוב על המצבה. המשפחה אישרה גם שהכתובת מהעיתון, שדרות Ridelle 35 בטורונטו, הייתה הכתובת שלו. המסמכים מתאימים זה לזה:</p>
+  <div class="scroll"><table>
+   <thead><tr><th></th><th>שמחה מרקוזה</th><th>סמואל מרקוס</th></tr></thead>
+   <tbody>
+    <tr><td><b>השם</b></td><td>שמחה</td><td>"שמחה בונים" (מצבה)</td></tr>
+    <tr><td><b>האב</b></td><td>חנוך</td><td>"חנוך הענעך" (מצבה)</td></tr>
+    <tr><td><b>הלידה</b></td><td>21.4.1909, טרצ׳ין</td><td>8.9.1909 (מצבה), פולין (מפקד)</td></tr>
+    <tr><td><b>ההגעה לקנדה</b></td><td>12.9.1930, רווק בן 21</td><td>1930, רווק בן 21 (מפקד 1931)</td></tr>
+    <tr><td><b>המקצוע</b></td><td>כובען</td><td>גזרן (1931–1940)</td></tr>
+    <tr><td><b>ההתאזרחות</b></td><td>כנראה בקשה מ-18.11.1935</td><td>תעודה מ-15.5.1936</td></tr>
+   </tbody></table></div>
+  <p style="font-size:15px;color:var(--mute)">על המצבה כתוב 8 בספטמבר 1909, וברשומת הלידה 8 באפריל לפי הלוח הרוסי (21 באפריל). במפקד מ-1 ביוני 1931 כתוב שהוא בן 21, ולפי הרשומה היה בן 22. לא מצאנו מסמך אחד עם שני שמות המשפחה.</p>
+
+  <h3>המצבה בטורונטו <span class="tag p">מוכח</span></h3>
+  <p>שמחה ואסתר קבורים זה ליד זה בבית הקברות Bathurst Lawn, בחלקה של קהילת תורת אמת (Torah Emeth), שורה C, קבר 45 (<a href="https://www.findagrave.com/memorial/287559092/samuel-marcus">Find a Grave</a>). על המצבה כתוב "ר׳ שמחה בונים ב״ר חנוך הענעך", ולצידו "אסתר פיגל בת דוב הלוי", 1910–1985. שניהם מתוארים כהורים וכסבים, כלומר היו להם ילדים ונכדים.</p>
+
+  <h3>1931: דייר וגזרן בטורונטו <span class="tag s">השערה חזקה</span></h3>
+  <p>במפקד האוכלוסין של 1 ביוני 1931, פחות משנה אחרי ההפלגה, רשום Sam Marcus ברחוב Huron 164 בטורונטו. הוא רווק בן 21, יהודי דובר יידיש שנולד בפולין והגיע ב-1930. הוא גר בשכירות ועבד כגזרן בחנות שמלות. כלומר, אם זה הוא, כבר אז השתמש בשם מרקוס.</p>
+  <p>באותו בית, בשורה הבאה, גר עוד דייר מפולין: Abie Trumbetzky, מלצר בן 30. השם דומה מאוד לשם הנעורים של אסתר, כפי שהוא מופיע ברשימת הנוסעים שלה (<a href="#esther">דף 13</a>). ייתכן שהוא קרוב שלה, ושדרכו הכירו. <span class="tag h">השערה</span></p>
+  <figure><img src="img/census-1931-sam-ann.jpg" alt="סם מרקוס במפקד האוכלוסין של קנדה, טורונטו 1931" loading="lazy" tabindex="0"><figcaption>מפקד קנדה 1931, טורונטו, שורה 3, עם סימון ותרגום. מקור: Library and Archives Canada, דרך FamilySearch.</figcaption></figure>
+
+  <h3>1935–1936: ההתאזרחות <span class="tag s">השערה חזקה</span></h3>
+  <p>ליד שמו של שמחה <b>מרקוזה</b> ברשימת הנוסעים מ-1930 הוסיפו בכתב יד הערה שאנחנו קוראים "Appl. Nat. Nov. 18/35", כנראה בקשת התאזרחות מ-18 בנובמבר 1935.</p>
+  <figure><img src="img/simcha-1930-note-ann.jpg" alt="ההערה על בקשת ההתאזרחות ליד שמו של שמחה מרקוזה" loading="lazy" tabindex="0"><figcaption>הגדלה מתוך רשימת הנוסעים שבדף הקודם, עם סימון ותרגום. מקור: FamilySearch, סרט 008399606.</figcaption></figure>
+  <p>כחצי שנה אחר כך, ב-15 במאי 1936, קיבל Samuel <b>Marcus</b>, גזרן מפולין שגר בטורונטו, תעודת אזרחות. ברשימות ההתאזרחות של קנדה לא מצאנו אף Markuze, והוא ה-Samuel Marcus היחיד מפולין. לכן סביר ששתי הרשומות הן של אותו אדם.</p>
+  <figure><img src="img/natur-1936-samuel-ann.jpg" alt="סמואל מרקוס ברשימת המתאזרחים של קנדה, מאי 1936" loading="lazy" tabindex="0"><figcaption>רשימת המתאזרחים, מאי 1936, עם סימון ותרגום. מקור: Canada Gazette, 29.8.1936, עמ׳ 647, Library and Archives Canada, פריט 307684.</figcaption></figure>
+  <div class="folio">12</div>
+ </div>
+</section>
+
+<section class="page" aria-label="פרק 3, אסתר והחיים בטורונטו" id="esther">
+ <div class="sheet">
+  <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
+  <h2>אסתר והחיים בטורונטו</h2>
+  <p class="lead">אסתר פיגל, אשתו של שמחה, לבית טרמבצקי, הגיעה לקנדה ב-1927 מהעיירה חמיילניק שבפולין. בני הזוג גרו בטורונטו עד סוף ימיהם, והיו פעילים בבית הכנסת תורת אמת. שמחה היה פעיל כנראה גם בבתי הספר עץ חיים.</p>
+
+  <h3>1927: אסתר מגיעה לקנדה <span class="tag p">מוכח</span></h3>
+  <p>ב-10 באפריל 1927 הגיעה לנמל הליפקס Estera Fajgla Trembecka, רווקה יהודייה מחמיילניק, בדרך לדוד שלה בטורונטו. כך כתוב ברשימת הנוסעים. כקרוב בפולין רשום ההורה שלה, Berek Trembecki.</p>
+  <p><b>איך יודעים שהיא אשתו של שמחה:</b> על המצבה המשותפת כתוב "אסתר פיגל בת דוב הלוי". שני השמות הפרטיים זהים, ובערק הוא כינוי ביידיש לשם דב. שאשתו של שמחה נקראה אסתר ידוע במשפחה, ובצד של שמחה אישרו גם ששם הנעורים שלה היה טרמבצקי ושהיא באה מחמיילניק. <span class="tag s">אושר במשפחה</span></p>
+  <p style="font-size:15px;color:var(--mute)">לפי הרשימה היא נולדה בערך ב-1907, ועל המצבה כתוב 1910.</p>
+  <figure><img src="img/esther-1927-list-ann.jpg" alt="אסתרה פייגלה טרמבצקה ברשימת הנוסעים לקנדה, 1927" loading="lazy" tabindex="0"><figcaption>רשימת הנוסעים של האונייה Regina, אפריל 1927, כרך 6, עמוד 154, שורה 26, עם סימון ותרגום. הצילום מורכב מרצועות של אותו עמוד. מקור: Library and Archives Canada, פריט 5695648.</figcaption></figure>
+
+
+  <h3>1936: אסתר מרקוס מתאזרחת <span class="tag h">השערה</span></h3>
+  <p>ב-19 בדצמבר 1936 התאזרחה בטורונטו Esther Marcus מפולין, בסדרה שמיועדת לנשים שבעליהן כבר התאזרחו. זו כנראה אסתר, אשתו. שם הבעל לא כתוב, ובאותה שנה התאזרח בטורונטו עוד מרקוס מפולין, Morris, ולכן זו רק <span class="tag h">השערה</span>. אם זו היא, הם נישאו בין יוני 1931 לדצמבר 1936.</p>
+  <figure><img src="img/natur-1936-esther-ann.jpg" alt="אסתר מרקוס ברשימת המתאזרחים של קנדה, דצמבר 1936" loading="lazy" tabindex="0"><figcaption>רשימת המתאזרחים, דצמבר 1936, עם סימון ותרגום. מקור: Canada Gazette, עמ׳ 2976, Library and Archives Canada, פריט 325010.</figcaption></figure>
+
+  <h3>1934–1940: גזרן ב-Royal Knitting <span class="tag s">השערה חזקה</span></h3>
+  <p>במדריכי הכתובות של טורונטו מ-1934, מ-1937 ומ-1940 רשום Samuel (או Sam) Marcus, גזרן במפעל Royal Knitting, ברחוב Major 248. כלומר הוא עבד באותו מקום וגר באותה כתובת לפחות שש שנים.</p>
+  <figure><img src="img/directories-1934-1940-ann.jpg" alt="סמואל מרקוס במדריכי טורונטו, 1934 ו-1940" loading="lazy" tabindex="0"><figcaption>מדריכי טורונטו, 1934 (עמוד 965) ו-1940 (עמוד 872), עם סימון ותרגום. מקור: Might’s Greater Toronto City Directory, archive.org.</figcaption></figure>
+  <figure><img src="img/directory-1937-samuel-ann.jpg" alt="סמואל מרקוס במדריך הכתובות של טורונטו 1937" loading="lazy" tabindex="0"><figcaption>מדריך טורונטו 1937, עמוד 855, עם סימון ותרגום. מקור: Might’s Greater Toronto City Directory, <a href="https://archive.org/details/torontocitydirectory1937">archive.org</a>.</figcaption></figure>
+
+  <h3>1960–1965: בית הכנסת תורת אמת <span class="tag s">השערה חזקה</span></h3>
+  <p>באביב 1960 אירחה "גברת ס. מרקוס, רידל 35" את תה האביב של ארגון הנשים של קהילת תורת אמת. הכתובת היא של בני הזוג, והמשפחה אישרה אותה, ולכן גברת מרקוס היא אסתר.</p>
+  <figure><img src="img/cjn-1960-tea-ann.jpg" alt="הודעה על תה בבית גברת מרקוס, Canadian Jewish News 1960" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1960/04/22/01/page/5/">Canadian Jewish News, 22.4.1960, עמוד 5</a>, עם סימון ותרגום. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+
+  <p>בספטמבר של אותה שנה רשום S. Marcus בוועדת הבית של בית הכנסת.</p>
+  <figure><img src="img/cjn-1960-house-ann.jpg" alt="ס. מרקוס בוועדת הבית של תורת אמת, 1960" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1960/09/21/01/page/5/">Canadian Jewish News, 21.9.1960, עמוד 5</a>, עם סימון ותרגום. הצילום מורכב משלושה קטעים של אותה כתבה. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+  <p>ביוני 1965 כתב נשיא הקהילה על תולדותיה. הוא הזכיר את "מר סם מרקוס" בין החברים המייסדים, שבלי מאמציהם ותמיכתם הכספית הקהילה לא הייתה יכולה להמשיך. באותו עמוד מופיע S. Marcus גם בוועדת הקבלה לקוסביצקי. אין שם כתובת, אבל אסתר הייתה פעילה באותה קהילה, ושניהם קבורים בחלקה שלה.</p>
+  <figure><img src="img/cjn-1965-founders-ann.jpg" alt="סם מרקוס בין מייסדי קהילת תורת אמת, Canadian Jewish News 1965" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1965/06/11/01/page/6/">Canadian Jewish News, 11.6.1965, עמוד 6</a>, עם סימון ותרגום. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+
+  <h3>1963–1968: בתי הספר עץ חיים <span class="tag s">השערה חזקה</span></h3>
+  <p>בשנות ה-60 מופיע סמואל מרקוס שוב ושוב כפעיל בחינוך היהודי בטורונטו. ב-1963 היה בוועדת מגבית החירום של בתי הספר עץ חיים. ב-1966 היה אחד משלושת יושבי הראש לענייני שכר לימוד וחבר במועצת המנהלים, וב-1968 היה שוב מועמד להנהלה. בידיעות לא כתובה כתובת, אבל האירועים של 1963 ו-1968 התקיימו בתורת אמת, בית הכנסת של בני הזוג.</p>
+  <figure><img src="img/cjn-1963-campaign-ann.jpg" alt="סמואל מרקוס בוועדת המגבית של עץ חיים, 1963" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1963/01/11/01/page/2/">Canadian Jewish News, 11.1.1963, עמוד 2</a>, עם סימון ותרגום. הצילום מורכב משני קטעים של אותו עמוד. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+  <figure><img src="img/cjn-1966-officers-ann.jpg" alt="סם מרקוס בין בעלי התפקידים בעץ חיים, 1966" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1966/02/04/01/page/6/">Canadian Jewish News, 4.2.1966, עמוד 6</a>, עם סימון ותרגום. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+  <figure><img src="img/cjn-1968-board-ann.jpg" alt="סמואל מרקוס ברשימת המועמדים להנהלת עץ חיים, 1968" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1968/01/26/01/page/3/">Canadian Jewish News, 26.1.1968, עמוד 3</a>, עם סימון ותרגום. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+  <p>בפברואר 1965 רשום S. Marcus גם בוועד המנהל של הוועד לחינוך תורני בטורונטו, שגייס כסף כדי להשאיר פתוח תלמוד תורה לילדים ממשפחות פחות אמידות.</p>
+  <figure><img src="img/cjn-1965-education-ann.jpg" alt="ס. מרקוס בוועד לחינוך תורני בטורונטו, 1965" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1965/02/12/01/page/9/">Canadian Jewish News, 12.2.1965, עמוד 9</a>, עם סימון ותרגום. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+
+  <h3>1965–1986: שדרות Ridelle 35 <span class="tag p">מוכח</span></h3>
+  <p>ב-24 בספטמבר 1965 בירכו "מר וגברת סמואל מרקוס ומשפחתם" לראש השנה בעיתון Canadian Jewish News, מהכתובת שדרות Ridelle 35 בטורונטו. הודעות הפטירה של סמואל (10.3.1983) ושל אסתר (9.1.1986) נותנות אותה כתובת, ותאריכי הפטירה בהן זהים לאלה שעל המצבה. כך מוכח שהזוג מהעיתון הוא הזוג שעל המצבה. המשפחה אישרה שזו הייתה הכתובת של שמחה.</p>
+  <figure><img src="img/cjn-marcus-ann.jpg" alt="ברכה והודעות פטירה של משפחת מרקוס, Canadian Jewish News" loading="lazy" tabindex="0"><figcaption>ברכה מ-1965 והודעות הפטירה מ-1983 ומ-1986, עם סימון ותרגום. מקור: Canadian Jewish News, עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+
+  <h3>גילוי המצבה, 6 בנובמבר 1983 <span class="tag p">מוכח</span></h3>
+  <p>בעיתון מ-3 בנובמבר 1983 הוזמנו קרובים וחברים לגילוי המצבה של סמואל מרקוס, בבית הקברות Bathurst Lawn, בחלקת תורת אמת (46A). זו החלקה שבה נמצאת המצבה.</p>
+  <figure><img src="img/cjn-1983-unveiling-ann.jpg" alt="הודעה על גילוי המצבה של סמואל מרקוס, 1983" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1983/11/03/01/page/51/">Canadian Jewish News, 3.11.1983, עמוד 51</a>, עם סימון ותרגום. מקור: עיתונות יהודית היסטורית, הספרייה הלאומית.</figcaption></figure>
+  <div class="folio">13</div>
+ </div>
+</section>
+
 
 <style>
 .tl{list-style:none;padding:0;margin:10px 0 20px;border-inline-start:2px solid var(--blue)}
@@ -499,6 +647,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 .tl .y{font:700 19px "Frank Ruhl Libre",serif;color:var(--blue);display:block}
 .tl li.hy .y{color:var(--amber)}
 .tl small{display:block;color:var(--mute);font-size:14px}
+.tl figure{margin:12px 0 14px}.tl .duo{gap:0 14px}
 </style>
 <section class="page" aria-label="פרק 3, חנויות הבדים">
  <div class="sheet">
@@ -506,55 +655,87 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <h2>חנוך, סוחר הטקסטיל מוורשה</h2>
   <p class="lead">כל מה שמצאנו על חנוך בוורשה קשור למסחר בבדים, ברחובות הרובע היהודי הצפוני. בהודעות הרשמיות עסקיו רשומים בענף "towary manufakturowe", כלומר בדים ואריגים מתוצרת מפעלים (ביידיש: "מאנופאקטור").</p>
   <ol class="tl">
-   <li><span class="y">1900–1909</span>חנוך רשום כסוחר ברשומות הלידה של ילדיו, בטרצ׳ין ובוורשה. <span class="tag p">מוכח</span><small>רשומות טרצ׳ין 1900, 1904, 1908, 1909</small></li>
-   <li class="hy"><span class="y">1909–1914</span>"Markuzy Sz., Twarda 10, t. łokc.": סוחר בבדים הנמכרים לפי אורך, ברחוב טווארדה 10. זה <b>לא חנוך</b>, ולא ידוע לנו על קשר משפחתי.<small>הלוח המסחרי של ורשה (Kalendarz Informacyjno-Encyklopedyczny), 1913, עמ׳ 854</small></li>
-   <li><span class="y">1913</span>חנוך הוא עד בשלוש רשומות לידה ברובע VI בוורשה (רשומות 242–244, 20.8.1913, שלושה ילדים של אותו אב): "Геноха Маркузе", בן 33, סוחר, גר בבית 5654, וחתום "Г. Маркузе". הגיל מתאים בדיוק לחנוך שלנו. זו העדות הראשונה שחנוך עצמו גר בוורשה ב-1913, והראשונה לכך שידע לחתום. <span class="tag p">מוכח</span><small>ספרי הלידות של ורשה, רובע VI, 1913, אוסף 72/200 (szukajwarchiwach)</small></li>
-   <li><span class="y">1915</span>זיהוי בית 5654: ברשימת הבתים של ורשה כתוב "Plac Witkowskiego, od Siennej do Wroniej: 8, 10 — 5654 — Bachrach bracia". כלומר בית 5654 הוא <b>כיכר ויטקובסקי 8–10</b>, בין הרחובות סיינה וּורוניה, והבעלים היו האחים בכרך. חנוך כנראה גר שם כדייר. <span class="tag p">מוכח</span> ב-1921 שינו את שם הכיכר ל<b>כיכר קז׳ימייז׳ הגדול</b>. <span class="tag p">מוכח</span> על המשמעות ראו <a href="#same-address">"כתובת אחת, 1913–1930"</a> למטה. הכיכר כבר לא קיימת: ב-1948–1950 נבנה במקומה "בית המילה הפולנית" (Dom Słowa Polskiego). <small>Kalendarz Informacyjno-Encyklopedyczny na Rok Zwyczajny 1915, "Taryfa posesyj", עמ׳ 46 (הספרייה הדיגיטלית של לודז׳, Cybra); שינוי השם: ויקיפדיה הפולנית, ערך רחוב ורוניה</small></li>
-   <li><span class="y">1920–1921</span>החברה "Henoch Markuze, Pinches-Dawid Kagan i S-ka" בגנשה 5, שעסקה בטקסטיל. השותפים היו חנוך מרקוזה, שמחה בורשטיין, דוד-פנחס כגן וחיים אוסיאש, כולם מוורשה. החברה פעלה מ-27.3.1920. <span class="tag p">מוכח</span><small>הודעות ציבוריות (Obwieszczenia Publiczne) X 379, 27.4.1921, עמ׳ 21</small></li>
-   <li><span class="y">1923–1926</span>השותפות "J. Pinkert i H. Markuze", סחר באריגים (handel towarami manufakturowymi). מי היה J. Pinkert, עדיין לא ידוע. <span class="tag p">מוכח</span> לתיק הזה ולהודעה מ-1925 על החנות בכיכר קז׳ימייז׳ הגדול 10 יש אותו מספר במרשם המסחרי, XVIII 367. כלומר זו כנראה אותה חברה: פינקרט יצא ממנה בערך ב-1924–1925, וחנוך המשיך לבד. <span class="tag s">השערה חזקה</span><small>תיק רישום RHA XVIII 367, בית המשפט המחוזי בוורשה, אוסף 72/639, סימול 14.8/3259 (לפי תשובת ארכיון ורשה, 14.12.2026)</small></li>
-   <li><span class="y">1924–1925</span>"Henoch Markuze w Warszawie, pl. Kazimierza Wielkiego 10": חנות טקסטיל בבעלותו של חנוך לבדו, קיימת מ-1924. <span class="tag p">מוכח</span><small>הודעות ציבוריות XVIII 367, 27.6.1925, עמ׳ 26</small></li>
-   <li><span class="y">1930</span>הבעלים של פאביה 36 הוא "Markuze Enoch" (ראו בדף הבא). <span class="tag s">השערה חזקה</span><small>מדריך "כל ורשה" 1930</small></li>
-   <li><span class="y">1930</span>ברשימת הנוסעים של בנו שמחה רשום: "האב, חנוך מרקוזה, כיכר קז׳ימייז׳ הגדול 10". זו הכתובת של החנות מ-1925, ולכן היא <b>מוכיחה</b> שבעל החנות הוא חנוך שלנו. <span class="tag p">מוכח</span><small>רשימת הנוסעים לקנדה, ספטמבר 1930</small></li>
-   <li class="hy"><span class="y">1937</span>החברה "מארקוזע און אייזענבערג" בגנשה 7 נסגרה. לפי העיתון, "הפירמה התקיימה זמן קצר". אין בכתבה שם פרטי. <span class="tag h">השערה</span> גם בעיתון הרשמי Monitor Polski מ-10.3.1938 מופיעה החברה "Markuze i Ejzenberg": היא קיבלה שטר של 100 זלוטי מ-15.8.1937, והשטר אבד (ראו התמונה למטה). <span class="tag p">מוכח</span> גם שם אין שם פרטי, ולכן עדיין לא ידוע אם זה חנוך. <span class="tag h">השערה</span><small>נייע פאלקסצייטונג, 5.1.1938 (<a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">הספרייה הלאומית</a>); Monitor Polski nr 56, 10.3.1938, עמ׳ 6 (פולונה)</small></li>
+   <li><span class="y">1900–1909</span>חנוך רשום כסוחר ברשומות הלידה של ילדיו, בטרצ׳ין ובוורשה. <span class="tag p">מוכח</span><small>רשומות טרצ׳ין 1900, 1904, 1908, 1909; ורשה, רובע VI, 1902, רשומה 140</small>
+    <div class="duo">
+    <figure><img src="img/israel-birth-1900.jpg" data-full="img/israel-birth-1900-scan.jpg" alt="רשומת הלידה של ישראל מרקוזה, טרצ'ין 1900" loading="lazy" tabindex="0"><figcaption>1900, טרצ׳ין, ישראל. שורה 3: "סוחר".</figcaption></figure>
+    <figure><img src="img/birth-1901-ginda-ann.jpg" data-full="img/birth-1901-ginda.jpg" alt="רשומת לידה 140, רובע VI בוורשה, 1902: הבת של חנוך מרקוזה" loading="lazy" tabindex="0"><figcaption>1902, ורשה, גינדה-מחלה. שורה 3: "סוחר".</figcaption></figure>
+    <figure><img src="img/birth-1904.jpg" data-full="img/birth-1904-scan.jpg" alt="רשומת הלידה של יצחק מאיר מרקוזה, טרצ'ין 1904" loading="lazy" tabindex="0"><figcaption>1904, טרצ׳ין, יצחק מאיר. שורה 3: "סוחר".</figcaption></figure>
+    <figure><img src="img/birth-1908-chaim.jpg" alt="רשומת הלידה של חיים פלטה מרקוזה, טרצ'ין 1908" loading="lazy" tabindex="0"><figcaption>1908, טרצ׳ין, חיים פלטה. שורה 3: "סוחר".</figcaption></figure>
+    <figure><img src="img/birth-1909-simcha.jpg" alt="רשומת הלידה של שמחה מרקוזה, טרצ'ין 1909" loading="lazy" tabindex="0"><figcaption>1909, טרצ׳ין, שמחה. שורה 3: "סוחר".</figcaption></figure>
+    </div>
+   </li>
+   <li class="hy"><span class="y">1909–1914</span>"Markuzy Sz., Twarda 10, t. łokc.": סוחר בבדים הנמכרים לפי אורך, ברחוב טווארדה 10. זה <b>לא חנוך</b>. הודעות רשמיות מ-1928 ומ-1930 מראות שבטווארדה 10 סחר Jakób-Szulim Markuzy, יעקב שולים, אולי אחיו של חנוך (<a href="#yaakov">דף 16</a>).<small>הלוח המסחרי של ורשה (Kalendarz Informacyjno-Encyklopedyczny), 1913, עמ׳ 737</small>
+    <figure><img src="img/kal-1913.jpg" alt="הרישום של Markuzy Sz. בטווארדה 10, 1913" loading="lazy" tabindex="0"><figcaption>1913: "Markuzy Sz., Twarda 10", סוחר בדים. זה לא חנוך אלא יעקב שולים, אולי אחיו.</figcaption></figure>
+   </li>
+   <li id="witness-1913"><span class="y">1913</span>חנוך הוא עד בשלוש רשומות לידה ברובע VI בוורשה (רשומות 242–244, 20.8.1913, שלושה ילדים של אותו אב): "Геноха Маркузе", בן 33, סוחר, גר בבית 5654, וחתום "Г. Маркузе". הגיל מתאים בקירוב לחנוך שלנו. זו העדות הראשונה שחנוך עצמו גר בוורשה ב-1913. <span class="tag p">מוכח</span><small>ספרי הלידות של ורשה, רובע VI, 1913, אוסף 72/200 (szukajwarchiwach)</small>
+    <figure><img src="img/witness-1913-242-ann.jpg" data-full="img/witness-1913-242.jpg" alt="רשומת לידה 242, רובע VI בוורשה, 1913, שבה חנוך מרקוזה עד" loading="lazy" tabindex="0"><figcaption>1913: רשומת לידה 242, רובע VI בוורשה, עם סימון ותרגום. חנוך הוא העד הראשון. בלחיצה נפתחת הסריקה. מקור: szukajwarchiwach, אוסף 72/200, יחידה 12482112, סריקה 61.</figcaption></figure>
+    <figure><img src="img/witness-1913-242-sig.jpg" alt="החתימות בסוף רשומה 242, כולל Г. Маркузе" loading="lazy" tabindex="0"><figcaption>החתימות בסוף הרשומה: אבי הילדה, <b>"Г. Маркузе"</b> (ג. מרקוזה, חתימת ידו של חנוך) והעד השני גלנדר.</figcaption></figure>
+   </li>
+   <li id="house-5654"><span class="y">1915</span>זיהוי בית 5654: ברשימת הבתים של ורשה כתוב "Plac Witkowskiego, od Siennej do Wroniej: 8, 10 — 5654 — Bachrach bracia". כלומר בית 5654 הוא <b>כיכר ויטקובסקי 8–10</b>, בין הרחובות סיינה וּורוניה, והבעלים היו האחים בכרך. חנוך כנראה גר שם כדייר. <span class="tag p">מוכח</span> אחר כך שינו את שם הכיכר ל<b>כיכר קז׳ימייז׳ הגדול</b>, והבית נשאר מספר 5654 (<a href="#square-1930">מדריך 1930</a>). <span class="tag p">מוכח</span> השינוי היה ב-1921, לפי ויקיפדיה הפולנית. על המשמעות ראו <a href="#same-address">"כתובת אחת, 1913–1930"</a> למטה. הכיכר כבר לא קיימת: ב-1948–1950 נבנה במקומה "בית המילה הפולנית" (Dom Słowa Polskiego). <small>Kalendarz Informacyjno-Encyklopedyczny na Rok Zwyczajny 1915, "Taryfa posesyj", עמ׳ 46 (הספרייה הדיגיטלית של לודז׳, Cybra); שינוי השם: ויקיפדיה הפולנית, ערך רחוב ורוניה</small>
+    <figure><img src="img/kal-1915-5654-ann.jpg" data-full="img/kal-1915-5654.jpg" alt="רשימת הבתים בכיכר ויטקובסקי מלוח השנה 1915, עם בית 5654" loading="lazy" tabindex="0"><figcaption>1915: רשימת הבתים בכיכר ויטקובסקי, עם סימון ותרגום. בית 5654 הוא בתים 8 ו-10. <span class="tag p">מוכח</span></figcaption></figure>
+    <figure><img src="img/map-1914-witkowskiego.jpg" alt="מפת ורשה מ-1914 עם כיכר ויטקובסקי מסומנת" loading="lazy" tabindex="0"><figcaption><b>איפה זה היה:</b> מפת ורשה מ-1914 (מדריך בדקר, נחלת הכלל). בעיגול האדום כתוב "Plac Witkowskiego", כיכר ויטקובסקי, בקצה המערבי של מרכז העיר, ליד רחוב טוברובה וליד סיינה וזלוטה. <span class="tag p">מוכח</span> כאן גר חנוך ב-1913 (ראו <a href="#same-address">"כתובת אחת"</a>). הכיכר כבר לא קיימת: ב-1948–1950 נבנה עליה מתחם Dom Słowa Polskiego, בין רחוב טוברובה לרחוב מידזיאנה. מקור: Baedeker 1914, Warschau I (ויקישיתוף).</figcaption></figure>
+   </li>
+   <li id="gesia-5"><span class="y">1920–1921</span>החברה "Henoch Markuze, Pinches-Dawid Kagan i S-ka" בגנשה 5, שעסקה בטקסטיל. השותפים היו חנוך מרקוזה, שמחה בורשטיין, דוד-פנחס כגן וחיים אוסיאש, כולם מוורשה. החברה פעלה מ-27.3.1920. <span class="tag p">מוכח</span><small>הודעות ציבוריות (Obwieszczenia Publiczne) X 379, 27.4.1921, עמ׳ 22</small>
+    <figure><img src="img/obw-1921.jpg" alt="ההודעה הציבורית מ-1921 על שותפות הטקסטיל בגנשה 5" loading="lazy" tabindex="0"><figcaption>1921: ההודעה הרשמית על השותפות "Henoch Markuze, Pinches-Dawid Kagan i S-ka", גנשה 5. <b>תרגום:</b> "X 379. חנוך מרקוזה, פנחס-דוד כגן ושות׳, בוורשה, רחוב גנשה 5. מסחר בבדים. השותפים: חנוך מרקוזה, שמחה בורשטיין, דוד-פנחס כגן, חיים אוסיאש, כולם בוורשה. שותפות כללית (spółka firmowa), התחילה לפעול ב-27 במרץ 1920".</figcaption></figure>
+   </li>
+   <li><span class="y">1923–1926</span>השותפות "J. Pinkert i H. Markuze", סחר באריגים (handel towarami manufakturowymi). מי היה J. Pinkert, עדיין לא ידוע. <span class="tag p">מוכח</span> לתיק הזה ולהודעה מ-1925 על החנות בכיכר קז׳ימייז׳ הגדול 10 יש אותו מספר במרשם המסחרי, XVIII 367. כלומר זו כנראה אותה חברה: פינקרט יצא ממנה בערך ב-1924–1925, וחנוך המשיך לבד. <span class="tag s">השערה חזקה</span><small>תיק רישום RHA XVIII 367, בית המשפט המחוזי בוורשה, אוסף 72/639, סימול 14.8/3259 (לפי תשובת ארכיון ורשה, 14.12.2026)</small>
+    <small><b>אין צילום.</b> את התיק עצמו עוד לא ראינו. הפרטים מהמכתב של ארכיון ורשה.</small>
+   </li>
+   <li id="shop-1924"><span class="y">1924–1925</span>"Henoch Markuze w Warszawie, pl. Kazimierza Wielkiego 10": חנות טקסטיל בבעלותו של חנוך לבדו, קיימת מ-1924. <span class="tag p">מוכח</span><small>הודעות ציבוריות XVIII 367, 27.6.1925, עמ׳ 27</small>
+    <figure><img src="img/obw-1925.jpg" alt="ההודעה הציבורית מ-1925 על חנות הטקסטיל בכיכר קז'ימייז' 10" loading="lazy" tabindex="0"><figcaption>1925: ההודעה הרשמית על החנות של חנוך בכיכר קז׳ימייז׳ הגדול 10. <b>תרגום:</b> "XVIII 367. חנוך מרקוזה בוורשה, כיכר קז׳ימייז׳ הגדול 10. מסחר בבדים. קיימת משנת 1924. הבעלים: חנוך מרקוזה מוורשה".</figcaption></figure>
+    <div class="duo">
+    <figure><img src="img/hale-kazimierza.jpg" alt="השוק המקורה בכיכר קז'ימייז' הגדול, לפני 1939" loading="lazy" tabindex="0"><figcaption>אולמות השוק המקורה בכיכר קז׳ימייז׳ הגדול, לפני 1939. הכיכר הייתה מקום של שוק ומסחר, וזה מסביר למה סוחר טקסטיל פתח בה חנות. השיוך של התמונה לכיכר הוא לפי הכיתוב בוויקישיתוף. <span class="tag s">השערה חזקה</span> מקור: ויקישיתוף, "Hale na placu Kazimierza Wielkiego w Warszawie", צלם לא ידוע, נחלת הכלל.</figcaption></figure>
+    <figure><img src="img/kazimierza-1938.jpg" alt="הצד הדרומי של כיכר קז'ימייז' הגדול, 1938" loading="lazy" tabindex="0"><figcaption>הצד הדרומי של הכיכר ב-1938: בתים 3, 5 ו-7, הגדר של בית 9, ובתים 11 ו-13 בפינת ורוניה. <span class="tag p">מוכח</span> בתים 8–10 של חנוך לא נראים בתמונה. המספרים הזוגיים היו כנראה בצד השני של הכיכר, ולא מצאנו עדיין תמונה שלהם. <span class="tag h">השערה</span> מקור: <a href="https://www.warszawa1939.pl/widok/kazimierza-a">warszawa1939.pl</a> (צילום של Referat Gabarytów, ארכיון ורשה).</figcaption></figure>
+    </div>
+   </li>
+   <li><span class="y">1930</span>הבעלים של פאביה 36 הוא "Markuze Enoch" (<a href="#pawia36">דף 15</a>). <span class="tag s">השערה חזקה</span><small>מדריך "כל ורשה" 1930</small>
+    <figure><img src="img/cala-1930.jpg" alt="מדריך כל ורשה 1930, רשימת בעלי הבתים ברחוב פאביה" loading="lazy" tabindex="0"><figcaption>השורה המסומנת: בית 36, הבעלים Markuze Enoch. ההסבר המלא בדף 15.</figcaption></figure>
+   </li>
+   <li id="simcha-father-1930"><span class="y">1930</span>ברשימת הנוסעים של בנו שמחה רשום: "האב, חנוך מרקוזה, כיכר קז׳ימייז׳ הגדול 10". זו הכתובת של החנות מ-1925, ולכן היא <b>מוכיחה</b> שבעל החנות הוא חנוך שלנו. <span class="tag p">מוכח</span><small>רשימת הנוסעים לקנדה, ספטמבר 1930</small>
+    <figure><img src="img/simcha-1930-list.jpg" alt="רשימת הנוסעים לקנדה 1930, שורה 17: שמחה מרקוזה" loading="lazy" tabindex="0"><figcaption>רשימת הנוסעים, ספטמבר 1930, שורה 17. בטבלה שבתמונה, "קרוב משפחה בארץ המוצא": האב, חנוך מרקוזה, כיכר קז׳ימייז׳ הגדול 10. מקור: FamilySearch, סרט 008399606.</figcaption></figure>
+   </li>
+   <li id="square-1930"><span class="y">1930</span>במדריך "כל ורשה" כיכר קז׳ימייז׳ הגדול 10 רשומה עם מספר המשכנתאות 5654. זה אותו מספר כמו של הבית שבו חנוך גר ב-1913. <span class="tag p">מוכח</span><small>מדריך "כל ורשה" (Cała Warszawa) 1930, פרק VI, עמ׳ 39</small>
+    <figure><img src="img/cala-1930-5654-ann.jpg" data-full="img/cala-1930-5654.jpg" alt="מדריך כל ורשה 1930, רשימת הבתים בכיכר קז'ימייז' הגדול, בית 10 עם משכנתאות 5654" loading="lazy" tabindex="0"><figcaption>1930: אותה כיכר בשמה החדש, עם סימון ותרגום. בית 10 הוא מספר משכנתאות 5654, הבית של חנוך מ-1913. <span class="tag p">מוכח</span></figcaption></figure>
+   </li>
+   <li id="ger-1930"><span class="y">1930</span><b>ח. מרקוזה בבית המדרש של גור.</b> <span class="tag s">השערה חזקה</span> ברשימת תורמים מבית המדרש של חסידי גור בז׳לזנה 57 מופיע "ח. מרקוזה". כנראה זה חנוך: בעיתונים, במדריכים ובמאגרים שבדקנו לא נמצא גבר אחר בשם מרקוזה מוורשה ששמו מתחיל באות ח, מחוץ למשפחה שלו. זה רמז לקשר שלו לחסידי גור, שמתאים גם לשמות הבנים (<a href="#names">דף 10</a>). זה עדיין לא מוכח, כי אפשר שמדובר בבנו חיים פלטה, שהיה אז בן 22.
+    <figure><img src="img/ger-1930-ann.jpg" alt="רשימת תורמים בבית המדרש של גור, ח. מרקוזה, 1930" loading="lazy" tabindex="0"><figcaption>רשימת התורמים, יוני 1930, עם סימון ותרגום. מקור: <a href="https://www.nli.org.il/en/newspapers/?a=d&amp;d=dosyudishetogblat19300606-01.2.58">הספרייה הלאומית</a>.</figcaption></figure>
+   </li>
+   <li class="hy" id="gesia-7"><span class="y">1937–1938</span>חנות האריגים "מארקוזע און אייזענבערג" בגנשה 7 נסגרה בתחילת 1938. לפי העיתון, "הפירמה התקיימה זמן קצר". <b>גנשה 7 וגנשה 5 הן שתי כתובות שונות:</b> החברה של חנוך מ-1920 הייתה <a href="#gesia-5">בגנשה 5</a>, והחנות הזאת בגנשה 7. <span class="tag p">מוכח</span> באותה ידיעה מופיע גם גנשה 5, אבל של חנויות אחרות. אין בכתבה שם פרטי. גם בעיתון הרשמי Monitor Polski מ-10.3.1938 מופיעה החברה "Markuze i Ejzenberg": היא קיבלה שטר של 100 זלוטי מ-15.8.1937, והשטר אבד (שתי התמונות כאן מתחת). <span class="tag p">מוכח</span> גם שם אין שם פרטי, ולכן עדיין לא ידוע אם זה חנוך. <span class="tag h">השערה</span><small>נייע פאלקסצייטונג, 5.1.1938 (<a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">הספרייה הלאומית</a>); Monitor Polski nr 56, 10.3.1938, עמ׳ 6 (פולונה)</small>
+    <figure><img src="img/folkstsaytung-1938-ann.jpg" data-full="img/folkstsaytung-1938.jpg" alt="ידיעה ביידיש מ-5.1.1938 על סגירת מארקוזע און אייזענבערג בגנשה 7" loading="lazy" tabindex="0"><figcaption>5 בינואר 1938: הידיעה בעיתון היידי על סגירת החנות, עם סימון ותרגום. שם החברה והכתובת <span class="tag p">מוכח</span>; מי המרקוזה שבחברה <b>לא ידוע</b>. מקור: <a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">הספרייה הלאומית</a></figcaption></figure>
+    <figure><img src="img/monitor-1938-ejzenberg-ann.jpg" data-full="img/monitor-1938-ejzenberg.jpg" alt="הודעת בית משפט ב-Monitor Polski 1938 על שטר של Markuze i Ejzenberg" loading="lazy" tabindex="0"><figcaption>1937–1938: הודעת בית המשפט על שטר שאבד, שבו מופיעה החברה "Markuze i Ejzenberg", עם סימון ותרגום. שם החברה והתאריכים <span class="tag p">מוכח</span>; מי המרקוזה שבחברה <b>לא ידוע</b></figcaption></figure>
+   </li>
   </ol>
-  <div class="note" id="same-address"><b>כתובת אחת, 1913–1930.</b> שלושה מסמכים נפרדים מצביעים על אותו מקום: (1) ב-1913 חנוך גר בבית 5654, שהוא כיכר ויטקובסקי 8–10. <span class="tag p">מוכח</span> (2) ב-1924 נפתחה החנות שלו בכיכר קז׳ימייז׳ הגדול 10, שהוא השם שקיבלה אותה כיכר ב-1921. <span class="tag p">מוכח</span> (3) ב-1930 שמחה רשם את אביו בכתובת הזאת. <span class="tag p">מוכח</span> (4) ב-1930, במדריך "כל ורשה", כיכר קז׳ימייז׳ הגדול 10 רשומה עם <b>אותו מספר משכנתאות, 5654</b> (ראו התמונה למטה). <span class="tag p">מוכח</span> כלומר מספר 10 של שנות העשרים הוא אותו נכס בדיוק כמו הבית של 1913, והחשש שהמספרים שונו ב-1921 ירד מהפרק. מכאן שחנוך כנראה גר וסחר באותו בניין לפחות 17 שנה, מ-1913 עד 1930. זה העוגן היציב ביותר שיש לנו בחייו בוורשה. <span class="tag s">השערה חזקה</span> (אי אפשר להפריד לגמרי בין דירה לחנות באותו בניין.)<br><b>הבניין עצמו:</b> חנוך לא היה הבעלים. ב-1915 הבית היה של האחים בכרך, וב-1930 כנראה של "M. Kochanowicz" (קריאה של דפוס מטושטש). <span class="tag s">השערה חזקה</span> הכיכר הייתה כיכר שוק, ובקצה שלה (מספר 14) עמדו אולמות השוק העירוניים. <span class="tag p">מוכח</span> אחרי המלחמה הכיכר נעלמה, וב-1948–1950 נבנה במקומה מתחם Dom Słowa Polskiego.</div>
-  <p><b>מה הן רשומות העדות?</b> בוורשה של אז, כשנולד תינוק יהודי, האב הלך לרשם האוכלוסין עם שני עדים, וכל לידה נכתבה בספר כרשומה ממוספרת. ב-20 באוגוסט 1913 הגיע לרשם ברובע VI עגלון בשם שבנה-זלמן הרצנברג, ורשם שלושה מילדיו באותו יום (רשומות 242–244). <span class="tag p">מוכח</span> כנראה רשם באיחור כמה ילדים בבת אחת, דבר שהיה נפוץ אז; הילדה מרשומה 242, למשל, נולדה כבר ב-1906. <span class="tag s">השערה חזקה</span> <b>אלה לא ילדים של משפחת מרקוזה.</b> חנוך היה העד הראשון בשלוש הרשומות, ומאוחר יותר באותה שנה שוב ברשומה 330. הרצנברג היה כנראה שכן או מכר, ואין שום סימן שהוא קרוב משפחה. <b>למה זה חשוב:</b> זו ההוכחה שחנוך עצמו גר בוורשה ב-1913 ושידע לחתום על שמו, ודרך מספר הבית שברשומות זוהתה הכתובת שלו (ראו למעלה).</p>
-  <figure><img src="img/witness-1913-242-ann.jpg" data-full="img/witness-1913-242.jpg" alt="רשומת לידה 242, רובע VI בוורשה, 1913, שבה חנוך מרקוזה עד" loading="lazy" tabindex="0"><figcaption>1913: רשומת לידה 242, רובע VI בוורשה, עם סימון ותרגום. חנוך הוא העד הראשון. בלחיצה נפתחת הסריקה. מקור: szukajwarchiwach, אוסף 72/200, יחידה 12482112, סריקה 61.</figcaption></figure>
-  <figure><img src="img/witness-1913-242-sig.jpg" alt="החתימות בסוף רשומה 242, כולל Г. Маркузе" loading="lazy" tabindex="0"><figcaption>החתימות בסוף הרשומה: אבי הילדה, <b>"Г. Маркузе"</b> (ג. מרקוזה, חתימת ידו של חנוך) והעד השני גלנדר.</figcaption></figure>
-  <figure><img src="img/obw-1921.jpg" alt="ההודעה הציבורית מ-1921 על שותפות הטקסטיל בגנשה 5" loading="lazy" tabindex="0"><figcaption>1921: ההודעה הרשמית על השותפות "Henoch Markuze, Pinches-Dawid Kagan i S-ka", גנשה 5.</figcaption></figure>
-  <figure><img src="img/obw-1925.jpg" alt="ההודעה הציבורית מ-1925 על חנות הטקסטיל בכיכר קז'ימייז' 10" loading="lazy" tabindex="0"><figcaption>1925: ההודעה הרשמית על החנות של חנוך בכיכר קז׳ימייז׳ הגדול 10.</figcaption></figure>
-  <figure><img src="img/monitor-1938-ejzenberg-ann.jpg" data-full="img/monitor-1938-ejzenberg.jpg" alt="הודעת בית משפט ב-Monitor Polski 1938 על שטר של Markuze i Ejzenberg" loading="lazy" tabindex="0"><figcaption>1937–1938: הודעת בית המשפט על שטר שאבד, שבו מופיעה החברה "Markuze i Ejzenberg", עם סימון ותרגום. שם החברה והתאריכים <span class="tag p">מוכח</span>; מי המרקוזה שבחברה <span class="tag h">לא ידוע</span></figcaption></figure>
-  <figure><img src="img/kal-1915-5654-ann.jpg" data-full="img/kal-1915-5654.jpg" alt="רשימת הבתים בכיכר ויטקובסקי מלוח השנה 1915, עם בית 5654" loading="lazy" tabindex="0"><figcaption>1915: רשימת הבתים בכיכר ויטקובסקי, עם סימון ותרגום. בית 5654 הוא בתים 8 ו-10. <span class="tag p">מוכח</span></figcaption></figure>
-  <figure><img src="img/cala-1930-5654-ann.jpg" data-full="img/cala-1930-5654.jpg" alt="מדריך כל ורשה 1930, רשימת הבתים בכיכר קז'ימייז' הגדול, בית 10 עם משכנתאות 5654" loading="lazy" tabindex="0"><figcaption>1930: אותה כיכר בשמה החדש, עם סימון ותרגום. בית 10 הוא מספר משכנתאות 5654, הבית של חנוך מ-1913. <span class="tag p">מוכח</span></figcaption></figure>
-  <figure><img src="img/map-1914-witkowskiego.jpg" alt="מפת ורשה מ-1914 עם כיכר ויטקובסקי מסומנת" loading="lazy" tabindex="0"><figcaption><b>איפה זה היה:</b> מפת ורשה מ-1914 (מדריך בדקר, נחלת הכלל). בעיגול האדום כתוב "Plac Witkowskiego", כיכר ויטקובסקי, בקצה המערבי של מרכז העיר, ליד רחוב טוברובה וליד סיינה וזלוטה. <span class="tag p">מוכח</span> כאן גר חנוך ב-1913 (ראו <a href="#same-address">"כתובת אחת"</a>). הכיכר כבר לא קיימת: ב-1948–1950 נבנה עליה מתחם Dom Słowa Polskiego, בין רחוב טוברובה לרחוב מידזיאנה. מקור: Baedeker 1914, Warschau I (ויקישיתוף).</figcaption></figure>
-  <figure><img src="img/hale-kazimierza.jpg" alt="השוק המקורה בכיכר קז'ימייז' הגדול, לפני 1939" loading="lazy" tabindex="0"><figcaption>אולמות השוק המקורה בכיכר קז׳ימייז׳ הגדול, לפני 1939. הכיכר הייתה מקום של שוק ומסחר, וזה מסביר למה סוחר טקסטיל פתח בה חנות. השיוך של התמונה לכיכר הוא לפי הכיתוב בוויקישיתוף. <span class="tag s">השערה חזקה</span> מקור: ויקישיתוף, "Hale na placu Kazimierza Wielkiego w Warszawie", צלם לא ידוע, נחלת הכלל.</figcaption></figure>
-  <figure><img src="img/kazimierza-1938.jpg" alt="הצד הדרומי של כיכר קז'ימייז' הגדול, 1938" loading="lazy" tabindex="0"><figcaption>הצד הדרומי של הכיכר ב-1938: בתים 3, 5 ו-7, הגדר של בית 9, ובתים 11 ו-13 בפינת ורוניה. <span class="tag p">מוכח</span> בתים 8–10 של חנוך לא נראים בתמונה. המספרים הזוגיים היו כנראה בצד השני של הכיכר, ולא מצאתי עדיין תמונה שלהם. <span class="tag h">השערה</span> מקור: <a href="https://www.warszawa1939.pl/widok/kazimierza-a">warszawa1939.pl</a> (צילום של Referat Gabarytów, ארכיון ורשה).</figcaption></figure>
+  <div class="note" id="same-address"><b>כתובת אחת, 1913–1930.</b> ארבעה מסמכים נפרדים מצביעים על אותו מקום: (1) <a href="#witness-1913">ב-1913</a> חנוך גר בבית 5654, שהוא כיכר ויטקובסקי 8–10. <span class="tag p">מוכח</span> (2) <a href="#shop-1924">ב-1924</a> נפתחה החנות שלו בכיכר קז׳ימייז׳ הגדול 10, שהוא השם החדש של אותה כיכר. <span class="tag p">מוכח</span> (3) <a href="#simcha-father-1930">ב-1930</a> שמחה רשם את אביו בכתובת הזאת. <span class="tag p">מוכח</span> (4) <a href="#square-1930">ב-1930</a>, במדריך "כל ורשה", כיכר קז׳ימייז׳ הגדול 10 רשומה עם <b>אותו מספר משכנתאות, 5654</b>. <span class="tag p">מוכח</span> כלומר מספר 10 של שנות העשרים הוא אותו נכס בדיוק כמו הבית של 1913, והחשש שהמספרים שונו ב-1921 ירד מהפרק. מכאן שחנוך כנראה גר וסחר באותו בניין לפחות 17 שנה, מ-1913 עד 1930. זה העוגן היציב ביותר שיש לנו בחייו בוורשה. <span class="tag s">השערה חזקה</span> (אי אפשר להפריד לגמרי בין דירה לחנות באותו בניין.)<br><b>הבניין עצמו:</b> חנוך לא היה הבעלים. ב-1915 הבית היה של האחים בכרך, וב-1930 כנראה של "M. Kochanowicz" (קריאה של דפוס מטושטש). <span class="tag s">השערה חזקה</span> הכיכר הייתה כיכר שוק, ובקצה שלה (מספר 14) עמדו אולמות השוק העירוניים. <span class="tag p">מוכח</span> אחרי המלחמה הכיכר נעלמה, וב-1948–1950 נבנה במקומה מתחם Dom Słowa Polskiego.</div>
+  <p><b>מה הן רשומות העדות?</b> בוורשה של אז, כשנולד תינוק יהודי, האב הלך לרשם האוכלוסין עם שני עדים, וכל לידה נכתבה בספר כרשומה ממוספרת. ב-20 באוגוסט 1913 הגיע לרשם ברובע VI עגלון בשם שבנה-זלמן הרצנברג, ורשם שלושה מילדיו באותו יום (רשומות 242–244). <span class="tag p">מוכח</span> כנראה רשם באיחור כמה ילדים בבת אחת, דבר שהיה נפוץ אז; הילדה מרשומה 242, למשל, נולדה כבר ב-1906. <span class="tag s">השערה חזקה</span> <b>אלה לא ילדים של משפחת מרקוזה.</b> חנוך היה העד הראשון בשלוש הרשומות, ומאוחר יותר באותה שנה שוב ברשומה 330. הרצנברג היה כנראה שכן או מכר, ואין שום סימן שהוא קרוב משפחה. <b>למה זה חשוב:</b> זו ההוכחה שחנוך עצמו גר בוורשה ב-1913, ודרך מספר הבית שברשומות זוהתה הכתובת שלו (ראו למעלה).</p>
   <ul>
    <li><b>השותף שמחה בורשטיין:</b> השם "שמחה" זהה לשמו של הבן הצעיר של חנוך. אולי זה מקרה, ואולי הוא קרוב משפחה. <span class="tag h">השערה</span></li>
    <li><b>גם הבן בענף:</b> שמחה רשום ב-1930 ככובען, כך שגם הוא עבד בתחום הבגדים.</li>
    <li><b>עוד עסק בשם המשפחה:</b> בספר כתובות של ורשה מאותה תקופה מופיע בית המסחר "Markuze, Kirszrot i Sp." ברחוב מוניושקי 4. אין לו קשר מוכח לחנוך.</li>
    <li><b>ההמשך בארץ:</b> המשפחה נשארה בענף. ליצחק מאיר היה בתל אביב מפעל סריגה ברחוב נחלת בנימין.</li>
   </ul>
-  <figure><img src="img/kal-1913.jpg" alt="הרישום של Markuzy Sz. בטווארדה 10, 1913" loading="lazy" tabindex="0"><figcaption>1913: "Markuzy Sz., Twarda 10", סוחר בדים בשם מרקוזה, שאינו חנוך.</figcaption></figure>
-  <div class="folio">12</div>
+  <div class="folio">14</div>
  </div>
 </section>
 
 <section class="page" aria-label="פרק 3, פאביה 36">
  <div class="sheet">
   <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
-  <h2>הבית ברחוב פאביה 36</h2>
+  <h2 id="pawia36">הבית ברחוב פאביה 36</h2>
   <p class="lead">במדריך "כל ורשה" מ-1930 רשום "Markuze Enoch" כבעלים של הבית ברחוב פאביה 36. "Enoch" הוא הצורה הפולנית של חנוך. <span class="tag s">השערה חזקה</span></p>
   <figure><img src="img/cala-1930.jpg" alt="מדריך כל ורשה 1930, רשימת בעלי הבתים ברחוב פאביה" loading="lazy" tabindex="0"><figcaption>"כל ורשה" (Cała Warszawa), 1930, פרק VI, עמ׳ 71. השורה המסומנת: בית מספר 36, מספר משכנתאות 6770, הבעלים Markuze Enoch.</figcaption></figure>
+  <figure><img src="img/lubeckiego-1930-ann.jpg" alt="כל ורשה 1930, רחוב לובצקי 1, Henoch Merkuze" loading="lazy" tabindex="0"><figcaption>"כל ורשה" 1930, פרק VI, עמ׳ 49: אותו מספר משכנתאות, 6770, ברחוב לובצקי 1, על שם Henoch Merkuze, עם סימון ותרגום. מקור: <a href="https://polona.pl/item-view/561522ae-6433-47d3-a015-ef31bd125a69?page=135">Polona</a>.</figcaption></figure>
   <ul>
-   <li><b>מתי הבית נקנה:</b> ב-1915 הבעלים של פאביה 36 (אותו מספר משכנתאות, 6770) הייתה Ruchla Palister. <span class="tag p">מוכח</span> לכן "Markuze Enoch" קנה את הבית בין 1915 ל-1930.</li>
-   <li><b>למה זה כנראה חנוך שלנו:</b> השם, הענף והרובע מתאימים. בכל המדריך "כל ורשה" 1930 אין עוד אדם בשם מרקוזה עם השם Enoch או Henoch. עם זאת, עוד אין מסמך שמקשר במפורש בין בעל הבית לחנוך שלנו. <span class="tag s">השערה חזקה</span></li>
-   <li><b>ספר המשכנתאות:</b> ספר מספר 6770 יגלה מתי חנוך קנה את הבית ומה עלה בגורלו. הספר כנראה נמצא בבית המשפט המחוזי ורשה-מוקוטוב, ועוד צריך להזמין אותו.</li>
-   <li><b>הבניין:</b> בתקופת הגטו היו בבניין לפחות 37 דירות. טובה מילרד גרה בדירה 15 משנת 1930, כלומר הייתה דיירת אצל חנוך. בדירה 12 פעל ב-1942 מטבח ארוחות צהריים. הרחוב נהרס ב-1943–1944.</li>
+   <li><b>מתי הבית נקנה:</b> ב-1915 וגם ב-1919 רשומה Ruchla Palister כבעלים של פאביה 36 (אותו מספר משכנתאות, 6770). <span class="tag p">מוכח</span> לכן "Markuze Enoch" קנה את הבית בערך בין 1919 ל-1930.</li>
+   <li><b>המכירה הפומבית:</b> באוגוסט 1917 הודיעו שהנכס יימכר ב-26 בינואר 1918, בגלל פיגור בהחזר ההלוואה. <span class="tag p">מוכח</span> לא ידוע אם נמכר. גם ב-1919 עוד הופיע שמה של פאליסטר.</li>
+   <li><b>למה זה כנראה חנוך שלנו:</b> השם, הענף והרובע מתאימים. באותו מדריך, ברחוב לובצקי 1 (ul. Lubeckiego), רשום "Henoch Merkuze" עם אותו מספר משכנתאות, 6770. כלומר זה אותו נכס בשתי כתובות, ואותו בעלים נקרא פעם Enoch ופעם Henoch, כמו שחנוך שלנו נקרא במסמכים אחרים. עם זאת, עוד אין מסמך שמקשר במפורש בין בעל הבית לחנוך שלנו. <span class="tag s">השערה חזקה</span></li>
+   <li><b>ספר המשכנתאות:</b> ספר מספר 6770 יגלה מתי חנוך קנה את הבית ומה עלה בגורלו. הספר נמצא בארכיון המדינה בוורשה, וביקשנו סריקה.</li>
+   <li><b>הבניין:</b> בתקופת הגטו היו בבניין לפחות 37 דירות. טובה מילרד גרה בדירה 15 משנת 1930, כלומר כנראה הייתה דיירת אצל חנוך. בדירה 12 פעל ב-1942 מטבח ארוחות צהריים. הרחוב נהרס ב-1943–1944. (מקור: <a href="https://getto.pl">מאגר גטו ורשה, getto.pl</a>)</li>
   </ul>
   <figure><img src="img/pawia-1915-ann.jpg" data-full="img/pawia-1915.jpg" alt="רשימת הבתים ברחוב פאביה מלוח השנה 1915, בית 36" loading="lazy" tabindex="0"><figcaption>1915: רחוב פאביה, עם סימון ותרגום. ב-1915 בית 36 עוד היה של רוחלה פאליסטר. <span class="tag p">מוכח</span></figcaption></figure>
+  <figure><img src="img/auction-1917-ann.jpg" alt="הודעה על מכירה פומבית של נכס 6770, 1917" loading="lazy" tabindex="0"><figcaption>1917: ההודעה על המכירה הפומבית, עם סימון ותרגום. מקור: <a href="https://polona.pl/item-view/59b07b3c-eb83-4a76-a25d-b1a9a827d86d?page=5">Polona</a>.</figcaption></figure>
+  <figure><img src="img/pawia-1919-ann.jpg" alt="רשימת הבתים ברחוב פאביה, 1919, בית 36" loading="lazy" tabindex="0"><figcaption>1919: בית 36 עדיין רשום על שם רוחלה פאליסטר, עם סימון ותרגום. מקור: <a href="https://polona.pl/item-view/b374e733-9145-40e3-ba62-84df95d02ceb?page=496">Polona</a>.</figcaption></figure>
   <figure><img src="img/pawia.jpg" alt="רחוב פאביה בתקופת הגטו" loading="lazy" tabindex="0"><figcaption>רחוב פאביה בתקופת המלחמה, הצד של המספרים הזוגיים (<a href="https://www.warszawa1939.pl/widok/pawia-0">warszawa1939.pl</a>). לפי הכיתוב באתר, בית 36 הוא האחרון לפני הפינה. הסימון משוער.</figcaption></figure>
-  <div class="folio">13</div>
+  <div class="folio">15</div>
  </div>
 </section>
 
@@ -562,46 +743,96 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
  <div class="sheet">
   <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
   <h2>הורי חנוך: מרדכי לייב וגינדה מיכלה</h2>
-  <p class="lead">רשומת הנישואים מוכיחה שהוריו של חנוך נקראו מרדכי לייב וגינדה מיכלה, ושב-1899 הם גרו בוורשה. <span class="tag p">מוכח</span> בוורשה היו שני גברים בשם מרדכי לייב מרקוזה, ורק אחד מהם יכול להיות האב.</p>
+  <p class="lead">רשומת הנישואים מוכיחה שהוריו של חנוך נקראו מרדכי לייב וגינדה מיכלה, ושב-1899 הם גרו בוורשה. <span class="tag p">מוכח</span> בוורשה היו שני גברים בשם מרדכי לייב מרקוזה, ואחד מהם, מרדכי לבק, הוא כמעט ודאי האב. על אפשרות נוספת, מרדכי מאיר, ראו <a href="#yaakov">בסוף הדף</a>.</p>
+  <h3 id="graph">מי קשור למי, ואיזה מסמך מראה את זה</h3>
+  <p>כל מלבן הוא אדם, וכל קו הוא קשר בין הורה לילד. ליד הקו כתוב על מה הוא נשען. קו מלא: מוכח. קו מקווקו: כמעט ודאי.</p>
+  <div class="rg">
+   <div class="n"><b>מרדכי שעיה</b><small>נולד בערך 1778 · אשתו שיינדלה</small></div>
+   <div class="e c"><span class="tag c">כמעט ודאי</span><ul>
+     <li><b>אינדקס הלידות, 1830:</b> פלטה, נולד ב-1.12.1827, בן מרדכי שעיה ושיינדלה. <span class="tag h">אינדקס בלבד</span></li>
+     <li><b>הרשומה שלפניו באותו ספר:</b> אחותו שרה, עם אותם הורים. אותה קראנו בסריקה (<a href="#birth-1820">דף 18</a>)</li>
+     <li><b>המצבה והמאגר:</b> חיים פלטיאל, בן מרדכי. <span class="tag p">מוכח</span> צוות המאגר קרא את שם האב על האבן (<a href="#generations">דף 18</a>)</li>
+     <li><b>למה לא מוכח:</b> הדף עם הרשומה של פלטה חסר בסריקות, ויש לנו רק את השורה באינדקס</li></ul></div>
+   <div class="n"><b>פלטה (חיים פלטיאל)</b><small>נולד ב-1827, נפטר כנראה בין 1905 ל-1908 · אשתו שרה</small></div>
+   <div class="e"><span class="tag p">מוכח</span><ul>
+     <li><b>רשומת הלידה, 1847:</b> מרדכי לבק, בן פלטה ושרה (<a href="#birth-1847">הסריקה</a>)</li>
+     <li><b>המצבה והמאגר, 1911:</b> מרדכי אריה, בן חיים פלטיאל (<a href="#stone-1911">התמונה</a>)</li>
+     <li><b>אינדקס הפטירות, 1911:</b> מרדכי לבק מרקוס, בן פלטה ושרה, יום אחד לפני התאריך של המצבה. לכן מרדכי לבק ומרדכי אריה הם כמעט ודאי אותו אדם. <span class="tag h">אינדקס בלבד</span></li></ul></div>
+   <div class="two">
+    <div class="n"><b>מרדכי אריה (לייב, לבק)</b><small>נולד ב-1847, נפטר ב-1911</small></div>
+    <div class="n"><b>הינדא מיכלא (גינדה)</b><small>לבית שידלובר · נולדה בערך 1846, נפטרה 11.1.1901</small></div>
+   </div>
+   <div class="m"><b>בני זוג:</b> <span class="tag p">מוכח</span> על המצבה שלה כתוב שהיא אשתו של ר׳ מרדכי אריה מרקוזה. גם ברשומת הפטירה שלה הבעל הוא מרדכי, ושם הנעורים הוא שידלובר (<a href="#ginda-1901">שתי התמונות</a>).</div>
+   <div class="e c"><span class="tag c">כמעט ודאי</span><ul>
+     <li><b>רשומת הנישואים, 1899:</b> חנוך, בן מרדכי לייב וגינדה מיכלה, שגרים בוורשה (<a href="#wedding-1899">הסריקה, דף 9</a>). שמות ההורים <span class="tag p">מוכח</span></li>
+     <li>שהם אותם בני זוג מהמצבות: <span class="tag c">כמעט ודאי</span></li></ul></div>
+   <div class="n me"><b>חנוך</b><small>נולד בערך 1879, ורשה · אשתו חיה פרל</small></div>
+   <div class="e"><span class="tag p">מוכח</span><ul>
+     <li><b>רשומות הלידה:</b> <a href="#birth-1901">1901, דף 10</a>, ו-<a href="#birth-1908">1908, דף 11</a></li></ul></div>
+   <div class="two">
+    <div class="n"><b>גינדה-מחלה</b><small>נולדה 22.11.1901</small><small>כנראה על שם הסבתא, שנפטרה עשרה חודשים קודם</small></div>
+    <div class="n"><b>חיים פלטה</b><small>נולד 6.2.1908</small><small>כנראה על שם הסבא רבא, חיים פלטיאל</small></div>
+   </div>
+  </div>
+  <h4>הסיפור במילים</h4>
+  <p>ב-1899 חנוך התחתן, וברשומה כתוב שהוריו הם מרדכי לייב וגינדה מיכלה מוורשה. בבית הקברות אוקופובה קבורים בני זוג בשם מרקוזה, מרדכי אריה והינדא מיכלא. אלה אותם שמות: אריה הוא השם העברי של לייב, והינדא נכתבת ברוסית "גינדה". גם שם הנעורים של האישה, שידלובר, כנראה זהה.</p>
+  <p>אחר כך השמות חזרו אצל ילדיו של חנוך. עשרה חודשים אחרי שהינדא מיכלא נפטרה נולדה לו בת, והוא קרא לה גינדה-מחלה. ב-1908 הוא קרא לבנו חיים פלטה, כשמו של חיים פלטיאל, אביו של מרדכי אריה.</p>
+  <div class="note"><b>מה עוד חסר:</b> מסמך אחד שמזכיר את חנוך יחד עם פלטה. ברשומה מ-1866 שם הנעורים של אשת מרדכי לבק הוא גולדפלד ולא שידלובר, ובוורשה חיו עוד גברים בשם דומה: מרדכי לייב בן עזריאל ומרדכי מאיר. הפרטים בהמשך הדף.</div>
+  <h3>למה מרדכי לבק, ולא מרדכי לייב בן עזריאל?</h3>
+  <p>ברשומת הנישואים של חנוך כתוב שאביו הוא "מרדכי לייב", בלי שם הסבא. בוורשה חיו שני גברים בשם הזה, ולכן צריך להראות מי מהם אביו. ההבדל הוא באישה: אמו של חנוך היא גינדה מיכלה, ואשתו של בן עזריאל נקראה מלכה.</p>
   <div class="scroll"><table>
    <thead><tr><th></th><th>מרדכי לבק בן פלטה</th><th>מרדכי לייב בן עזריאל</th></tr></thead>
    <tbody>
     <tr><td><b>לידה</b></td><td>9.7.1847, רחוב מריינשטט (רשומה 174)</td><td>בערך 1838</td></tr>
     <tr><td><b>אשתו</b></td><td>הינדה מחלה לבית Goldfeld</td><td>מלכה</td></tr>
-    <tr><td><b>ילדים ידועים</b></td><td>שיינדל (1865), שלמה יצחק (1866)</td><td>מרדכי בנימין (1865), שרה רבקה (1871)</td></tr>
+    <tr><td><b>ילדים שיש לנו תיעוד שלהם</b></td><td>שלמה יצחק (1866) <span class="tag p">מוכח</span> <a href="#birth-1847">הסריקה למטה</a></td><td>מרדכי בנימין (1865), שרה רבקה (1871). אין לנו צילום של הרשומות. האב נקרא בהן "לבק", ושזה בן עזריאל: <span class="tag h">השערה</span></td></tr>
     <tr><td><b>מקצוע</b></td><td>לא כתוב. ב-1866 גר אצל הוריו</td><td>יצרן צמר גפן (1871), מלמד (1904)</td></tr>
-    <tr><td><b>מתאים לחנוך?</b></td><td><span class="tag s">השערה חזקה</span> "גינדה מיכלה" היא כנראה "הינדה מחלה"</td><td>פחות סביר: שם האישה לא מתאים</td></tr>
+    <tr><td><b>מתאים לחנוך?</b></td><td><span class="tag c">כמעט ודאי</span> "גינדה מיכלה" ו"הינדה מחלה" הן אותו שם</td><td>פחות סביר: שם האישה לא מתאים</td></tr>
    </tbody></table></div>
-  <h3>מרדכי לבק: הלידה ב-1847 והבן שלמה יצחק ב-1866 <span class="tag p">מוכח</span></h3>
+  <h3 id="birth-1847">מרדכי לבק: הלידה ב-1847 והבן שלמה יצחק ב-1866 <span class="tag p">מוכח</span></h3>
   <figure><img src="img/birth-1847-mordka-ann.jpg" alt="רשומת הלידה של מרדכי לבק מרקוזה, ורשה 1847" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של מרדכי לבק, בן פלטה ושרה, ורשה 1847, רשומה 174, עם סימון ותרגום. מקור: Skanoteka, האגודה הגנאלוגית הפולנית.</figcaption></figure>
 
   <figure><img src="img/birth-1866-szlama-ann.jpg" alt="רשומת הלידה של שלמה יצחק מרקוזה, ורשה 1866" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של שלמה יצחק, בן מרדכי לבק והינדה מחלה, ורשה 1866, רשומה 203, עם סימון ותרגום. מקור: szukajwarchiwach, אוסף 72/180, יחידה 95.</figcaption></figure>
 
-  <h3 id="ginda-1901">גינדה מיכלה, אמו של חנוך, נפטרה ב-11 בינואר 1901 <span class="tag s">השערה חזקה</span></h3>
+  <h3 id="ginda-1901">גינדה מיכלה, אמו של חנוך, נפטרה ב-11 בינואר 1901 <span class="tag c">כמעט ודאי</span></h3>
   <p>שני מסמכים נפרדים מתארים את אותה אישה: המצבה שלה בבית הקברות באוקופובה, ורשומת הפטירה האזרחית. <span class="tag p">מוכח</span></p>
-  <figure><img src="img/stone-1901-hinda-ann.jpg" alt="המצבה של הינדא מיכלא מרקוזה, אוקופובה, ורשה" loading="lazy" tabindex="0"><figcaption>המצבה של הינדא מיכלא מרקוזה, עם סימון והסבר. מקור: <a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>.</figcaption></figure>
+  <figure><img src="img/stone-1901-hinda-ann.jpg" alt="המצבה של הינדא מיכלא מרקוזה, אוקופובה, ורשה" loading="lazy" tabindex="0"><figcaption>המצבה של הינדא מיכלא מרקוזה, עם סימון והסבר. התצלום שייך ל<a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>, ומופיע כאן באישורם, לשימוש לא מסחרי.</figcaption></figure>
   <figure><img src="img/death-1901-ginda-ann.jpg" alt="רשומת הפטירה של גינדה מרקוס לבית שידלובר, ורשה 1901" loading="lazy" tabindex="0"><figcaption>רשומת הפטירה של גינדה מרקוס, ורשה, ספר 1900, רשומה 841, עם סימון ותרגום. מקור: szukajwarchiwach, אוסף 72/200.</figcaption></figure>
   <ul>
    <li><b>למה זו אותה אישה:</b> אותו שם פרטי (הינדא נכתבת ברוסית "גינדה"), אותו אב (מאיר), אותו בעל (מרדכי) ואותו תאריך. היא נפטרה ב-11 בינואר בעשר בערב, אחרי השקיעה, ולכן בלוח העברי זה כבר כ״א בטבת. <span class="tag p">מוכח</span> מכאן שהמשפחה נרשמה גם בשם "מרקוס": על המצבה כתוב "מארקאזע", וברשומה "מרקוס". <span class="tag p">מוכח</span></li>
-   <li><b>למה היא אמו של חנוך:</b> ברשומת הנישואים של חנוך מ-1899 הוריו נקראים מרדכי לייב וגינדה מיכלה, ושם הנעורים שלה נקרא כנראה שידלובר. אריה הוא השם העברי של לייב. כל השמות מתאימים, אבל חנוך עצמו לא מוזכר במצבה או ברשומה, ולכן זו השערה, חזקה מאוד. <span class="tag s">השערה חזקה</span></li>
+   <li><b>למה היא אמו של חנוך:</b> ברשומת הנישואים של חנוך מ-1899 הוריו נקראים מרדכי לייב וגינדה מיכלה, ושם הנעורים שלה נקרא כנראה שידלובר. אריה הוא השם העברי של לייב. כל השמות מתאימים, אבל חנוך עצמו לא מוזכר במצבה או ברשומה, ולכן זה כמעט ודאי ולא מוכח. <span class="tag c">כמעט ודאי</span></li>
    <li><b>הנכדה:</b> עשרה חודשים אחרי הפטירה נולדה לחנוך בת, והוא קרא לה גינדה-מחלה.</li>
    <li><b>חדש על המשפחה:</b> אביה של גינדה, מאיר שידלובר, היה כהן. <span class="tag p">מוכח</span></li>
-   <li><b>המודיע:</b> יעקב מרקוס, בן 28. אולי הוא בנה, ואז הוא אחיו הגדול של חנוך. ברשומה לא כתוב מה הקשר ביניהם. <span class="tag h">השערה</span></li>
+   <li><b>המודיע:</b> יעקב מרקוס, בן 28. אולי הוא בנה, ואז הוא אחיו הגדול של חנוך. ברשומה לא כתוב מה הקשר ביניהם. <span class="tag h">השערה</span> הגיל לא מתאים ל<a href="#yaakov">יעקב שולים</a>, שהיה אז בן 35.</li>
   </ul>
-  <h3>מרדכי אריה, אביו של חנוך, כנראה נפטר באפריל 1911 <span class="tag s">השערה חזקה</span></h3>
-  <p>באותו בית קברות יש מצבה של <b>מרדכי אריה מרקוזה, בן חיים פלטיאל</b>. "פלטה" הוא קיצור של פלטיאל, ולכן זה מתאים למרדכי לבק בן פלטה, ופחות למרדכי לייב בן עזריאל.</p>
-  <figure><img src="img/stone-1911-mordechai-ann.jpg" alt="המצבה של מרדכי אריה מרקוזה, אוקופובה, ורשה" loading="lazy" tabindex="0"><figcaption>המצבה של מרדכי אריה מרקוזה, עם סימון והסבר. רוב האבן שחוקה, והפרטים המלאים באים מהמאגר. מקור: <a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>.</figcaption></figure>
+  <h3 id="stone-1911">מרדכי אריה, אביו של חנוך, נפטר באפריל 1911 <span class="tag c">כמעט ודאי</span></h3>
+  <p>באותו בית קברות קבור <b>מרדכי אריה מרקוזה, בן חיים פלטיאל</b>. <span class="tag p">מוכח</span> על האבן השם "מרדכי" ברור בראשי השורות (בתוך השורה הקריאה לא ודאית), ואפשר לקרוא "פלטיאל". שם המשפחה והתאריך באים מהמאגר. שהוא אביו של חנוך זה <span class="tag c">כמעט ודאי</span>. "פלטה" הוא קיצור של פלטיאל, ולכן זה מתאים למרדכי לבק בן פלטה, ופחות למרדכי לייב בן עזריאל. על הקשר בין שתי המצבות ראו <a href="#two-stones">בדף 18</a>.</p>
+  <figure><img src="img/stone-1911-mordechai-ann.jpg" alt="המצבה של מרדכי אריה מרקוזה, אוקופובה, ורשה" loading="lazy" tabindex="0"><figcaption>המצבה של מרדכי אריה מרקוזה, עם סימון והסבר. רוב האבן שחוקה, והפרטים המלאים באים מהמאגר. התצלום שייך ל<a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>, ומופיע כאן באישורם, לשימוש לא מסחרי.</figcaption></figure>
+  <h4 id="acrostic">המנהג: שם שמוסתר בראשי השורות</h4>
+  <p>אקרוסטיכון הוא טקסט שהאותיות הראשונות של השורות שלו יוצרות מילה או שם. במצבות של יהודי אשכנז שילבו כך לפעמים את שם הנפטר (<a href="https://www.jewishvirtuallibrary.org/epitaphs">Jewish Virtual Library</a>). ויטולד וז׳וסינסקי, שחוקר מצבות יהודיות בפולין, כותב שדברי השבח על מצבה טיפוסית במרכז פולין ובמזרחה יכלו להיכתב כאקרוסטיכון (<a href="https://www.jri-poland.org/wp-content/uploads/2022/04/2015FallWrzosinskiHebrewEpitaphs.pdf">Avotaynu, 2015</a>). גם צוות מאגר בתי הקברות כתב לנו שהמנהג נפוץ באופן מפתיע באוקופובה. מי שמכיר את המנהג קורא את ראשי השורות מלמעלה למטה ומוצא את השם.</p>
+  <p><b>השם מרדכי נמצא על האבן עצמה.</b> האותיות הראשונות של חמש השורות העליונות הן מ, ר, ד, כ, י. שם המשפחה והתאריך עדיין נשענים על המאגר בלבד. גם במצבה של <a href="#generations">חיים פלטיאל, בדף 18</a>, השם מוסתר כך.</p>
+  <figure><img src="img/stone-1911-acrostic-ann.jpg" alt="ראשי השורות במצבה של מרדכי אריה יוצרים את השם מרדכי" loading="lazy" tabindex="0"><figcaption>ראשי השורות במצבה של מרדכי אריה, עם סימון. התצלום שייך ל<a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>, ומופיע כאן באישורם, לשימוש לא מסחרי.</figcaption></figure>
   <p>גם באינדקס של JRI-Poland רשום מרדכי לבק מרקוס, בן פלטה ושרה, שנפטר ב-<b>21 באפריל 1911</b>, יום לפני התאריך שבמאגר המצבות. <span class="tag h">אינדקס בלבד</span> את הרשומה עצמה עוד לא ראינו, והיא לא סרוקה ברשת.</p>
   <ul>
-   <li><b>אם ההשערה נכונה,</b> הסבא של חנוך היה <b>פלטה מרקוזה</b>, סוחר, וסבתו <b>שרה</b>. שלמה יצחק ושיינדל היו אז אחיו הגדולים של חנוך.</li>
+   <li><b>הסבא והסבתא:</b> הסבא של חנוך היה <b>פלטה מרקוזה</b>, סוחר, וסבתו <b>שרה</b>. <span class="tag c">כמעט ודאי</span> שלמה יצחק היה אז אחיו הגדול של חנוך.</li>
    <li><b>חיזוק חדש:</b> ב-1908 קרא חנוך לבנו "חיים פלטה". שם כזה ניתן בדרך כלל על שם קרוב שנפטר, וזה מתאים לפלטה כסבו של חנוך.</li>
-   <li><b>עוד חיזוק:</b> "הינדה" נכתבת ברוסית "Гинда", גינדה. כלומר "הינדה מחלה", אשתו של מרדכי לבק ב-1866, ו"גינדה-מחלה", בתו של חנוך, הן אותו שם. גם גיל הסבתא מתאים: הינדה מחלה הייתה בת 20 ב-1866, וגינדה מרקוס הייתה בת 55 בינואר 1901, כלומר שתיהן נולדו בערך ב-1846. ובמצבה השם הכפול כמעט זהה: "הינדא מיכלא". <span class="tag s">השערה חזקה</span></li>
-   <li><b>הסתירה שנשארה:</b> ב-1866 שם הנעורים של אשת מרדכי לבק הוא <b>Goldfeld</b>. קראנו את הרשומה המקורית, וזו לא טעות של האינדקס. מי שמסר את הפרטים היה מנהל הבית ולא האב, ואולי הוא טעה. אבל ברשומת הפטירה מ-1901, וכנראה גם ברשומת הנישואים מ-1899, הוא <b>Szydłower</b> (שידלובר). אולי אחת הרשומות טועה, ואולי אלה שתי נשים שונות. עד שזה ייפתר, מרדכי לבק הוא רק השערה חזקה. רשומת הנישואים שלו (בערך 1862–1864) תכריע.</li>
-   <li><b>פלטה אחד או שניים?</b> פלטה מופיע כאב מ-1847 עד 1880. הגילים מתאימים בקירוב לאדם אחד: 21 ב-1847, 37 ב-1865, 42 ב-1870 ו-50 ב-1880. <span class="tag s">השערה חזקה</span></li>
+   <li><b>עוד חיזוק:</b> "הינדה" נכתבת ברוסית "Гинда", גינדה. כלומר "הינדה מחלה", אשתו של מרדכי לבק ב-1866, ו"גינדה-מחלה", בתו של חנוך, הן אותו שם. גם גיל הסבתא מתאים: הינדה מחלה הייתה בת 20 ב-1866, וגינדה מרקוס הייתה בת 55 בינואר 1901, כלומר שתיהן נולדו בערך ב-1846. ובמצבה השם הכפול כמעט זהה: "הינדא מיכלא".</li>
+   <li><b>הסתירה שנשארה:</b> ב-1866 שם הנעורים של אשת מרדכי לבק הוא <b>Goldfeld</b>. קראנו את הרשומה המקורית, וזו לא טעות של האינדקס. מי שמסר את הפרטים היה מנהל הבית ולא האב, ואולי הוא טעה. אבל ברשומת הפטירה מ-1901, וכנראה גם ברשומת הנישואים מ-1899, הוא <b>Szydłower</b> (שידלובר). אולי אחת הרשומות טועה, ואולי אלה שתי נשים שונות. עד שזה ייפתר, הזיהוי של מרדכי לבק כאביו של חנוך הוא כמעט ודאי, אבל לא מוכח. רשומת הנישואים שלו (לא יאוחר מ-1866, כנראה) תכריע.</li>
+   <li><b>פלטה אחד או שניים?</b> פלטה מופיע כאב מ-1847 עד 1880. הגילים מתאימים בקירוב לאדם אחד: 21 ב-1847, 37 ב-1865, 42 ב-1870 ו-50 ב-1880. לא מצאנו פלטה מרקוזה אחר באותן שנים. <span class="tag c">כמעט ודאי</span></li>
    <li><b>ואשתו שרה?</b> ב-1847 היא רשומה "z Fajwlów", וב-1865 וב-1880 "לבית אפלבלט". הביטוי יכול להיות גם "בת פייבל", ולבן מ-1880 קראו ברוך פייבל, אז אולי זו אותה שרה. הגילים שלה לא אחידים: 20 ב-1847, 35 ב-1865, 38 ב-1870 ו-47 ב-1880. לכן ייתכן גם שהיו שתי נשים. <span class="tag h">השערה</span></li>
   </ul>
+  <h3 id="yaakov">יעקב שולים, אולי אח גדול של חנוך <span class="tag h">השערה</span></h3>
+  <p>ב-1935 נפטר <b>יעקב מרקוזה, בן מרדכי</b>, בגיל 70. הוא נקבר בוורשה. <span class="tag p">מוכח</span></p>
+  <figure><img src="img/yaakov-1935-ann.jpg" alt="מודעת האבל של יעקב מרקוזה, דער מאמענט, 1935" loading="lazy" tabindex="0"><figcaption>מודעת האבל, דער מאמענט, 18.9.1935, עם סימון ותרגום. מקור: הספרייה הלאומית.</figcaption></figure>
+  <p>הגיל מתאים ל<b>יעקב שולים</b>, שנולד בוורשה במרץ 1865. שם אמו היה הינדה מחלה לבית <b>שידלובר</b>, כמו שמה ושם נעוריה של אמו של חנוך. שם המשפחה ברשומה הוא Koze, אבל הוא נולד בבית 1101, שבו גר <a href="#generations">דניאל מרקוזה</a> ב-1838 וכנראה גם ב-1854, ולכן זה כנראה מרקוזה מקוצר. <span class="tag s">השערה חזקה</span></p>
+  <figure><img src="img/jakob-1865-ann.jpg" alt="רשומת הלידה של יעקב שולים, ורשה 1865" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של יעקב שולים, ורשה 1865, רובע IV, רשומה 397, עם סימון ותרגום. מקור: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1865d&amp;kt=1&amp;plik=395-398.jpg">Skanoteka</a>.</figcaption></figure>
+  <ul>
+   <li><b>בעד אח:</b> השם הפרטי הכפול ושם הנעורים של האם זהים לאלה של אם חנוך, ושם האב הוא מרדכי.</li>
+   <li><b>נגד:</b> האב רשום כמרדכי <b>מאיר</b>, בן 22, שגר אצל הוריו בבית 1101. מרדכי לבק היה אז בן 17, והוריו גרו בבית אחר. גם גיל האם לא מתאים: היא רשומה בת 24, כלומר נולדה בערך ב-1841, ואמו של חנוך נולדה בערך ב-1846. לכן ייתכן שמרדכי מאיר הוא אדם אחר, אולי בנו של דניאל, ויעקב הוא קרוב רחוק יותר. אבל גם זה לא ודאי, כי דניאל רשום כמי שנפטר כבר ב-1855. <span class="tag h">אינדקס בלבד</span></li>
+   <li><b>מה זה אומר על הסבא:</b> אם זו באמת אותה אם, צריך לבדוק גם אם אביו של חנוך הוא מרדכי מאיר, ואז הסבא היה אולי דניאל ולא פלטה. המצבה של מרדכי אריה <b>בן פלטיאל</b>, והשם חיים פלטה שחנוך נתן לבנו, תומכים בפלטה, ולכן הקשר לפלטה נשאר כמעט ודאי.</li>
+  </ul>
   <div class="note"><b>המסקנה לגבי מקור המשפחה:</b> משפחת מרקוזה שלנו ורשאית לפחות מאמצע המאה ה-19, וכנראה כבר מ-1820 (ראו <a href="#generations">"הדורות שלפני כן"</a>). לא מצאנו עדות לעיירה אחרת שממנה הגיעה.</div>
-  <div class="folio">14</div>
+  <div class="folio">16</div>
  </div>
 </section>
 
@@ -634,11 +865,12 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
     <tr><td>פלטה מהמדריך הוא פלטה מרשומת הפטירה</td><td><span class="tag p">מוכח</span></td><td>אותו שם, אותו ענף (כותנה) ואותו בית: 1312b ב-1869, ו-1312 ב-1870</td></tr>
     <tr><td>לבק מרקוזה (1869) ולבק מרקוס (1870) הם אותו אדם</td><td><span class="tag s">השערה חזקה</span></td><td>אותו שם פרטי, אותו מקצוע ואותו רחוב, בהפרש של שנה</td></tr>
     <tr><td>פלטה מרקוס הוא פלטה מרקוזה</td><td><span class="tag p">מוכח</span></td><td>אותו שם, אותו מקצוע, אותה אישה (שרה לבית אפלבלט) ואותו מספר בית (1312, 1312a), ברשומות מ-1865, 1870 ו-1880</td></tr>
-    <tr><td>מרדכי אריה, אביו של חנוך, הוא בנו של פלטה</td><td><span class="tag s">השערה חזקה</span></td><td>לפי מאגר בתי הקברות הוא בן חיים פלטיאל (<a href="#ginda-1901">דף 14</a>), וחנוך קרא לבנו חיים פלטה</td></tr>
+    <tr><td>מרדכי אריה מרקוזה, שקבור באוקופובה, הוא בן חיים פלטיאל</td><td><span class="tag p">מוכח</span></td><td>האבן, שבה "מרדכי" ברור בראשי השורות ואפשר לקרוא "פלטיאל", ומאגר בתי הקברות (<a href="#ginda-1901">דף 16</a>). שם המשפחה והתאריך באים מהמאגר</td></tr>
+    <tr><td>מרדכי אריה הזה הוא אביו של חנוך, ופלטה הוא סבו</td><td><span class="tag c">כמעט ודאי</span></td><td>השמות של ההורים ברשומת הנישואים של חנוך מתאימים, וחנוך קרא לבנו חיים פלטה. אין מסמך שמזכיר אותם יחד</td></tr>
     <tr><td>מרדכי מאורדינצקה 7 הוא אותו מרדכי</td><td><span class="tag h">השערה</span></td><td>אותו שם, ובית משותף עם פלטה. במדריך לא כתוב מה הקשר ביניהם</td></tr>
    </tbody></table></div>
   <div class="note"><b>מה חסר:</b> מסמך שמזכיר את חנוך או את אמו ברחוב הזה. "מרדכי" ו"מרקוס" היו שמות נפוצים: באותה רשימה מ-1870 יש עוד מורדקה מרקוס, ברחוב אחר.</div>
-  <div class="folio">15</div>
+  <div class="folio">17</div>
  </div>
 </section>
 
@@ -646,25 +878,53 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
  <div class="sheet">
   <div class="run"><span>פרק 3</span><span>חנוך ויצחק מאיר</span></div>
   <h2 id="generations">הדורות שלפני כן: פלטה והוריו</h2>
-  <p class="lead">אם מרדכי אריה הוא אכן בנו של פלטה, אפשר להמשיך עוד שני דורות אחורה, עד סוף המאה ה-18. כל הדף הזה נשען על ההנחה הזאת. <span class="tag s">השערה חזקה</span></p>
-  <h3>המצבה של חיים פלטיאל, בן מרדכי <span class="tag h">השערה</span></h3>
-  <p>באוקופובה קבור גם חיים פלטיאל מרקוזה, בן מרדכי. לפי השמות הוא כנראה פלטה עצמו, סבו של חנוך, אבל בלי תאריך אי אפשר לדעת בוודאות.</p>
-  <figure><img src="img/stone-paltiel-ann.jpg" alt="המצבה של חיים פלטיאל מרקוזה, אוקופובה, ורשה" loading="lazy" tabindex="0"><figcaption>המצבה של חיים פלטיאל מרקוזה, עם סימון והסבר. מקור: <a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>.</figcaption></figure>
+  <p class="lead">פלטה הוא סבא של חנוך. <span class="tag c">כמעט ודאי</span> כל הקשרים וההוכחות במבט אחד: <a href="#graph">בגרף שבדף 16</a>.</p>
+  <ul>
+   <li><b>מה המסמכים מראים:</b> מרדכי לבק, שנולד ב-1847, הוא בנו של פלטה. <span class="tag p">מוכח</span> ברשומת הלידה. מרדכי אריה מרקוזה, שנפטר ב-1911, הוא בן חיים פלטיאל. <span class="tag p">מוכח</span> על האבן השם "מרדכי" ברור בראשי השורות (בתוך השורה הקריאה לא ודאית), ואפשר לקרוא "פלטיאל". שם המשפחה והתאריך באים ממאגר בתי הקברות (<a href="#ginda-1901">דף 16</a>).</li>
+   <li><b>החוליה שחסרה:</b> מסמך שמראה שמרדכי הזה הוא אביו של חנוך. <span class="tag c">כמעט ודאי</span> ברשומת הנישואים של חנוך אביו נקרא מרדכי לייב, אבל עוד לא מצאנו מסמך שמזכיר את חנוך יחד עם פלטה. יש גם אי-התאמה בשם הנעורים של אשת מרדכי (דף 16).</li>
+  </ul>
+  <p>דרך פלטה אפשר להמשיך עוד דור אחורה, עד סוף המאה ה-18.</p>
+  <h3>המצבה של חיים פלטיאל, בן מרדכי <span class="tag p">מוכח</span></h3>
+  <p>באוקופובה קבור גם חיים פלטיאל מרקוזה, בן מרדכי. <span class="tag p">מוכח</span> שהוא פלטה עצמו, סבו של חנוך, זה <span class="tag c">כמעט ודאי</span>: גם אביו של פלטה נקרא מרדכי, וגם על המצבה של בנו מרדכי אריה כתוב פלטיאל. בחלק הגלוי של האבן לא מצאנו תאריך, וגם במאגר התאריך חסר.</p>
+  <p><b>מה צוות המאגר קרא על האבן:</b> השם עצמו כבר היה מתחת לאדמה. הצוות כתב לנו בדצמבר 2026 שחפר כ-30 ס"מ, קרא את שם האב, מרדכי, ואישר את שם המשפחה. כלומר, הפרטים האלה באים מקריאה של האבן עצמה. <span class="tag p">מוכח</span> הקריאה היא של הצוות, ואין לנו צילום של החלק הזה. אולי גם תאריך הפטירה נמצא עמוק יותר. לחפור יותר מזה מותר רק בשיקום מקצועי בתשלום, בפיקוח הוועדה הרבנית לבתי קברות.</p>
+  <figure><img src="img/stone-paltiel-ann.jpg" alt="המצבה של חיים פלטיאל מרקוזה, אוקופובה, ורשה" loading="lazy" tabindex="0"><figcaption>המצבה של חיים פלטיאל מרקוזה, עם סימון והסבר. התצלום שייך ל<a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>, ומופיע כאן באישורם, לשימוש לא מסחרי.</figcaption></figure>
+  <p><b>גם כאן השם מוסתר באקרוסטיכון: פלטיאל.</b> <span class="tag s">השערה חזקה</span> כל שורה בנויה משני חצאים. האותיות הראשונות של החצאים בשורות 2 עד 4 הן פ, ל, ט, י, א, ל, וזה השם שרשום במאגר. שאלנו את צוות המאגר על האקרוסטיכון, והם ענו שהמנהג נפוץ באופן מפתיע באוקופובה. על המנהג ראו <a href="#acrostic">בדף 16</a>.</p>
+  <p><b>הקווים הקטנים:</b> ליד כל אחת מהאותיות האלה חרוט קו קטן ואלכסוני, כנראה כדי להראות לקורא אילו אותיות לחבר. זו התרשמות שלנו מהאבן, ולא מצאנו מקור שמתאר סימון כזה. שאלנו על כך גם את צוות המאגר, והתשובה שלהם לא התייחסה לקווים. קווים דומים יש גם בשורה 1, ליד א ו-צ. כנראה השורה הזאת היא רק פתיחה, והשם מתחיל בשורה 2. אפשר גם שהאותיות רומזות ל"איש צדיק": זה אחד מ-12 הפירושים של א"צ ב<a href="https://benyehuda.org/read/37578">ספר ראשי תיבות של אברהם יצחק שטרן, 1926</a>, אבל לא מצאנו שזה קיצור מקובל על מצבות. <span class="tag h">השערה</span> גם בשורה 5 יש קווים, ועדיין לא ידוע לנו מה האותיות שם אומרות.</p>
+  <figure><img src="img/stone-paltiel-acrostic-ann.jpg" alt="השם פלטיאל בראשי חצאי השורות במצבה של חיים פלטיאל" loading="lazy" tabindex="0"><figcaption>האותיות שיוצרות את השם פלטיאל, עם סימון. התצלום שייך ל<a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>, ומופיע כאן באישורם, לשימוש לא מסחרי.</figcaption></figure>
+  <h4 id="two-stones">איך שתי המצבות מסתדרות יחד <span class="tag c">כמעט ודאי</span></h4>
+  <p>לפי מאגר בתי הקברות, במצבה אחת מרדכי הוא בן פלטיאל, ובשנייה פלטיאל הוא בן מרדכי. <span class="tag p">מוכח</span> אלה שני אנשים שונים בשם מרדכי, סבא ונכד. השמות חוזרים במשפחה מדור לדור:</p>
+  <p style="text-align:center"><b>מרדכי שעיה ← חיים פלטיאל (פלטה) ← מרדכי אריה, נפטר ב-1911 ← חנוך ← חיים פלטה, נולד ב-1908</b></p>
+  <h4>מתי נפטר חיים פלטיאל? כנראה בין יוני 1905 לתחילת 1908 <span class="tag h">השערה</span></h4>
+  <p>בדקנו את הקברים השכנים באותה שורה במאגר. <span class="tag h">אינדקס בלבד</span> בקברים 41, 43 ו-44 התאריכים הם אפריל, מאי ויוני 1905, ובקבר 47 התאריך הוא מאי 1908. חיים פלטיאל קבור בקבר 45, ביניהם. זה מתאים למה שכבר ידענו: פלטה עוד חי ב-1880, ובפברואר 1908 חנוך קרא לבנו חיים פלטה.</p>
+  <p>זו הערכה ולא תאריך מוכח, כי הסדר בשורה לא מושלם: בקברים 40 ו-50 התאריכים הם מ-1904, בקבר 35 מ-1885, ובקברים 32, 34, 48 ו-52 משנות ה-20 וה-30.</p>
+  <figure><img src="img/okopowa-row-ann.jpg" alt="רשומות המאגר של קברים 44 עד 47 בשורה של חיים פלטיאל" loading="lazy" tabindex="0"><figcaption>רשומות המאגר של ארבעה קברים סמוכים, עם סימון ותרגום. <span class="tag h">אינדקס בלבד</span> מקור: <a href="https://cemetery.jewish.org.pl/id_59751/info.html">מאגר בתי הקברות היהודיים בפולין</a>.</figcaption></figure>
   <h3>פלטה, נולד ב-1 בדצמבר 1827 <span class="tag h">אינדקס בלבד</span></h3>
   <p>באינדקס של JRI-Poland רשום פלטה מרקוז, בן מרדכי שעיה ושיינדלה, שלידתו נרשמה רק ב-1830. זה מתאים לגילו של פלטה מרקוס, בן 42 באפריל 1870.</p>
-  <h3>מרדכי שעיה ושיינדלה, רחוב ריבאקי, 1830</h3>
-  <p>רשומת לידה של בתם שרה מראה את <b>מרדכי שעיה מרקוזה</b>, לבלר פרטי, ואת אשתו <b>שיינדלה</b>. <span class="tag p">מוכח</span> שהם גם הוריו של פלטה זו השערה: באינדקס של JRI-Poland רשום פלטה כבן של מרדכי שעיה ושיינדלה, ברשומה הבאה באותו ספר (מספר 3), אבל הדף שלו חסר בסריקות הארכיון. <span class="tag h">השערה</span></p>
+  <h3>1854: פלטה ברשימת תושבי ורשה <span class="tag c">כמעט ודאי</span></h3>
+  <p>פלטה מרקוז, רוכל, רשום בבית 2650a. מרדכי לבק, בנו של פלטה, נולד ב-1847 בבית 2650, ולכן זה כמעט בוודאות אותו פלטה.</p>
+  <figure><img src="img/pelta-1854-ann.jpg" alt="רשימת תושבי ורשה 1854, פלטה מרקוז, בית 2650a" loading="lazy" tabindex="0"><figcaption>פלטה ברשימת התושבים, 1854, עם סימון ותרגום. מקור: <a href="https://polona.pl/item-view/c0a46e1e-a420-4bd6-a3d4-af1b2848610c?page=231">Polona</a>.</figcaption></figure>
+  <h3 id="birth-1820">מרדכי שעיה ושיינדלה, רחוב ריבאקי, 1830</h3>
+  <p>רשומת לידה של בתם שרה מראה את <b>מרדכי שעיה מרקוזה</b>, לבלר פרטי, ואת אשתו <b>שיינדלה</b>. <span class="tag p">מוכח</span> שהם גם הוריו של פלטה זה כמעט ודאי. <span class="tag c">כמעט ודאי</span> באינדקס של JRI-Poland פלטה רשום כבנם, ברשומה הבאה באותו ספר (מספר 3). הגיל שלו מתאים לרשומות מ-1847, 1865 ו-1870, לא מצאנו פלטה מרקוזה אחר באותן שנים, וגם על המצבה, לפי קריאת צוות המאגר, חיים פלטיאל הוא בן מרדכי. זה לא מוכח רק כי הדף של רשומה 3 חסר בסריקות הארכיון, ויש לנו רק את השורה באינדקס.</p>
   <figure><img src="img/birth-1820-sura-ann.jpg" alt="רשומת הלידה של שרה מרקוזה, נולדה 1820, נרשמה 1830" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של שרה, בת מרדכי שעיה ושיינדלה, עם סימון ותרגום. מקור: szukajwarchiwach, אוסף 72/180.</figcaption></figure>
+  <h3>אפריל 1836: הבן הרשק נפטר, ומרדכי שעיה חותם בכתב ידו <span class="tag p">מוכח</span></h3>
+  <p>הרשק, בנם של מרדכי שעיה ושיינדלה, נפטר בגיל שלוש. האב בא לרשום את הפטירה וחתם בעצמו "markuza Mordka Szaie", באותיות לטיניות. זו החתימה הקדומה ביותר של בן משפחת מרקוזה שמצאנו. שם האישה והמקצוע זהים לאלה שברשומה מ-1830, ולכן זה אותו אדם.</p>
+  <figure><img src="img/herszek-1836-ann.jpg" alt="רשומת הפטירה של הרשק מרקוזה, 1836, עם חתימת אביו מרדכי שעיה" loading="lazy" tabindex="0"><figcaption>רשומת הפטירה של הרשק, ורשה 1836, רשומה 177, עם סימון ותרגום. מקור: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1836a&amp;kt=3&amp;plik=172-177.jpg">Skanoteka</a>.</figcaption></figure>
+  <h3>יולי 1836: מרדכי שעיה מאבד פנקס זיהוי <span class="tag p">מוכח</span></h3>
+  <p>שלושה חודשים אחר כך פרסמה עיריית ורשה בעיתון שמרדכי שעיה מרקוזה איבד את פנקס הזיהוי שלו. השם המלא ומספר הבית, 2137, זהים לאלה שברשומת הפטירה.</p>
+  <figure><img src="img/gazeta-1836-ann.jpg" alt="הודעת עיריית ורשה על מרדכי שעיה מרקוזה, 1836" loading="lazy" tabindex="0"><figcaption>ההודעה בעיתון, 1 באוגוסט 1836, עם סימון ותרגום. מקור: <a href="https://polona.pl/item-view/3127593e-7808-413b-9136-b685ed101c92?page=3">Polona</a>.</figcaption></figure>
+  <h3>1838: דניאל בן מרדכי מרקוזה, אולי אח של פלטה <span class="tag h">השערה</span></h3>
+  <p>דניאל, יצרן צמר גפן, נולד בערך ב-1817 וגר ברחוב טווארדה 1101. שם אביו היה מרדכי. <span class="tag p">מוכח</span> באותו בית נולד ב-1865 גם <a href="#yaakov">יעקב שולים (דף 16)</a>. ייתכן שזה מרדכי שעיה, ואז דניאל הוא אחיה של שרה ואולי גם של פלטה. אבל באותן שנים חי בוורשה גם עזריאל מרקוזה, בן של מרדכי אחר (מרדכי בנימין), ולכן שם האב לבדו לא מספיק.</p>
+  <figure><img src="img/frejda-1838-ann.jpg" alt="רשומת הלידה של פריידה לאה, בתו של דניאל בן מרדכי מרקוזה, 1838" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של פריידה לאה, ורשה 1839, רשומה 7, עם סימון ותרגום. מקור: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1838&amp;kt=2&amp;plik=007-010.jpg">Skanoteka</a>.</figcaption></figure>
   <h3>שרשרת הדורות, לפי מה שידוע היום</h3>
   <div class="scroll"><table>
    <thead><tr><th>דור</th><th>מי</th><th>כמה זה בטוח</th></tr></thead>
    <tbody>
     <tr><td>הוריו של חנוך</td><td>מרדכי לייב (אריה) וגינדה מיכלה</td><td><span class="tag p">מוכח</span> ברשומת הנישואים, 1899</td></tr>
-    <tr><td>סבא של חנוך</td><td>פלטה (חיים פלטיאל)</td><td><span class="tag s">השערה חזקה</span></td></tr>
-    <tr><td>ההורים של פלטה</td><td>מרדכי שעיה, נולד בערך ב-1778, ושיינדלה, נולדה בערך ב-1795</td><td><span class="tag h">השערה</span></td></tr>
+    <tr><td>סבא של חנוך</td><td>פלטה (חיים פלטיאל), נולד ב-1827, נפטר כנראה בין 1905 ל-1908</td><td><span class="tag c">כמעט ודאי</span></td></tr>
+    <tr><td>ההורים של פלטה</td><td>מרדכי שעיה, נולד בערך ב-1778, ושיינדלה, נולדה בערך ב-1795</td><td><span class="tag c">כמעט ודאי</span> אינדקס הלידות, ושם האב על המצבה, לפי קריאת צוות המאגר</td></tr>
     <tr><td>אביה של שיינדלה</td><td>יואל</td><td><span class="tag h">השערה</span> ברשומה של שרה כתוב "z Joelów", וגם באינדקס הוא רשום כאבי האם</td></tr>
    </tbody></table></div>
-  <div class="folio">16</div>
+  <div class="folio">18</div>
  </div>
 </section>
 
@@ -689,7 +949,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <figure><img src="img/passport-4.jpg" alt="דרכון, הערת דרכון ההגירה" loading="lazy" tabindex="0"><figcaption>ההערה על דרכון ההגירה מוורשה, 17.3.1933</figcaption></figure>
   </div>
   <p>מכאן שיצחק מאיר יצא מוורשה כמהגר באביב 1933, בגיל 28. כנראה עבד לפני כן בעסק הטקסטיל של אביו, וכך המשיך גם בארץ, בענף הסריגה. <span class="tag h">השערה</span></p>
-  <div class="folio">17</div>
+  <div class="folio">19</div>
  </div>
 </section>
 
@@ -698,31 +958,55 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
  <div class="sheet">
   <div class="run"><span>נספח</span><span>מה עוד פתוח, ומקורות</span></div>
   <h2>מה עוד פתוח</h2>
-  <p>מצב החיפושים נכון ל-22 בדצמבר 2026.</p>
+  <p>מצב החיפושים נכון ל-24 בדצמבר 2026.</p>
   <h3>ממתינים לתשובה מארכיון המדינה בוורשה</h3>
   <ol>
-   <li><b>מי היו הוריו של מרדכי לייב?</b> רשומת הפטירה של מרדכי לבק מרקוס מ-1911 יכולה להכריע. היא לא סרוקה ברשת, וביקשנו אותה ב-22.12.2026.</li>
+   <li><b>האישור הסופי שפלטה הוא סבא של חנוך:</b> אביו של מרדכי לייב הוא פלטה, חיים פלטיאל מהמצבה (<a href="#generations">דף 18</a>). <span class="tag c">כמעט ודאי</span> רשומת הפטירה של מרדכי לבק מרקוס מ-1911 אמורה לתת את האישור הסופי. היא לא סרוקה ברשת, וביקשנו אותה ב-22.12.2026.</li>
    <li><b>פאביה 36:</b> ספר המשכנתאות 6770 נמצא בארכיון (אוסף 72/662, סימולים 22354 ו-22355). הוא אמור להראות אם "Enoch" הוא חנוך שלנו, מתי נקנה הבית ומה קרה לו. ביקשנו סריקה.</li>
    <li><b>מי היה J. Pinkert, השותף של חנוך?</b> תיק השותפות מ-1923–1926 נמצא בארכיון (אוסף 72/639, סימול 14.8/3259). ביקשנו סריקה.</li>
-   <li><b>"מארקוזע און אייזענבערג", 1937:</b> הרישום במרשם המסחרי אמור לגלות אם זה היה חנוך. ביקשנו אותו ב-18.12.2026.</li>
+   <li><b>"מארקוזע און אייזענבערג", 1937–1938:</b> הרישום במרשם המסחרי אמור לגלות אם זה היה חנוך. ביקשנו אותו ב-18.12.2026.</li>
    <li><b>הדרכון של שמחה, ורשה 1930:</b> ביקשנו מהארכיון לבדוק אם נשאר רישום.</li>
   </ol>
-  <h3>חיפשנו ולא מצאנו</h3>
+  <h3>מאגר בתי הקברות ענה, והתאריך עדיין חסר</h3>
   <ol start="6">
+   <li><b>מתי נפטר חיים פלטיאל, בן מרדכי?</b> (בית העלמין אוקופובה, 51/4/45, דף 18): לפי הקברים השכנים הוא נפטר כנראה בין 1905 ל-1908. צוות המאגר ענה שאין אצלו נוסח מלא של הכתובת. הוא חפר כ-30 ס"מ, קרא את שם האב ואישר את שם המשפחה. <span class="tag p">מוכח</span> אולי התאריך נמצא עמוק יותר באדמה, אבל לחפור עוד מותר רק בשיקום מקצועי בתשלום, בפיקוח הוועדה הרבנית לבתי קברות. על הקווים הקטנים שליד האותיות לא קיבלנו תשובה.</li>
+  </ol>
+  <h3>ממתינים לתשובה מארכיון המדינה, סניף גרודז׳יסק</h3>
+  <ol start="7">
+   <li><b>הנספחים לנישואי חנוך וחיה פרל:</b> טרצ׳ין, 1899, רשומה 13 (<a href="#wedding-1899">דף 9</a>). ב-24.12.2026 שאלנו אם הנספחים נשמרו, ואם יש בהם את רשומת הלידה של חנוך או מסמך אחר על הוריו. מסמך כזה אולי יכריע סופית שמרדכי מהמצבה הוא אביו של חנוך.</li>
+  </ol>
+  <h3>שאלות שהמסמכים שבידינו לא מכריעים</h3>
+  <ol start="8">
+   <li><b>האם יעקב שולים מרקוזה (1865–1935) היה אח של חנוך?</b> שם האם ושם הנעורים שלה מתאימים לאמו של חנוך. אבל האב רשום "Mordka Majer Koze", בן 22, בבית שבו גר קודם דניאל מרקוזה, ולכן ייתכן שזה מרדכי אחר, בנו של דניאל (<a href="#yaakov">דף 16</a>). <span class="tag h">השערה</span></li>
+   <li><b>היכן נפטר יעקב, ומי היו שני בניו באמריקה?</b> במודעה מ-1935 שם המקום מטושטש, ורק האות הראשונה, מ, ברורה. שמות הבנים לא כתובים, ובמשפחה לא שמעו עליהם.</li>
+   <li><b>מי היה "ח. מרקוזה" מבית המדרש של גור, 1930?</b> כנראה חנוך, אבל כתובה רק האות הראשונה. האפשרות האחרת שאנחנו מכירים היא בנו חיים פלטה, שהיה אז בן 22 (דף 14). <span class="tag s">השערה חזקה</span></li>
+   <li><b>האם דניאל מרקוזה היה אח של פלטה?</b> לשניהם היה אב בשם מרדכי, אבל באותן שנים חי בוורשה עוד מרדכי מרקוזה (דף 18). <span class="tag h">השערה</span></li>
+  </ol>
+  <h3>חיפשנו ולא מצאנו</h3>
+  <ol start="12">
+   <li><b>הדף עם רשומת הלידה של פלטה:</b> ורשה, 1830, רשומה 3. הדף חסר בסריקות, ויש לנו רק את השורה באינדקס (<a href="#birth-1820">דף 18</a>). אם הוא יימצא, הקשר בין מרדכי שעיה לפלטה יהיה מוכח.</li>
    <li><b>לידת חנוך:</b> ורשה, בערך 1878–1881. לפי JRI-Poland, האינדקס שלהם מכסה היום את הרשומות ששרדו מהשנים 1864–1904. חיפשנו בו Markuze וגם Markus, וחנוך לא נמצא. ייתכן שהכרך שלו לא שרד, אבל זה לא מוכח. את הספרים עצמם לא קראנו דף אחר דף.</li>
-   <li><b>נישואי מרדכי לבק והינדה מחלה</b> (בערך 1862–1864): הרשומה הייתה מראה אם שם הנעורים שלה היה גולדפלד או שידלובר. במפתחות השמות שבדקנו היא לא מופיעה. חלק מהספרים הם בלי מפתח, ואותם לא קראנו.</li>
+   <li><b>נישואי מרדכי לבק והינדה מחלה</b> (כנראה לא יאוחר מ-1866): הרשומה הייתה מראה אם שם הנעורים שלה היה גולדפלד או שידלובר. במפתחות השמות שבדקנו היא לא מופיעה. חלק מהספרים הם בלי מפתח, ואותם לא קראנו.</li>
    <li><b>נישואי יצחק מאיר ודבורה זילברשטיין:</b> משרד רישום האוכלוסין של ורשה (USC) ענה ב-21.12.2026 שלא נמצאה רשומה. ייתכן שהספר אבד במלחמה.</li>
    <li><b>יצחק מאיר בוורשה, 1920–1933:</b> חיפשנו בעיתונים ובספרי הכתובות שברשת, ולא נמצאו כתובת או מקום עבודה.</li>
-   <li><b>מה עלה בגורלם של חנוך וחיה פרל?</b> לא מצאנו עליהם שום תיעוד אחרי 1930. גם רשומת פטירה של חנוך לא נמצאה (תשובת USC, 21.12.2026).</li>
+   <li><b>מה עלה בגורלם של חנוך וחיה פרל?</b> לא מצאנו עליהם תיעוד ודאי אחרי 1930. גם רשומת פטירה של חנוך לא נמצאה (תשובת USC, 21.12.2026).</li>
    <li><b>מה עלה בגורל חיים פלטה?</b> אחרי רשומת הלידה מ-1908 אין עליו שום תיעוד במאגרים שבדקנו. אם נספה בשואה, אפשר למלא עליו דף עד ביד ושם.</li>
    <li><b>מה עלה בגורל הבת גינדה-מחלה (1901)?</b> לא ידוע. ספרי הפטירות של רובע VI מ-1901–1905 לא סרוקים ברשת.</li>
-   <li><b>מי הייתה האם "לבית מרקוזה" מרשומה 146 (1902)?</b> אין מסמך שמראה איך היא קשורה לחנוך.</li>
+   <li><b>האם האם "לבית מרקוס" מרשומה 146 (1902) הייתה קרובה של חנוך?</b> אין מסמך שמראה קשר ביניהם, ומרקוס היה שם נפוץ.</li>
   </ol>
+  <p><b>החיפוש בעיתונים, הסתיים ב-24.12.2026:</b> חיפשנו את כל מי שנשא את שם המשפחה, ולא רק את חנוך. לא נמצא אזכור חדש של חנוך. מהענף שלנו נמצא דבר חדש אחד, מודעת האבל של יעקב שולים, שהוא אולי אחיו.</p>
+  <ul>
+   <li><b>לפי שם המשפחה:</b> 19 כתיבים בעברית וביידיש, כפי שהם כתובים, בעיתונות היהודית שבאתר הספרייה הלאומית. ביניהם מארקוזע, מרקוזע, מארקוזא, מרקוזא, מארקוזה, מרקוזה, מארקוזי, מרקוזי ומארקאזע. קראנו את התקצירים שהאתר מציג.</li>
+   <li><b>עם אות אחת שגויה או חסרה:</b> רק הכתיבים מארקוזע ומרקוזע, בחמישה עיתוני יידיש מוורשה וב"הצפירה", 1912–1939. קראנו לפי קטעי הטקסט שהאתר מציג ולא לפי הסריקות.</li>
+   <li><b>לפי הכתובות והשותפים של חנוך:</b> בחמשת עיתוני היידיש, 1919–1939. כל הכתבות שנמצאו נבדקו במחשב, אבל לא נקראו במלואן.</li>
+   <li><b>בעיתונות הפולנית:</b> 30 צירופים.</li>
+  </ul>
+  <p><b>מה החיפוש עלול לפספס:</b> העיתונות לא נבדקה במלואה. שם שנקרא עם יותר מאות או שתיים שגויות, או שורה שלא נקלטה, לא יימצאו. מרשימות התורמים של 1930 מצאנו רק שתיים, 33 ו-34, וח. מרקוזה מופיע רק ב-33.</p>
   <h3>לא נבדק</h3>
-  <ol start="14">
-   <li><b>תיק ההתאזרחות של שמחה בקנדה</b> (מספר 437710, ארכיון קנדה): בתיקים כאלה מפורטים בדרך כלל המגורים והעבודה במולדת. התיק לא הוזמן.</li>
+  <ol start="21">
+   <li><b>תיק ההתאזרחות של שמחה בקנדה</b> (כנראה תעודה 141774 A, על שם Samuel Marcus): לארכיון קנדה אין עותקים של התיקים עצמם, והם מוחזקים במשרד ההגירה הקנדי (IRCC). ייתכן שכתובים בו שני שמות המשפחה. התיק לא הוזמן.</li>
   </ol>
-  <p><b>ארכיונים שכבר ענו:</b> המכון ההיסטורי היהודי (ŻIH) ענה ב-11.12.2026 שאין אצלו חומר על המשפחה. ארכיון גרודז׳יסק ענה ב-3.12.2026 שספרי האוכלוסין של טרצ׳ין מלפני 1947 לא נשמרו.</p>
+  <p><b>ארכיונים שכבר ענו:</b> המכון ההיסטורי היהודי (ŻIH) ענה ב-11.12.2026 שאין אצלו חומר על המשפחה. ארכיון גרודז׳יסק ענה ב-3.12.2026 שספרי האוכלוסין של טרצ׳ין מלפני 1947 לא נשמרו. צוות מאגר בתי הקברות היהודיים ענה בדצמבר 2026 על המצבה של חיים פלטיאל (סעיף 6).</p>
   <h3>מקורות ראשיים</h3>
   <div class="scroll"><table>
    <thead><tr><th>מקור</th><th>מה נמצא בו</th></tr></thead>
@@ -730,30 +1014,50 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
     <tr><td><a href="https://skanoteka.genealodzy.pl/id1124">Skanoteka, ספרי הקהילה היהודית של טרצ׳ין</a></td><td>הנישואים ב-1899, לידות 1900, 1904, 1908 ו-1909, פטירה 1900, משפחת רצימור</td></tr>
     <tr><td><a href="https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=paslisandborent&amp;IdNumber=5819197">ארכיון קנדה, רשימות נוסעים, פריט 5819197</a></td><td>שמחה מרקוזה מגיע לקוויבק, 1930</td></tr>
     <tr><td>FamilySearch, סרט 008399606, תמונה 143</td><td>רשימת הנוסעים המקורית של שמחה</td></tr>
+    <tr><td><a href="https://www.findagrave.com/memorial/287559092/samuel-marcus">Find a Grave, 287559092</a></td><td>המצבה של שמחה (Samuel Marcus) ואסתר, טורונטו</td></tr>
+    <tr><td>מפקד קנדה 1931, דרך FamilySearch</td><td>Sam Marcus, גזרן, רחוב Huron 164</td></tr>
+    <tr><td>ארכיון קנדה, רשימות ההתאזרחות 1936, פריטים 307684 ו-325010</td><td>Samuel Marcus ו-Esther Marcus</td></tr>
+    <tr><td>ארכיון קנדה, רשימות נוסעים, פריט 5695648</td><td>Estera Fajgla Trembecka, הליפקס 1927</td></tr>
+    <tr><td>archive.org, מדריכי טורונטו: 1934 עמוד 965, <a href="https://archive.org/details/torontocitydirectory1937">1937 עמוד 855</a>, 1940 עמוד 872</td><td>Samuel Marcus, גזרן</td></tr>
+    <tr><td>Canadian Jewish News, 22.4.1960, 21.9.1960, 11.1.1963, 12.2.1965, 11.6.1965, 24.9.1965, 4.2.1966, 26.1.1968, 10.3.1983, 3.11.1983 ו-9.1.1986 (הספרייה הלאומית)</td><td>שמחה ואסתר בטורונטו, תורת אמת, עץ חיים, הודעות הפטירה וגילוי המצבה</td></tr>
+    <tr><td><a href="https://sammlungen.ub.uni-frankfurt.de/jd/content/pageview/1737893">ספריית האוניברסיטה פרנקפורט, "ספר רפואות הנקרא עזר ישראל", פוריצק 1790</a></td><td>משה "הנקרא בפי כל מרקוזי", בן הרב מרדכי</td></tr>
+    <tr><td><a href="https://www.genami.org/en/culture/origin-of-jewish-names.php">GenAmi, מאמר על השם Marcus</a>, ו<a href="https://dbs.anumuseum.org.il/skn/en/c6/e142020/Family_Name/MARCEAU">אנו, מוזיאון העם היהודי</a></td><td>מקור השם: Marcus ככינוי של מרדכי</td></tr>
+    <tr><td>Polona: Gazeta Codzienna 1.8.1836, רשימת תושבי ורשה 1854, Kurjer Polski 31.8.1917, לוח השנה 1919</td><td>מרדכי שעיה, פלטה, והבעלים של פאביה 36</td></tr>
+    <tr><td>Dos Yudishe Togblat, יוני 1930 (הספרייה הלאומית)</td><td>ח. מרקוזה, בית המדרש של גור</td></tr>
+    <tr><td>Skanoteka: פטירות ורשה 1836, רשומה 177, ולידות ורשה 1839, רשומה 7</td><td>הרשק בן מרדכי שעיה, ודניאל בן מרדכי</td></tr>
     <tr><td>ארכיון המדינה, פריט 000csz7</td><td>הדרכון הפולני של יצחק מאיר</td></tr>
     <tr><td>Polona: "כל ורשה" 1930, הודעות ציבוריות 1921 ו-1925, הלוח המסחרי 1913</td><td>עסקי חנוך ופאביה 36</td></tr>
-    <tr><td><a href="https://cybra.lodz.pl/dlibra/publication/28588">Cybra: לוח השנה של ורשה 1915, רשימת הבתים</a></td><td>זיהוי בית 5654</td></tr>
+    <tr><td><a href="https://cybra.lodz.pl/dlibra/publication/edition/28588">Cybra: לוח השנה של ורשה 1915, רשימת הבתים</a></td><td>זיהוי בית 5654</td></tr>
     <tr><td>szukajwarchiwach: ספרי הלידות של ורשה, אוסף 72/200 (רובע VI)</td><td>הבת גינדה-מחלה 1901, חנוך עד ב-1902 וב-1913</td></tr>
     <tr><td>Polona: מדריכי הכתובות של ורשה (Przewodnik Warszawski), 1869 ו-1870</td><td>לבק, פלטה ומרדכי ברחוב אורדינצקה</td></tr>
     <tr><td>szukajwarchiwach: ספרי הפטירות של ורשה, אוסף 72/200, יחידות 221 ו-93</td><td>דבורה בת פלטה מרקוס 1870, גינדה מרקוס לבית שידלובר 1901</td></tr>
     <tr><td>szukajwarchiwach: ספר הלידות של ורשה 1830, אוסף 72/180, יחידה 8</td><td>שרה בת מרדכי שעיה מרקוזה ושיינדלה</td></tr>
     <tr><td><a href="https://skanoteka.genealodzy.pl/">Skanoteka</a>: ספרי הלידות היהודיים של ורשה, 1847 ו-1865</td><td>מרדכי לבק מרקוזה, נחומה ועידס מרקוס</td></tr>
     <tr><td>szukajwarchiwach: ספרי הלידות של ורשה, 72/180 יחידה 95 ו-72/200 יחידה 151</td><td>שלמה יצחק מרקוזה 1866, ברוך פייבל מרקוזה 1880</td></tr>
-    <tr><td><a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין, אוקופובה</a></td><td>המצבות של הינדא מיכלא, מרדכי אריה וחיים פלטיאל</td></tr>
+    <tr><td><a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין, אוקופובה</a></td><td>המצבות של הינדא מיכלא, מרדכי אריה וחיים פלטיאל, ומכתב מצוות המאגר, דצמבר 2026</td></tr>
+    <tr><td><a href="https://benyehuda.org/read/37578">אברהם יצחק שטרן, ספר ראשי תיבות, 1926 (פרויקט בן־יהודה)</a></td><td>א"צ, "איש צדיק"</td></tr>
+    <tr><td><a href="https://www.jewishvirtuallibrary.org/epitaphs">Jewish Virtual Library, Epitaphs</a></td><td>המנהג לשלב את שם הנפטר בראשי השורות</td></tr>
+    <tr><td><a href="https://www.jri-poland.org/wp-content/uploads/2022/04/2015FallWrzosinskiHebrewEpitaphs.pdf">Witold Wrzosiński, Hebrew Epitaphs, Avotaynu, סתיו 2015, עמוד 5</a></td><td>אקרוסטיכון במצבות במרכז פולין ובמזרחה</td></tr>
+    <tr><td>דער מאמענט, ורשה, 18.9.1935 (הספרייה הלאומית)</td><td>מודעת האבל של יעקב מרקוזה</td></tr>
+    <tr><td>Skanoteka: לידות ורשה 1865, רובע IV, רשומה 397</td><td>יעקב שולים, בן מרדכי מאיר והינדה מחלה</td></tr>
+    <tr><td>Obwieszczenia Publiczne, 3.3.1928 ו-28.6.1930</td><td>Jakób-Szulim Markuzy, טווארדה 10</td></tr>
     <tr><td>JRI-Poland (אינדקס)</td><td>41 רשומות מרקוזה בוורשה, והרישומים בשם Markus</td></tr>
     <tr><td><a href="https://cemetery.jewish.org.pl/id_79455/info/">מצבת ישראל מרקוזי, אוקופובה</a></td><td>מרקוזה מוקדם בוורשה</td></tr>
     <tr><td><a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">נייע פאלקסצייטונג, 5.1.1938</a></td><td>"מארקוזע און אייזענבערג"</td></tr>
+    <tr><td>Monitor Polski nr 56, 10.3.1938, עמ׳ 6 (Polona)</td><td>השטר של "Markuze i Ejzenberg"</td></tr>
+    <tr><td><a href="https://getto.pl">מאגר גטו ורשה, getto.pl</a></td><td>הדיירים בפאביה 36 בתקופת הגטו</td></tr>
+    <tr><td>הצפירה, 14.3.1889 (הספרייה הלאומית)</td><td>פטירת עזריאל מרקוזה</td></tr>
     <tr><td><a href="https://www.warszawa1939.pl/widok/pawia-0">warszawa1939.pl, רחוב פאביה</a></td><td>צילום הרחוב בתקופת המלחמה</td></tr>
    </tbody></table></div>
   <p style="font-size:15px;color:var(--mute);margin-top:18px">המחקר נערך בנובמבר–דצמבר 2026. הספרון יעודכן כשיגיעו תשובות מהארכיונים.</p>
-  <div class="folio">18</div>
+  <div class="folio">20</div>
  </div>
 </section>
 
 </main>
 <nav class="bar" aria-label="ניווט בין הדפים">
  <button id="prev" aria-label="הדף הקודם">→ הקודם</button>
- <span class="count" id="count">דף 1 מתוך 18</span>
+ <span class="count" id="count">דף 1 מתוך 20</span>
  <button id="next" aria-label="הדף הבא">הבא ←</button>
 </nav>
 
