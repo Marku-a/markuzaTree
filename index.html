@@ -74,9 +74,24 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 .rg .e ul{list-style:none;padding:0;margin:6px 0 0}.rg .e li{margin:0 0 6px}
 .rg .m{border:1.5px solid var(--blue);border-top:0;border-radius:0 0 8px 8px;margin:0 14px;padding:8px 12px;font-size:14.5px}
 </style>
+<style>
+[hidden]{display:none!important}
+.lang{position:relative;flex:none;padding:1px 10px;margin:-3px 0;border-radius:12px;border:1px solid currentColor;background:transparent;color:var(--blue);font:600 13px/20px Assistant,sans-serif;cursor:pointer}
+.lang::after{content:"";position:absolute;inset:-11px -8px}
+.lang:focus-visible{outline:3px solid #9cc3f5;outline-offset:2px}
+.run span:nth-child(2){margin-inline-start:auto}
+.cover .lang{position:absolute;top:14px;inset-inline-end:14px;margin:0;color:#e8edf3}
+#book-en img{height:auto}
+@media(max-width:600px){#book-en .nw{white-space:normal}}
+#book-en .sheet{background-image:linear-gradient(to right,rgba(0,0,0,.13),rgba(0,0,0,0) 34px)}
+#book-en .cover .sheet,#book-en.book .cover .sheet{background-image:linear-gradient(to right,rgba(0,0,0,.28),rgba(0,0,0,0) 34px)}
+#book-en .tl li{padding:0 0 16px 18px}
+#book-en .cv h1{font-size:clamp(40px,7vw,72px)}
+#book-en .tree .nm{font-size:14px}#book-en .tree .dt,#book-en .tree .lb{font-size:11.8px}
+</style>
 </head>
 <body>
-<main class="book" id="book" aria-label="ספרון משפחת מרקוזה">
+<main class="book" id="book" dir="rtl" lang="he" aria-label="ספרון משפחת מרקוזה">
 
 <style>
 .cover .sheet{background:var(--cover);color:#f3f1ec;display:grid;grid-template-rows:1fr auto;gap:24px;background-image:linear-gradient(to left,rgba(0,0,0,.28),rgba(0,0,0,0) 34px)}
@@ -1055,6 +1070,881 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 </section>
 
 </main>
+<main aria-label="The Markuza family booklet" class="book" dir="ltr" hidden="" id="book-en" lang="en">
+
+<section aria-label="Cover" class="page cover">
+<div class="sheet">
+<div class="cv">
+<div>
+<h1>The Markuza Family</h1>
+<p class="sub">From Warsaw and Tarczyn to the Land of Israel: Henoch and Yitzchak Meir Markuza</p>
+<p class="by">A family research booklet<br/>Based on records, documents and archives in Poland, Israel and Canada<br/>Research by Asaf Markuza, great-grandson of Yitzchak Meir · December 2026</p>
+</div>
+<div class="photo"><img alt="Yitzchak Meir Markuza, the passport photo" data-full="img/passport-3.jpg" height="420" loading="lazy" src="img/cover.jpg" tabindex="0" width="265"/><p>Yitzchak Meir Markuza<br/>From his Polish passport, 1934</p></div>
+</div>
+<div class="cvfoot">To turn the page: swipe, use the arrows below, or the arrow keys on the keyboard<br/><span style="font-size:12.5px;opacity:.8">Last updated: 24 December 2026</span></div>
+</div>
+</section>
+
+<section aria-label="Family tree" class="page">
+<div class="sheet">
+<div class="run"><span>The Markuza Family</span><span>Family tree</span></div>
+<h2>The family tree: Henoch's branch</h2>
+<p>These are the people this booklet is about; the documents themselves appear in Chapter 3. The tree shows only Henoch's branch. A solid line rests on a document, and a dashed line is a link not yet proven, with a note beside it saying how certain it is. Relatives whose link is less certain appear in a dashed frame. The four sons are documented in the birth records of Tarczyn, and the daughter Ginda Machla in the birth register of Warsaw (found in December 2026).</p>
+<p class="treehint">You can drag the tree sideways.</p>
+<div class="scroll" id="en-treebox"><svg aria-label="The Markuza family tree, Henoch's branch" class="tree" role="img" style="min-width:740px" viewbox="0 -65 1050 755">
+<path class="hl" d="M470 128V164"></path>
+<path class="hl" d="M470 22V56"></path>
+<path class="hl" d="M470 39H800V56"></path>
+<rect class="bx" height="72" rx="8" width="280" x="330" y="-50"></rect>
+<text class="nm" style="font-size:13px" text-anchor="middle" x="470" y="-26">Mordechai Shaya and Sheindla Markuza</text>
+<text class="dt" text-anchor="middle" x="470" y="-9">He: b. about 1778, clerk · She: probably daughter of Joel</text>
+<text class="dt" text-anchor="middle" x="470" y="8">Warsaw, Rybaki Street 1830, Kłopot 1836</text>
+<text class="lb" style="fill:var(--blue)" text-anchor="end" x="460" y="34">Proven on the stone: Chaim Paltiel son of Mordechai</text>
+<text class="lb" style="fill:var(--amber)" text-anchor="end" x="460" y="49">Almost certain: he is Pelta, son of Mordechai Shaya</text>
+<text class="lb" style="fill:var(--amber)" x="810" y="51">Hypothesis</text>
+<rect class="bx h" height="56" rx="8" width="220" x="690" y="56"></rect>
+<text class="nm" text-anchor="middle" x="800" y="80">Daniel Markuza</text>
+<text class="dt" text-anchor="middle" x="800" y="97">Born about 1817 · perhaps Pelta's brother</text>
+<path class="s" d="M470 252V276H405V300"></path>
+<path class="hl" d="M470 276H665V300"></path>
+<path class="s" d="M145 236V300"></path>
+<path class="s" d="M250 328H290"></path>
+<path class="s" d="M270 328V428M90 428H930M90 428V450M270 428V450M500 428V450M725 428V450M930 428V450"></path>
+<path class="s" d="M500 538V600"></path>
+<text class="lb" style="fill:var(--blue)" x="480" y="142">Proven: Mordechai Arie is the son of Chaim Paltiel</text>
+<text class="lb" style="fill:var(--amber)" x="480" y="157">Almost certain: he is Mordechai Leib, Henoch's father</text>
+<text class="lb" text-anchor="end" x="398" y="294">1899 record</text>
+<text class="lb" x="153" y="272">1899 record</text>
+<text class="lb" x="278" y="412">Married in Tarczyn, 27 July 1899</text>
+<rect class="bx" height="72" rx="8" width="280" x="330" y="56"></rect>
+<text class="nm" style="font-size:13px" text-anchor="middle" x="470" y="80">Pelta (Chaim Paltiel) and Sarah Markuza</text>
+<text class="dt" text-anchor="middle" x="470" y="97">He: born about 1827 · also called Markus</text>
+<text class="dt" text-anchor="middle" x="470" y="114">Died probably between 1905 and 1908</text>
+<rect class="bx" height="88" rx="8" width="280" x="330" y="164"></rect>
+<text class="nm" style="font-size:13px" text-anchor="middle" x="470" y="188">Mordechai Leib and Ginda Michla Markuza</text>
+<text class="dt" text-anchor="middle" x="470" y="205">Henoch's parents · lived in Warsaw in 1899</text>
+<text class="dt" text-anchor="middle" x="470" y="221">He: almost certainly Mordechai Lewek (Arie), 1847–1911</text>
+<text class="dt" text-anchor="middle" x="470" y="237">She: almost certainly née Szydłower, died 11 Jan 1901</text>
+<rect class="bx" height="72" rx="8" width="210" x="40" y="164"></rect>
+<text class="nm" style="font-size:13px" text-anchor="middle" x="145" y="188">Avraham Moshe and Sarah Racimor</text>
+<text class="dt" text-anchor="middle" x="145" y="205">Sarah née Alfus</text>
+<text class="dt" text-anchor="middle" x="145" y="221">Merchant · Tarczyn</text>
+<rect class="bx" height="56" rx="8" width="210" x="40" y="300"></rect>
+<text class="nm" text-anchor="middle" x="145" y="324">Chaya Perl Racimor</text>
+<text class="dt" text-anchor="middle" x="145" y="341">Born about 1880, Tarczyn</text>
+<rect class="bx" height="88" rx="8" width="230" x="290" y="300"></rect>
+<text class="nm" text-anchor="middle" x="405" y="324">Henoch Markuza</text>
+<text class="dt" text-anchor="middle" x="405" y="341">Born about 1879, Warsaw</text>
+<text class="dt" text-anchor="middle" x="405" y="357">Textile merchant, Tarczyn and Warsaw</text>
+<text class="dt" text-anchor="middle" x="405" y="373">Probably owner of Pawia 36 (1930)</text>
+<rect class="bx h" height="72" rx="8" width="230" x="550" y="300"></rect>
+<text class="nm" text-anchor="middle" x="665" y="324">Brothers (hypothesis)</text>
+<text class="dt" text-anchor="middle" x="665" y="341">Yaakov Shulim, 1865–1935</text>
+<text class="dt" text-anchor="middle" x="665" y="357">Shlomo Yitzchak, 1866</text>
+<rect class="bx" height="72" rx="8" width="150" x="15" y="450"></rect>
+<text class="nm" text-anchor="middle" x="90" y="474">Israel</text>
+<text class="dt" text-anchor="middle" x="90" y="491">Born 3 Sep 1900, Tarczyn</text>
+<text class="dt" text-anchor="middle" x="90" y="507">Died 21 Dec 1900</text>
+<rect class="bx" height="72" rx="8" width="170" x="185" y="450"></rect>
+<text class="nm" text-anchor="middle" x="270" y="474">Ginda Machla</text>
+<text class="dt" text-anchor="middle" x="270" y="491">Born 22 Nov 1901, Warsaw</text>
+<text class="dt" text-anchor="middle" x="270" y="507">Her fate is unknown</text>
+<rect class="bx me" height="88" rx="8" width="250" x="375" y="450"></rect>
+<text class="nm" text-anchor="middle" x="500" y="474">Yitzchak Meir Markuza</text>
+<text class="dt" style="fill:var(--ink)" text-anchor="middle" x="500" y="491">Born 27 April 1904, Tarczyn</text>
+<text class="dt" style="fill:var(--ink)" text-anchor="middle" x="500" y="507">Merchant in Warsaw · came to Israel in 1933</text>
+<text class="dt" style="fill:var(--ink)" text-anchor="middle" x="500" y="523">His first wife: Devora Zilberstein</text>
+<rect class="bx" height="72" rx="8" width="160" x="645" y="450"></rect>
+<text class="nm" text-anchor="middle" x="725" y="474">Chaim Pelta</text>
+<text class="dt" text-anchor="middle" x="725" y="491">Born 6 Feb 1908, Tarczyn</text>
+<text class="dt" text-anchor="middle" x="725" y="507">His fate is unknown</text>
+<rect class="bx me" height="106" rx="8" width="210" x="825" y="450"></rect>
+<text class="nm" text-anchor="middle" x="930" y="474">Simcha Markuza</text>
+<text class="dt" text-anchor="middle" x="930" y="491">Born 21 April 1909, Tarczyn</text>
+<text class="dt" text-anchor="middle" x="930" y="507">To Canada 1930 · Samuel Marcus</text>
+<text class="dt" text-anchor="middle" x="930" y="523">Died 28 Feb 1983, Toronto</text>
+<text class="dt" text-anchor="middle" x="930" y="539">His wife: Esther Marcus</text>
+<rect class="bx" height="56" rx="8" width="170" x="415" y="600"></rect>
+<text class="nm" text-anchor="middle" x="500" y="624">Chaim Markuza</text>
+<text class="dt" text-anchor="middle" x="500" y="641">Son of Yitzchak Meir</text>
+</svg></div>
+<div class="folio">2</div>
+</div>
+</section>
+
+<section aria-label="Contents" class="page">
+<div class="sheet">
+<div class="run"><span>The Markuza Family</span><span>Contents</span></div>
+<h2>Contents</h2>
+<p class="lead">Yitzchak Meir Markuza came to the Land of Israel from Warsaw in 1933. This booklet tells where he came from: the origin of the name, the places where the family lived, and what we found about him and his father Henoch up to his immigration.</p>
+<div class="toc">
+<button data-go="1"><span class="n"></span><span><b>The family tree</b><br/><span>Henoch's branch at a glance</span></span><span class="pg">2</span></button>
+<button data-go="3"><span class="n">1</span><span><b>The name Markuza</b><br/><span>What it means, when it was formed, and where Markuza families lived in Poland</span></span><span class="pg">4</span></button>
+<button data-go="6"><span class="n">2</span><span><b>Tarczyn and Warsaw</b><br/><span>The town of the mother's family and the city of the father's family</span></span><span class="pg">7</span></button>
+<button data-go="8"><span class="n">3</span><span><b>Henoch and Yitzchak Meir</b><br/><span>The wedding, the children and the brothers, Simcha and Esther in Canada, the cloth shops, the house on Pawia Street, Henoch's parents, Ordynacka Street, the earlier generations and the passport</span></span><span class="pg">9</span></button>
+<button data-go="19"><span class="n"></span><span><b>What is still open, and sources</b></span><span class="pg">20</span></button>
+</div>
+<h3>How to read the findings</h3>
+<div class="legend">
+<div><span class="tag p">Proven</span> Written explicitly in an original document that we read, or in a source that an archive or the cemetery database team checked and described to us in a letter.</div>
+<div><span class="tag c">Almost certain</span> Several separate documents match each other in almost every detail, and only one document connecting them is missing.</div>
+<div><span class="tag s">Strong hypothesis</span> Several documents match each other, but no single document settles it.</div>
+<div><span class="tag s">Confirmed by family</span> The documents match and the family confirms it, but no single document settles it.</div>
+<div><span class="tag s">Family testimony</span> This is what the family tells. There is no image of a document for it.</div>
+<div><span class="tag h">Hypothesis</span> A reasonable direction that still needs checking.</div>
+<div><span class="tag h">Index only</span> We saw a line in an index, not the document itself.</div>
+</div>
+<p style="margin-top:16px;font-size:15px;color:var(--mute)">Click any picture or document to open it at full size.</p>
+<div class="folio">3</div>
+</div>
+</section>
+<section aria-label="Chapter 1, the name" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 1</span><span>The name Markuza</span></div>
+<h2>Chapter 1: The name Markuza</h2>
+<p class="lead">Markuza (Markuze) is the Polish spelling of the Jewish surname Marcuse, which comes from the Latin name Marcus. Among Ashkenazi Jews, Marcus served as the everyday, non-Hebrew form of the name Mordechai. The surname therefore probably means "of Mordechai". This is not a change of name: Marcus was a secular name used alongside the Hebrew one, and the surname grew out of it.</p>
+<h3>What the name means</h3>
+<ul>
+<li><b>The root:</b> In the Diaspora, Marcus served as a kinnui (a secular name) for the names Mordechai, Moshe, Menashe and Menachem. Surnames were formed from these kinnuim, and the strongest link is to Mordechai (see "How we know this").</li>
+<li><b>From German to Polish:</b> In Germany the name was written Marcuse, as with the philosopher Herbert Marcuse. In Poland it was written in Polish spelling, Markuze, because the Polish z sounds like the English z.</li>
+<li><b>In our family:</b> The name Mordechai recurs. Henoch's father was called Mordechai Leib, and Azriel Markuza of Warsaw (died 1889) was a son of Mordechai. This fits the explanation, but does not prove that the surname was given after one particular ancestor. <span class="tag h">Hypothesis</span></li>
+</ul>
+<h3 id="en-name-source">How we know this</h3>
+<ul>
+<li><b>The dictionaries of Alexander Beider</b>, a scholar of Jewish surnames: Marcus is usually the secular form of Mordechai. Its use for Moshe or Menachem is rare. This is according to an article by Micheline Gutmann on the <a href="https://www.genami.org/en/culture/origin-of-jewish-names.php">GenAmi</a> website. We have not seen the dictionaries themselves.</li>
+<li><b>ANU, Museum of the Jewish People</b> (Beit Hatfutsot): Marcus comes from Latin and served as a kinnui for Moshe, Mordechai, Menashe and Menachem, and surnames were formed from the kinnuim (<a href="https://dbs.anumuseum.org.il/skn/en/c6/e142020/Family_Name/MARCEAU">the Marceau entry</a>).</li>
+<li><b>A printed example from 1790:</b> the physician Moshe Marcuse (<a href="#en-marcuse-1790">page 5</a>). His book says that everyone called him "Markuzi", and that his father was Rabbi Mordechai. This fits the explanation, but does not prove it alone, because Marcus was sometimes also a kinnui for Moshe.</li>
+</ul>
+<figure><img alt="Approbation of the Rabbi of Turiysk: Moshe, called by everyone Markuzi, son of Rabbi Mordechai" height="1122" loading="lazy" src="img/en/name-1790-approbation-ann.jpg" tabindex="0" width="1700"/><figcaption>The approbation of the Rabbi of Turiysk for the book, 1790: "Moshe, called by everyone Markuzi", son of Rabbi Mordechai, marked and explained. Source: <a href="https://sammlungen.ub.uni-frankfurt.de/jd/content/pageview/1737894">Frankfurt University Library</a>.</figcaption></figure>
+<figure><img alt="Title page of Sefer Refuot Ezer Yisrael, Poryck 1790, Moshe called Markuzi" height="1265" loading="lazy" src="img/en/name-1790-title-ann.jpg" tabindex="0" width="1700"/><figcaption>The title page of the book, Poryck 1790, marked and explained. Source: <a href="https://sammlungen.ub.uni-frankfurt.de/jd/content/pageview/1737893">Frankfurt University Library</a>.</figcaption></figure>
+<h3>The spellings found in the records</h3>
+<div class="scroll"><table>
+<thead><tr><th>Language</th><th>Spelling</th></tr></thead>
+<tbody>
+<tr><td>Polish</td><td>Markuze, Markuza, Markuzy, Markuse, Markusy</td></tr>
+<tr><td>Russian (records up to 1918)</td><td>Маркузе</td></tr>
+<tr><td>Yiddish</td><td><bdi lang="he">מארקוזע</bdi></td></tr>
+<tr><td>Hebrew</td><td><bdi lang="he">מרקוזה</bdi>, <bdi lang="he">מרקוזי</bdi></td></tr>
+<tr><td>German</td><td>Marcuse</td></tr>
+</tbody></table></div>
+<h3 id="en-spelling">The same family, different endings: E, A, I and S</h3>
+<p>In the documents we read, the name sometimes ends in E, sometimes in A and sometimes in I or Y, and there is also "Markus". This is how it looks in the documents themselves:</p>
+<figure><img alt="Excerpts from eight documents, with the surname in different endings" height="1222" loading="lazy" src="img/en/spelling-ann.jpg" tabindex="0" width="1452"/><figcaption>The family name in eight documents, 1847–1913. The frame marks the name. The full documents, with their sources, are on the pages noted beside each excerpt. The gravestone photo belongs to the <a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland</a> and appears here with their permission, for non-commercial use.</figcaption></figure>
+<p><b>How do we know these are the same people?</b> Not from the similarity of the name, but from the other details in the records:</p>
+<ul>
+<li><b>Pelta:</b> "Markus" in 1865 and "Маркуз[и?]" in 1880. Same trade, same wife and same house number. <span class="tag p">Proven</span></li>
+<li><b>Hinda Michla (Ginda):</b> "Markus" in the death record and "<bdi lang="he">מארקאזע</bdi>" on the gravestone. Same father, same husband and same date. <span class="tag p">Proven</span></li>
+<li><b>Mordechai Lewek:</b> Markuza in 1847 and Markuzy in 1866. Same double name and close age. <span class="tag c">Almost certain</span></li>
+<li><b>Henoch:</b> signed with an E. His link to Pelta and Mordechai Lewek is <span class="tag c">Almost certain</span> (see <a href="#en-ginda-1901">page 16</a>).</li>
+</ul>
+<p><b>Why did this happen?</b> Probably because the clerks wrote the name by ear, in Polish or in Russian. <span class="tag h">Hypothesis</span> In addition, Polish endings change with grammar, so it is not always possible to know what the base form was.</p>
+<div class="note"><b>Important:</b> a similar spelling alone does not prove kinship. For example, "Markus" was a common name, and most people called Markus in Warsaw are not related to us.</div>
+<h3>When the name was formed</h3>
+<p>The Jews of Prussia received fixed surnames from the 1790s on. For the Jews of central Poland (the Duchy of Warsaw and then Congress Poland) this happened mainly in 1808–1821. So the name is about two hundred years old, and it probably originated in German-speaking regions or in Prussia.</p>
+<div class="folio">4</div>
+</div>
+</section>
+<section aria-label="Chapter 1, the earliest mentions" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 1</span><span>The name Markuza</span></div>
+<h2>The earliest mentions</h2>
+<h3 id="en-marcuse-1790">Moshe Marcuse, physician, 1790</h3>
+<p>Moshe Marcuse (Moses Marcuse) was born in the 1740s, studied medicine in Königsberg, and came to Poland in 1774. He worked as a physician in Kopys near Shklov, and later in Turiysk in Volhynia (<a href="https://yleksikon.blogspot.com/2017/08/moyshe-markuze-moses-marcuse.html">the Yiddish Leksikon</a>).</p>
+<ul>
+<li>In 1790 he printed in Poryck "Sefer Refuot, called Ezer Yisrael", a medical book in Yiddish for people with no doctor nearby (<a href="https://www.deutsche-digitale-bibliothek.de/item/ASLVGO6BH6FPES6A5M3HFX4V6GPRRKEM">the German Digital Library</a>). He is considered one of the pioneers of the Haskalah in Eastern Europe (<a href="https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/marcuse-moses">Encyclopedia.com</a>).</li>
+<li>In the approbations for the book he is called "Moshe son of Mordechai", which fits the link between Marcuse and the name Mordechai. The image is <a href="#en-name-source">on page 4</a> (<a href="https://onthemainline.blogspot.com/2012/04/when-hocus-pocus-peddlers-would.html">On the Main Line</a>).</li>
+<li>His birthplace is disputed: Germany according to the encyclopedia, Slonim according to another source.</li>
+<li>There is <b>no proven link</b> between him and our family. He only shows that the name was already written "Markuza" in Yiddish in 1790.</li>
+</ul>
+<h3>In Warsaw, from 1830</h3>
+<p>The earliest record we saw is from <b>10 January 1830</b>: the late birth registration of Sarah, daughter of Mordechai Shaya Markuza and Sheindla, who was born in 1820 (see <a href="#en-generations">"The earlier generations"</a>). <span class="tag p">Proven</span> The death record of her little brother, Herszek Markuza, was also found: he died in 1836 at the age of three. <span class="tag p">Proven</span> The database has 41 Markuza records from Warsaw (checked on 7 December 2026), and they divide into several branches: Daniel and Chana, Azriel and Matla, Pelta and Sarah, and Mordechai Lewek. Pelta and Mordechai Lewek are almost certainly our branch.</p>
+<ul>
+<li><b>Azriel Markuza</b>, born about 1812, died 1889. Son of Mordechai (Benjamin) and Leah, lived on Miła Street (death record 105/1889). <span class="tag h">Index only</span> The death also appears in "HaTsefira", 14 March 1889: "Azriel Markuza, day labourer", aged 77.</li>
+<li><b>Israel Markuzy</b>, born about 1821, died 1894. Buried in the Jewish cemetery on Okopowa Street (<a href="https://cemetery.jewish.org.pl/id_79455/info/">gravestone 79455</a>). Asaf photographed the stone in 2011.</li>
+<li><b>The Markuse family, sons of Mordechai</b>, with burials at Okopowa from 1840 to 1911.</li>
+</ul>
+<div class="folio">5</div>
+</div>
+</section>
+<section aria-label="Chapter 1, where the name is found" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 1</span><span>The name Markuza</span></div>
+<h2>Where Markuza families lived in Poland</h2>
+<p class="lead">There is no full count of everyone who carried the name. The table gathers the places where we found Markuza families in the records. Warsaw stands out above all.</p>
+<div class="scroll"><table>
+<thead><tr><th>Place</th><th>What we found</th><th>Link to us</th></tr></thead>
+<tbody>
+<tr><td><b>Warsaw</b></td><td>The largest concentration, from the 1830s until the Holocaust. Dozens of burials at Okopowa.</td><td><span class="tag p">Our branch</span> Mordechai Leib, Henoch and Yitzchak Meir</td></tr>
+<tr><td><b>Tarczyn</b></td><td>Only through our branch: Henoch's marriage (1899) and the births of his children.</td><td><span class="tag p">Our branch</span></td></tr>
+<tr><td><b>Wieluń</b></td><td>Shlomo Markuza, born 1876 to a mother named Matla, murdered in Treblinka (<a href="https://base.memoryoftreblinka.org/?p=57176">Memory of Treblinka</a>). A family from Wieluń came to Israel: Moshe Zvi, Matla and Azriel.</td><td>Not proven. Recurring names (Azriel, Matla).</td></tr>
+<tr><td><b>Białystok</b></td><td>Yitzchak and Chaya Markuza, in a list in the Yiddish press from 1929.</td><td>Not related</td></tr>
+<tr><td><b>Kobryn</b></td><td>Rivka Markuza, born 1927 (Israel State Archives).</td><td>Not related</td></tr>
+<tr><td><b>Kraków, Lublin</b></td><td>Records found over the years in the family research.</td><td>Not checked</td></tr>
+<tr><td><b>Volhynia and Belarus</b></td><td>Moshe Marcuse the physician, 1774–1790.</td><td>Not related</td></tr>
+</tbody></table></div>
+<h3>The village of Markuzy is not connected to the name</h3>
+<p>In north-eastern Poland there is a small village called Markuzy. Its German name was Markhausen, "houses on the border", and it received its Polish name only in 1945. The surname is documented long before that and comes from Marcus, so there is <b>no link</b> between the village and the surname.</p>
+<figure><svg aria-label="Map of Poland: Warsaw, Tarczyn and the village of Markuzy, about 225 km north of Warsaw" role="img" style="display:block;width:100%;max-width:470px;height:auto;margin:0 auto;direction:ltr;font-family:Assistant,sans-serif" viewbox="0 0 385 350">
+<rect fill="var(--blue-t)" height="350" rx="4" width="385" x="0" y="0"></rect>
+<path d="M333.5 203.1 L335.2 206.7 L335.9 209.5 L335.2 211.7 L335.4 213.9 L336.9 216.2 L341.8 223.4 L344.2 230.4 L345.7 233.1 L349.2 236.6 L349.5 238.1 L348.1 239.4 L347.0 239.6 L346.1 239.9 L345.5 241.1 L346.4 242.5 L347.6 244.4 L349.2 249.9 L349.0 254.4 L347.8 255.6 L346.3 258.2 L345.3 260.7 L336.9 262.4 L334.9 265.0 L330.3 270.0 L327.2 273.0 L322.6 278.2 L315.3 287.2 L312.6 291.0 L310.6 294.2 L304.7 302.5 L302.9 306.0 L303.3 308.8 L305.2 315.6 L305.6 318.7 L305.2 321.5 L304.6 324.0 L304.7 325.1 L306.5 326.9 L309.2 329.8 L309.4 330.7 L309.0 332.0 L308.0 332.9 L304.6 331.9 L300.7 330.0 L299.4 330.2 L297.3 329.8 L288.6 326.0 L282.8 323.1 L282.2 321.2 L281.1 318.4 L278.6 316.1 L272.9 314.1 L270.6 312.6 L261.3 311.7 L257.3 311.7 L254.5 312.3 L252.6 312.3 L250.1 316.3 L248.4 317.5 L245.9 317.6 L243.7 316.9 L241.4 314.8 L237.8 313.6 L235.2 314.2 L233.3 313.7 L231.6 313.6 L231.0 314.0 L229.7 314.0 L227.8 315.0 L225.7 316.4 L223.3 317.5 L221.5 319.9 L219.9 324.6 L215.4 322.5 L213.9 323.4 L211.8 324.0 L210.3 323.4 L210.6 321.8 L211.3 320.0 L211.3 317.4 L210.8 314.6 L209.4 313.7 L207.3 313.4 L206.2 312.9 L206.1 311.9 L205.1 310.7 L203.2 307.8 L201.4 304.0 L200.2 302.9 L198.4 304.7 L195.8 306.7 L194.1 307.4 L190.9 313.2 L185.1 313.4 L184.7 310.7 L184.1 308.1 L180.7 307.4 L180.6 305.9 L179.9 302.1 L173.1 294.6 L172.3 291.5 L172.5 290.3 L172.1 288.3 L170.6 287.1 L165.2 285.6 L163.8 286.5 L162.6 285.6 L160.6 283.8 L157.2 282.4 L156.9 281.6 L155.6 280.3 L155.0 280.2 L154.5 280.9 L153.5 282.0 L150.0 283.4 L148.7 282.9 L147.4 281.7 L145.9 279.0 L143.8 276.8 L142.1 275.9 L141.1 274.7 L140.9 273.8 L144.8 271.9 L145.6 270.0 L145.1 266.5 L144.5 266.0 L143.0 267.2 L139.8 268.3 L136.8 268.8 L135.3 268.8 L126.9 262.3 L121.4 260.4 L118.2 259.8 L117.9 260.4 L119.3 264.0 L121.8 268.5 L121.7 269.7 L118.7 271.5 L117.0 272.3 L115.0 273.8 L113.2 276.0 L111.8 276.9 L110.5 276.7 L109.1 275.7 L105.6 269.1 L101.2 264.0 L100.7 262.9 L99.4 262.7 L97.4 261.5 L96.8 260.0 L97.7 258.4 L99.1 256.9 L101.4 256.0 L102.2 255.1 L102.6 253.8 L103.5 252.2 L103.2 251.6 L101.6 249.7 L99.1 247.9 L92.2 249.2 L90.3 250.2 L89.2 249.0 L88.4 247.1 L86.6 246.8 L84.2 245.1 L81.4 243.5 L78.6 243.1 L72.9 240.7 L70.6 240.6 L69.4 239.8 L68.0 238.0 L66.9 236.1 L66.3 232.2 L62.0 230.4 L57.8 229.3 L57.5 229.8 L57.7 233.8 L57.5 235.9 L54.7 237.2 L51.9 237.3 L52.1 236.7 L55.4 229.5 L56.9 225.1 L58.5 216.9 L56.5 210.4 L56.0 207.4 L55.0 205.9 L49.2 202.8 L48.8 201.7 L49.6 197.4 L49.2 195.6 L47.8 193.7 L46.0 189.9 L45.3 186.7 L47.6 182.9 L48.2 180.2 L49.2 176.4 L50.0 174.3 L50.1 173.7 L48.6 172.3 L48.2 170.2 L48.6 167.2 L47.8 165.0 L45.7 163.6 L44.4 161.7 L43.8 159.3 L44.2 155.6 L45.8 150.5 L42.5 144.4 L34.1 137.3 L30.1 132.3 L30.4 129.5 L32.2 126.9 L35.4 124.6 L37.8 120.5 L39.2 115.7 L39.2 114.7 L39.3 111.3 L35.6 97.1 L35.0 93.5 L34.5 89.2 L34.3 88.1 L41.6 91.1 L44.7 92.8 L44.3 90.9 L43.7 89.2 L44.1 86.8 L43.9 83.2 L37.2 81.3 L32.8 80.7 L32.3 78.2 L32.8 76.6 L34.0 77.5 L38.3 77.9 L48.9 73.0 L67.2 66.7 L86.8 60.8 L91.4 60.1 L96.0 58.9 L97.7 56.7 L99.4 55.2 L102.1 51.3 L107.9 45.2 L118.4 43.0 L122.3 40.1 L130.4 36.1 L149.0 31.5 L156.8 30.5 L164.4 30.4 L171.2 34.0 L178.4 38.4 L179.7 41.1 L175.8 39.4 L170.1 35.4 L168.0 35.3 L172.9 47.3 L175.5 51.6 L180.8 54.8 L185.3 55.9 L199.1 53.9 L204.0 51.4 L205.4 50.1 L206.7 50.8 L215.7 51.4 L224.8 52.1 L239.4 52.9 L254.6 53.6 L270.4 54.4 L287.5 55.3 L305.5 55.8 L306.6 55.4 L308.5 53.4 L310.7 53.7 L313.4 54.9 L314.6 55.9 L315.2 57.0 L315.5 58.2 L316.9 58.4 L319.6 59.4 L323.2 61.5 L326.0 63.6 L328.7 66.5 L329.5 69.9 L329.6 73.7 L329.4 76.1 L329.6 77.1 L333.3 94.8 L339.4 111.9 L341.6 120.2 L342.5 124.6 L343.2 130.9 L343.5 135.4 L343.4 137.9 L343.0 141.4 L341.2 143.5 L329.5 149.3 L327.3 151.2 L323.8 155.7 L320.7 160.4 L319.9 162.0 L319.7 163.1 L320.4 164.6 L324.6 167.2 L328.8 169.2 L330.2 170.7 L333.3 172.6 L334.4 174.4 L335.0 175.9 L335.0 179.4 L333.6 184.3 L334.2 187.9 L332.7 190.4 L331.6 193.1 L331.4 197.8 L333.5 203.1Z" fill="var(--paper)" stroke="var(--mute)" stroke-width="1.5"></path>
+<path d="M180.0 285.9 L184.1 285.5M182.2 300.5 L179.3 291.5 L178.7 287.8 L180.0 285.9M184.1 285.5 L188.3 284.5 L190.6 282.7 L192.5 279.8 L197.2 279.6 L204.8 282.0 L213.3 281.7 L227.4 277.0 L234.8 274.9 L238.7 272.2 L241.7 268.4 L246.4 266.0 L252.7 265.0 L259.4 262.0 L266.3 256.8 L271.6 251.5 L275.2 246.2 L276.5 238.0 L275.4 227.0 L275.2 220.2 L275.9 217.6 L277.5 215.0 L280.0 212.6 L280.9 209.9 L280.0 207.0 L278.8 205.4 L277.4 205.1 L276.7 203.9 L276.5 201.8 L273.5 199.3 L267.8 196.3 L264.6 193.4 L263.9 190.3 L262.0 187.3 L259.0 184.4 L257.8 182.2 L258.6 180.9 L258.4 178.3 L257.2 174.5 L254.1 169.2 L249.3 162.3 L245.0 158.0 L241.5 156.3 L234.9 156.2 L225.2 157.6 L216.9 156.1 L206.5 149.4 L192.5 144.5 L184.8 138.5 L178.6 129.7 L171.3 124.0 L162.8 121.4 L160.5 117.0 L164.1 110.8 L168.9 106.1 L174.7 102.9 L177.7 99.0 L177.9 94.4 L178.9 91.0 L180.8 88.8 L181.9 85.6 L182.3 81.4 L182.0 76.8 L180.9 71.8 L181.4 67.3 L183.4 63.4 L184.4 59.9 L185.3 55.9" fill="none" opacity=".35" stroke="var(--blue)" stroke-width="3.5"></path>
+<text font-size="13" style="fill:var(--mute)" text-anchor="end" x="154.1" y="97.4">Vistula</text>
+<text font-size="13" style="fill:var(--mute)" text-anchor="middle" x="246.9" y="36.6">Russia (Kaliningrad)</text>
+<text font-size="17" style="fill:var(--mute)" text-anchor="middle" x="141.3" y="214.4">Poland</text>
+<line stroke="var(--ink)" stroke-dasharray="5 5" stroke-width="1.5" x1="250.4" x2="261.5" y1="157.0" y2="69.0"></line>
+<text font-size="15" style="fill:var(--ink)" text-anchor="end" x="245.95" y="113.5">about 225 km</text>
+<circle cx="261.5" cy="61.0" fill="var(--amber)" r="6.5"></circle>
+<text font-size="15" font-weight="700" style="fill:var(--ink)" text-anchor="start" x="264.5" y="80.0">Markuzy</text>
+<circle cx="250.4" cy="166.0" fill="var(--blue)" r="7.5"></circle>
+<text font-size="18" font-weight="700" style="fill:var(--ink)" text-anchor="start" x="264.4" y="171.0">Warsaw</text>
+<circle cx="244.7" cy="179.0" fill="var(--blue)" r="4.5"></circle>
+<text font-size="15" style="fill:var(--ink)" text-anchor="end" x="235.7" y="187.0">Tarczyn</text>
+<text font-size="13" style="fill:var(--mute)" text-anchor="middle" x="333.3" y="315.8">↑ North</text>
+</svg><figcaption>The village of Markuzy is in the Kętrzyn district, near the Russian border, about 225 km north of Warsaw as the crow flies. The map shows the borders of today's Poland. Location of the village: Wikipedia, the entry <a href="https://en.wikipedia.org/wiki/Markuzy">Markuzy</a>. Border line: Natural Earth, public domain.</figcaption></figure>
+<div class="folio">6</div>
+</div>
+</section>
+
+<section aria-label="Chapter 2, Tarczyn" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 2</span><span>Tarczyn and Warsaw</span></div>
+<h2>Chapter 2: Tarczyn and Warsaw</h2>
+<div class="mapfig">
+<p class="lead" style="margin:0">The family lived between two places about 30 km apart: Warsaw, the city of the Markuza family, and Tarczyn, the town of the Racimor family, the mother's family. Henoch, a Warsaw man, married in Tarczyn and lived there with his wife for most of the years until 1909. His four sons were born there, and his daughter was born in Warsaw in 1901. By 1913 Henoch was living in Warsaw again.</p>
+<svg aria-label="Warsaw and Tarczyn, about 30 km apart" role="img" viewbox="0 0 360 250">
+<rect fill="var(--blue-t)" height="250" rx="4" width="360" x="0" y="0"></rect>
+<path d="M250 0 C 236 50 262 90 246 140 C 232 190 258 220 250 250" fill="none" opacity=".35" stroke="var(--blue)" stroke-width="6"></path>
+<text fill="var(--mute)" font-size="13" style="fill:var(--mute)" x="258" y="40">Vistula</text>
+<circle cx="232" cy="72" fill="var(--blue)" opacity=".18" r="34"></circle>
+<circle cx="232" cy="72" fill="var(--blue)" r="8"></circle>
+<text font-size="19" font-weight="700" text-anchor="end" x="214" y="76">Warsaw</text>
+<line stroke="var(--ink)" stroke-dasharray="5 5" stroke-width="1.5" x1="226" x2="150" y1="80" y2="190"></line>
+<text font-size="15" text-anchor="start" x="198" y="146">about 30 km</text>
+<circle cx="146" cy="196" fill="var(--amber)" r="7"></circle>
+<text font-size="19" font-weight="700" text-anchor="end" x="134" y="201">Tarczyn</text>
+<text font-size="13" style="fill:var(--mute)" text-anchor="middle" x="300" y="232">↑ North</text>
+</svg>
+</div>
+<h3>Tarczyn</h3>
+<p><b>The town:</b> a small market town in Mazovia, about 30 km south-west of Warsaw. It is first mentioned in 1259 and received town rights in 1353 (<a href="https://en.wikipedia.org/wiki/Tarczyn">Wikipedia</a>). When the family lived there it was part of "Congress Poland", under Tsarist Russian rule, so the records are written in Russian.</p>
+<p><b>The origin of the Jewish community:</b> Jews began to settle in Tarczyn after 1795, with the partition of Poland, and the community grew quickly (<a href="https://www.esjf-cemeteries.org/survey/tarczyn-jewish-cemetery/">ESJF</a>):</p>
+<div aria-label="Number of Jews in Tarczyn" class="bars">
+<div class="br"><span>1808</span><i style="width:5%"><span>126</span></i></div>
+<div class="br"><span>1857</span><i style="width:25%"><span>630</span></i></div>
+<div class="br"><span>1921</span><i style="width:56%"><span>1,427 · 56% of town</span></i></div>
+</div>
+<p><b>What life was like:</b> a typical shtetl, where more than half the residents were Jews. They spoke Yiddish, and the town had a synagogue and a Jewish cemetery. Burial fees already appear in the synagogue fund ledgers of 1847–1849. Most of the Jews lived from trade and crafts around the market. The bride's father, Avraham Moshe Racimor, was registered as a merchant.</p>
+<p><b>The Racimor family:</b> the family appears in the town's records from at least 1875. This was probably the local family, and Henoch joined it from Warsaw. <span class="tag h">Hypothesis</span></p>
+<p><b>The end of the community:</b> at the end of 1940 an open ghetto was set up in Tarczyn. On 28 February 1941 about 1,600 of the town's Jews were moved to the Warsaw Ghetto, and most of them were sent from there to Treblinka in the summer of 1942 (<a href="https://muse.jhu.edu/document/2614">USHMM Encyclopedia</a>).</p>
+<p style="font-size:15.5px;color:var(--mute)">An interesting detail: Irena Sendler, who headed the children's section of "Żegota" and saved about 2,500 Jewish children, grew up in Tarczyn.</p>
+<div class="folio">7</div>
+</div>
+</section>
+<section aria-label="Chapter 2, Warsaw" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 2</span><span>Tarczyn and Warsaw</span></div>
+<h2>Warsaw and the northern Jewish quarter</h2>
+<p class="lead">Most of the Markuza family addresses we found in Warsaw are in the northern Jewish quarter, between Nalewki and Gęsia, which was the centre of the city's cloth trade.</p>
+<p><b>The origin of the Jewish community:</b> a Jewish presence in Warsaw is known from the 15th century, but until the 19th century it was very restricted. Only under Russian rule, after the Napoleonic wars, did Warsaw become the largest Jewish centre in Europe (<a href="https://www.cambridge.org/core/product/identifier/CBO9781909821545A016/type/BOOK_PART">Polin, Cambridge</a>). After the emancipation of the Jews of Poland in 1862 the community grew almost fivefold.</p>
+<p><b>Its size:</b> in January 1914 about 337 thousand Jews lived in Warsaw, almost two out of every five residents. In 1931 there were 352,659 Jews, 30.1% of the city.</p>
+<p><b>The quarter:</b> Nalewki Street developed in the 1820s and became the commercial artery of the Jewish quarter (<a href="https://en.wikipedia.org/wiki/Nalewki_Street,_Warsaw">Wikipedia</a>). These are the family addresses we found:</p>
+<div class="scroll"><table>
+<thead><tr><th>Street</th><th>Who and when</th></tr></thead>
+<tbody>
+<tr><td>Rybaki 2538, by the Vistula</td><td>Mordechai Shaya and Sheindla, 1830 (<a href="#en-generations">almost certainly Pelta's parents</a>)</td></tr>
+<tr><td>Kłopot 2137</td><td>Mordechai Shaya and Sheindla, 1836 (<a href="#en-generations">page 18</a>)</td></tr>
+<tr><td>Twarda 1101</td><td>Daniel son of Mordechai Markuza, 1838 and probably also 1854, perhaps Pelta's brother. Yaakov Shulim was born here, 1865 (<a href="#en-yaakov">probably our relative</a>)</td></tr>
+<tr><td>Mariensztat, outside the northern quarter</td><td>Mordechai Lewek was born here, 1847. Pelta probably lived here too in 1854 (<a href="#en-generations">page 18</a>)</td></tr>
+<tr><td>Wróbla</td><td>Birth of Sheindl, 1864, daughter of Lewek and Malka. A different branch, not Mordechai Lewek's</td></tr>
+<tr><td>Ordynacka, outside the northern quarter</td><td>Lewek, Pelta and Mordechai, 1869–1870, mostly under the name "Markus" (Pelta is almost certainly Henoch's grandfather. That the Mordechai of this house is Henoch's father is a hypothesis, <a href="#en-ordynacka">page 17</a>)</td></tr>
+<tr><td>Nowy Świat 1312, outside the northern quarter</td><td>Pelta, 1865 (<a href="#en-ordynacka">page 17</a>). The same house number is recorded for him in 1870 as well</td></tr>
+<tr><td>Miła</td><td>Azriel Markuza, died 1889</td></tr>
+<tr><td>Twarda 10</td><td>"Markuzy Sz.", cloth merchant, 1909–1914. This is Yaakov Shulim (<a href="#en-yaakov">perhaps Henoch's brother</a>)</td></tr>
+<tr><td>Gęsia 5</td><td>Henoch's textile partnership, 1920–1921</td></tr>
+<tr><td>Witkowski Square 8–10, from 1921 Kazimierz Wielki Square 10</td><td>Henoch's home from 1913, and his shop from 1924 (<a href="#en-same-address">probably the same place</a>)</td></tr>
+<tr><td>Pawia 36</td><td>The building that Henoch probably owned, 1930 (<a href="#en-pawia36">page 15</a>)</td></tr>
+<tr><td>Gęsia 7</td><td>"Markuze and Eisenberg", closed in early 1938</td></tr>
+</tbody></table></div>
+<p><b>Livelihood:</b> in 1931 about 47% of Warsaw's Jews worked in manufacturing and industry, and about 33% in trade. The Markuza family was part of this world: Lewek Markuza made cotton wadding in 1869, and Henoch was a textile merchant.</p>
+<p><b>Culture:</b> the quarter was a centre of Yiddish, of the Jewish press ("Haynt", "Der Moment", "Folkstsaytung"), of Hasidim, Zionists and Bundists.</p>
+<p><b>The end of the quarter:</b> the whole quarter was included in the Warsaw Ghetto. Pawia 36 (the building that Henoch probably owned in 1930, see <a href="#en-pawia36">page 15</a>) stood inside the ghetto, next to Pawiak prison. In 1943 the Germans carried out mass executions of Pawiak prisoners at Pawia 36–42, and the street was destroyed in 1943–1944.</p>
+<div class="folio">8</div>
+</div>
+</section>
+<section aria-label="Chapter 3, the wedding" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>Chapter 3: Henoch and Yitzchak Meir</h2>
+<p class="lead">Henoch Markuza, from a Warsaw family, married Chaya Perl Racimor in Tarczyn in 1899. The couple lived mainly in Tarczyn, where four sons were born to them. One daughter was born to them in Warsaw in 1901. They then returned to Warsaw, where Henoch became a textile merchant, and probably also a house owner. Yitzchak Meir, born in 1904, left Warsaw for the Land of Israel in 1933, and his younger brother Simcha had emigrated to Canada three years earlier.</p>
+<h3 id="en-wedding-1899">The wedding in Tarczyn, 27 July 1899 <span class="tag p">Proven</span></h3>
+<p>Marriage record number 13 in the marriage register of the Jewish community of Tarczyn, 15/27 July 1899, at ten in the morning. The record is written in Russian.</p>
+<ul>
+<li><b>The groom:</b> Henoch Markuza, a bachelor aged 20, son of Mordechai Leib and Ginda Michla (both living). Lived with his parents in Warsaw.</li>
+<li><b>The bride:</b> Chaya Perla Racimor, unmarried, aged 19, daughter of Avraham Moshe and Sarah née Alfus. Lived with her parents in Tarczyn.</li>
+<li><b>The banns</b> were read in the prayer house in Warsaw and in the synagogue of Tarczyn.</li>
+<li><b>The witnesses:</b> Israel Dubinski, the synagogue beadle, and Chaim Yosek Samelson, residents of Tarczyn.</li>
+</ul>
+<figure><img alt="Marriage record of Henoch Markuza and Chaya Perla Racimor, Tarczyn 1899" data-full="img/marriage-1899-scan.jpg" height="1092" loading="lazy" src="img/en/marriage-1899.jpg" tabindex="0" width="1800"/><figcaption>The marriage record, Tarczyn 1899, record 13, marked and translated. Click to open the full scan. Source: Skanoteka, collection 1400 (Tarczyn).</figcaption></figure>
+<p>The wedding was held in the bride's town, as was customary. The ages show that Henoch was born about 1879, and Chaya Perl about 1880. The maiden name of Henoch's mother is hard to read. On a second reading at full resolution it probably says "Шидловеръ", that is <b>Szydłower</b>. <span class="tag s">Strong hypothesis</span></p>
+<div class="folio">9</div>
+</div>
+</section>
+<section aria-label="Chapter 3, the children" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>The five children</h2>
+<p class="lead">Henoch and Chaya Perl had four sons in Tarczyn, and one daughter in Warsaw. The firstborn, Israel, died as an infant. The family had not known about the daughter Ginda Machla or about Chaim Pelta. The birth and death registers of Tarczyn were checked for all the years 1900–1913, and the birth registers of district VI in Warsaw were checked for 1901–1905. They contain no other children of the family.</p>
+<div class="scroll"><table>
+<thead><tr><th>Child</th><th>Birth</th><th>What is known</th><th>Source</th></tr></thead>
+<tbody>
+<tr><td><b>Israel</b></td><td class="nw">3 September 1900, Tarczyn</td><td>The firstborn. Died 21 December 1900, aged three and a half months</td><td>Birth record 63/1900, death record 23/1900</td></tr>
+<tr><td><b>Ginda Machla</b></td><td class="nw">22 November 1901, Warsaw</td><td>A daughter the family had not known about. What became of her is unknown</td><td>Birth record 140/1902, Warsaw district VI</td></tr>
+<tr><td><b>Yitzchak Meir</b></td><td class="nw">27 April 1904, Tarczyn</td><td>Our great-grandfather</td><td>Birth record 4/1904</td></tr>
+<tr><td><b>Chaim Pelta</b></td><td class="nw">6 February 1908, Tarczyn</td><td>A son the family had not known about. What became of him is unknown</td><td>Birth record 2/1908</td></tr>
+<tr><td><b>Simcha</b></td><td class="nw">21 April 1909, Tarczyn</td><td>Hatter. Emigrated to Canada in 1930, and lived in Toronto as Samuel Marcus. Died 28 February 1983 (see <a href="#en-canada">page 12</a>)</td><td>Birth record 20/1909, the 1930 passenger list, gravestone</td></tr>
+</tbody></table></div>
+<h3>Israel, the firstborn son, 1900 <span class="tag p">Proven</span></h3>
+<ul>
+<li><b>The birth:</b> record 63 in the birth register of Tarczyn, 1900. Israel was born on 21 August in the Russian calendar, which is 3 September 1900, at four in the afternoon.</li>
+<li><b>The father:</b> Henoch Markuza, merchant, living in Tarczyn, aged 21. <b>The mother:</b> Chaya Perla née Racimor, aged 20.</li>
+<li><b>The death:</b> record 23 in the death register of Tarczyn, 1900. Israel died on 8 December in the Russian calendar, which is 21 December 1900, "aged three months, son of Chanoch-Henoch and Chaya Perla née Racimor".</li>
+</ul>
+<div class="duo">
+<figure><img alt="Birth record of Israel Markuza, Tarczyn 1900" data-full="img/israel-birth-1900-scan.jpg" height="665" loading="lazy" src="img/en/israel-birth-1900.jpg" tabindex="0" width="1700"/><figcaption>Israel's birth record, Tarczyn 1900, record 63.</figcaption></figure>
+<figure><img alt="Death record of Israel Markuza, Tarczyn 1900" data-full="img/israel-death-1900-scan.jpg" height="847" loading="lazy" src="img/en/israel-death-1900.jpg" tabindex="0" width="1700"/><figcaption>Israel's death record, Tarczyn 1900, record 23.</figcaption></figure>
+</div>
+<h3 id="en-birth-1901">Ginda Machla, the daughter from Warsaw, 1901</h3>
+<p>Record 140 was found in the birth register of district VI in Warsaw for 1902: Henoch Markuza made a late registration of a daughter born to him in November 1901. <span class="tag p">Proven</span> The father is 23, and the mother is Chaya Perl, 22, Henoch's wife. Her maiden name, Racimor, is proven by the 1899 marriage record and the Tarczyn birth records. <span class="tag p">Proven</span> Only in this record is the word in hard-to-read handwriting, and what can be seen fits "Racimor". The names and ages fit our Henoch and Chaya Perl exactly, who married in 1899 at the ages of 20 and 19.</p>
+<ul>
+<li><b>The name:</b> Ginda Machla, in Russian "Гинда-Махля". <span class="tag p">Proven</span> An earlier version of this booklet mistakenly said "Ginda Malka". The name is very close to that of Henoch's mother, Ginda Michla.</li>
+<li><b>What this says about the grandmother:</b> by Ashkenazi custom a child is named only after a relative who has died. In 1899 Ginda Michla was still alive, so if the girl was named after her, she died between July 1899 and November 1901. This fits the death record and gravestone we found, from January 1901 (see <a href="#en-ginda-1901">"Henoch's parents"</a>). <span class="tag c">Almost certain</span></li>
+<li><b>The family then lived in Warsaw,</b> in house number 1147, and the girl was born in their flat. <span class="tag p">Proven</span> On the same day Henoch was also a witness in record 139, of another family. His age of 23 in 1902 fits a birth in about 1878–1879.</li>
+<li><b>What became of her:</b> unknown. There is no death record for her in Tarczyn. In Warsaw, the death registers of district VI for 1901–1905 are not scanned online.</li>
+</ul>
+<figure><img alt="Birth record 140, Warsaw district VI, 1902: Henoch Markuza's daughter" data-full="img/birth-1901-ginda.jpg" height="973" loading="lazy" src="img/en/birth-1901-ginda-ann.jpg" tabindex="0" width="1700"/><figcaption>Ginda Machla's birth record, Warsaw 1902, record 140, marked and translated. Click to open the scan. Source: szukajwarchiwach, collection 72/200.</figcaption></figure>
+<figure><img alt="Record 139, Warsaw 1902, Henoch Markuza as a witness" data-full="img/witness-1902-139.jpg" height="616" loading="lazy" src="img/en/witness-1902-139-ann.jpg" tabindex="0" width="1700"/><figcaption>Record 139, Warsaw 1902: Henoch as a witness that same morning, marked and translated. <span class="tag p">Proven</span></figcaption></figure>
+<div class="note"><b>Perhaps another relative, but the link is weak:</b> six days later, in record 146, David was registered, son of Mordka Zalman Lifshitz and his wife "Putsa(?) <b>née Markus</b>", aged 36. <span class="tag p">Proven</span> One of the witnesses was the house manager of house 1147, where Henoch lived. Our family too was sometimes registered as Markus, but it was a common name. That she is a relative of Henoch is only <span class="tag h">Hypothesis</span></div>
+<figure><img alt="Record 146, Warsaw 1902, a mother née Markus" data-full="img/birth-1902-146.jpg" height="754" loading="lazy" src="img/en/birth-1902-146-ann.jpg" tabindex="0" width="1700"/><figcaption>Record 146, Warsaw 1902: a mother "née Markus", marked and translated.</figcaption></figure>
+<h3>Yitzchak Meir's birth record <span class="tag p">Proven</span></h3>
+<p>Record number 4 in the birth register of Tarczyn, 1904. Henoch himself appeared to register his son, and at the bottom of the record he signed in his own hand: "Генох Маркузе".</p>
+<ul>
+<li><b>The date:</b> Yitzchak Meir was born on 14 April in the Russian calendar, which is 27 April 1904, at six in the morning.</li>
+<li><b>The father:</b> "Henoch Markuza, merchant, aged 24, residing in the city of Warsaw".</li>
+<li><b>The mother:</b> "his lawful wife Chaya Perla née Racimor, aged 24".</li>
+<li><b>The name:</b> "Yitzchak Meir" (Ицек Маер).</li>
+</ul>
+<figure><img alt="Birth record of Yitzchak Meir Markuza, Tarczyn 1904" data-full="img/birth-1904-scan.jpg" height="1069" loading="lazy" src="img/en/birth-1904.jpg" tabindex="0" width="1800"/><figcaption>The birth record, Tarczyn 1904, record 4, marked and translated. Click to open the full scan. Source: Skanoteka, collection 1400 (Tarczyn).</figcaption></figure>
+<h3>Where the family lived</h3>
+<p>Every record says where Henoch lived that year. In order:</p>
+<ul>
+<li><b>Until the wedding (1899):</b> Henoch lived with his parents in Warsaw.</li>
+<li><b>1900:</b> the couple live <b>in Tarczyn</b>, the town of Perl's family. Israel was born and died there.</li>
+<li><b>1901–1902:</b> the couple live <b>in Warsaw</b>, in house number 1147 in district VI. Ginda Machla was born there. <span class="tag p">Proven</span> The address of house 1147 has not yet been identified.</li>
+<li><b>1904:</b> Henoch is registered as a resident of <b>Warsaw</b>. Yitzchak Meir was nevertheless born in Tarczyn, perhaps at the home of Perl's parents. <span class="tag h">Hypothesis</span></li>
+<li><b>1908–1909:</b> again <b>in Tarczyn</b>. Chaim Pelta and Simcha were born there.</li>
+<li><b>1913–1930:</b> in <b>Warsaw</b>, probably at the same address all along: Witkowski Square 8–10, called Kazimierz Wielki Square from 1921. See <a href="#en-same-address">"One address, 1913–1930"</a> in the part about the textile businesses.</li>
+</ul>
+<p>So the family lived mainly in Tarczyn until 1909, with periods in Warsaw in 1901–1902 and around 1904, and then returned to Warsaw. We have no documents for the years between the records, so it is not known exactly when the moves took place and why.</p>
+<h3 id="en-names">Who Yitzchak Meir and Simcha were named after</h3>
+<ul>
+<li><b>Yitzchak Meir:</b> in the family he was called "Itche Meir", after Rabbi <a href="https://en.wikipedia.org/wiki/Yitzchak_Meir_Alter">Yitzchak Meir Alter</a>, founder of the Ger Hasidic dynasty. <span class="tag s">Family testimony</span></li>
+<li><b>Simcha:</b> in the family he was called "Simcha Bunim", after Rabbi <a href="https://en.wikipedia.org/wiki/Simcha_Bunim_of_Peshischa">Simcha Bunim of Peshischa</a>, whose disciple Yitzchak Meir Alter was. <span class="tag s">Family testimony</span> The name "Simcha Bunim" is also written on his gravestone (<a href="#en-canada">page 12</a>).</li>
+<li><b>What this may mean:</b> the home of Henoch and Chaya Perl may have been close to Ger Hasidism. <span class="tag h">Hypothesis</span> The donation of "Ch. Markuze", who is probably Henoch, at the Ger study house in 1930 fits this too (<a href="#en-ger-1930">page 14</a>).</li>
+<li><b>Another possibility:</b> the name "Yitzchak Meir" also appears in the Racimor family, and he may have been named after a relative on the mother's side. <span class="tag h">Hypothesis</span></li>
+</ul>
+<div class="folio">10</div>
+</div>
+</section>
+<section aria-label="Chapter 3, the brothers" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>The brothers: Chaim Pelta and Simcha</h2>
+<p class="lead">Two more sons of Henoch and Chaya Perl were found in the birth registers of Tarczyn. In both records Henoch is listed as "merchant, living in Tarczyn".</p>
+<h3 id="en-birth-1908">Chaim Pelta, born 6 February 1908 <span class="tag p">Proven</span></h3>
+<ul>
+<li><b>The record:</b> number 2 in the birth register of Tarczyn, 1908. He was born on 24 January in the Russian calendar, which is 6 February 1908, at five in the morning.</li>
+<li><b>The father:</b> "Henoch Markuza, merchant, aged 27, living in Tarczyn". <b>The mother:</b> Chaya Perla née Racimor, aged 27.</li>
+<li><b>A note in the record:</b> "the declarant said that he cannot read or write", meaning in Russian, and therefore did not sign. In 1904 Henoch signed himself, so this probably refers to writing in Russian.</li>
+<li><b>What is known about him:</b> a son the family had not known about. He has no death record in Tarczyn in 1908–1913, and no other document about him was found.</li>
+</ul>
+<figure><img alt="Birth record of Chaim Pelta Markuza, Tarczyn 1908" height="1187" loading="lazy" src="img/en/birth-1908-chaim.jpg" tabindex="0" width="1700"/><figcaption>Chaim Pelta's birth record, Tarczyn 1908, record 2, marked and translated. Source: Skanoteka, collection 1400 (Tarczyn).</figcaption></figure>
+<div class="note"><b>The name Pelta:</b> this is the name of Henoch's grandfather, Pelta Markuza (see "Henoch's parents"). By Ashkenazi custom a child is named after a relative who has died, so the name also supports this link. <span class="tag c">Almost certain</span></div>
+<h3>Simcha, born 21 April 1909 <span class="tag p">Proven</span></h3>
+<ul>
+<li><b>The record:</b> number 20 in the birth register of Tarczyn, 1909. He was born on 8 April in the Russian calendar, which is 21 April 1909, at eleven in the morning.</li>
+<li><b>The father:</b> "Henoch Markuza, merchant, aged 28, living in Tarczyn". <b>The mother:</b> Chaya Perla née Racimor, aged 27.</li>
+<li><b>The witnesses in both records:</b> Avraham Levin and Chaim Yosek Samelson, the community's beadles.</li>
+</ul>
+<figure><img alt="Birth record of Simcha Markuza, Tarczyn 1909" height="1187" loading="lazy" src="img/en/birth-1909-simcha.jpg" tabindex="0" width="1700"/><figcaption>Simcha's birth record, Tarczyn 1909, record 20, marked and translated. Source: Skanoteka, collection 1400 (Tarczyn).</figcaption></figure>
+<h3>Simcha emigrates to Canada, 1930 <span class="tag p">Proven</span></h3>
+<p>The original passenger list was found on FamilySearch. Simcha sailed from Liverpool on 5 September 1930 on the ship Laurentic, and reached Quebec on 12 September (<a href="https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=paslisandborent&amp;IdNumber=5819197">Library and Archives Canada, item 5819197</a>).</p>
+<ul>
+<li><b>Who he is:</b> "MARKUZE SYMCHA", aged 21, single, born in "Torczyn", that is Tarczyn. Polish, Jewish, Polish-speaking. He paid for the journey himself.</li>
+<li><b>Occupation:</b> in Poland a <b>hatter</b>. In Canada he was listed as a farm labourer, with an employer in Yorkton, Saskatchewan.</li>
+<li><b>Papers:</b> a passport issued in Warsaw on 4 March 1930, and a visa from Danzig of 22 August 1930.</li>
+<li><b>The relative who stayed in Poland:</b> "Father – Henoch Markuze, Plac Kazimierza Wielkiego 10".</li>
+</ul>
+<figure><img alt="Passenger list to Canada 1930, line 17: Simcha Markuza" height="1775" loading="lazy" src="img/en/simcha-1930-list.jpg" tabindex="0" width="1599"/><figcaption>The passenger list, September 1930, volume 20, page 139, line 17, enlarged and translated. Source: FamilySearch, film 008399606.</figcaption></figure>
+<p>Simcha's later life in Toronto: <a href="#en-canada">pages 12 and 13</a>.</p>
+<div class="note"><b>Why this matters:</b> at this address, Kazimierz Wielki Square 10, was the textile shop of "Henoch Markuze" according to the official notice of 1925. Simcha's list <b>proves</b> that the shop owner is our Henoch, father of Simcha and Yitzchak Meir, and that in 1930 he still lived there.</div>
+<p style="font-size:15.5px;color:var(--mute)">We searched for Chaim Pelta and Simcha in other databases too: FamilySearch, Geneteka, Yad Vashem's database of names, the Warsaw Ghetto database, the Arolsen Archives and the Israel State Archives. No further record was found. After 1908 Chaim Pelta does not appear in any database.</p>
+<div class="folio">11</div>
+</div>
+</section>
+<section aria-label="Chapter 3, Simcha in Canada" class="page" id="en-canada">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>Simcha in Canada: Samuel Marcus</h2>
+<p class="lead">Simcha Markuza, Yitzchak Meir's younger brother, lived in Toronto under the name Samuel Marcus. He worked as a cutter, became a citizen in 1936, and was married to Esther (see <a href="#en-esther">page 13</a>). He died on 28 February 1983 and was buried in Toronto.</p>
+<h3>How we know it is him <span class="tag s">Confirmed by family</span></h3>
+<p>The identification was confirmed on 23 December 2026, after Asaf Markuza checked with the family. The family remembered that he was called "Simcha Bunim", and that name is written on the gravestone. The family also confirmed that the address from the newspaper, 35 Ridelle Avenue in Toronto, was his address. The documents match each other:</p>
+<div class="scroll"><table>
+<thead><tr><th></th><th>Simcha Markuza</th><th>Samuel Marcus</th></tr></thead>
+<tbody>
+<tr><td><b>Name</b></td><td>Simcha</td><td>"Simcha Bunim" (gravestone)</td></tr>
+<tr><td><b>Father</b></td><td>Henoch</td><td>"Chanoch Henech" (gravestone)</td></tr>
+<tr><td><b>Birth</b></td><td>21 April 1909, Tarczyn</td><td>8 September 1909 (gravestone), Poland (census)</td></tr>
+<tr><td><b>Arrival in Canada</b></td><td>12 September 1930, single, aged 21</td><td>1930, single, aged 21 (1931 census)</td></tr>
+<tr><td><b>Occupation</b></td><td>Hatter</td><td>Cutter (1931–1940)</td></tr>
+<tr><td><b>Naturalization</b></td><td>Probably an application of 18 November 1935</td><td>Certificate of 15 May 1936</td></tr>
+</tbody></table></div>
+<p style="font-size:15px;color:var(--mute)">The gravestone says 8 September 1909, and the birth record says 8 April in the Russian calendar (21 April). The census of 1 June 1931 says he was 21, while according to the birth record he was 22. We have not found a single document with both surnames.</p>
+<h3>The gravestone in Toronto <span class="tag p">Proven</span></h3>
+<p>Simcha and Esther are buried side by side in Bathurst Lawn cemetery, in the section of the Torah Emeth congregation, row C, grave 45 (<a href="https://www.findagrave.com/memorial/287559092/samuel-marcus">Find a Grave</a>). The gravestone says "Reb Simcha Bunim son of Reb Chanoch Henech", and beside him "Esther Feigel daughter of Dov ha-Levi", 1910–1985. Both are described as parents and grandparents, so they had children and grandchildren.</p>
+<h3>1931: lodger and cutter in Toronto <span class="tag s">Strong hypothesis</span></h3>
+<p>In the census of 1 June 1931, less than a year after the voyage, Sam Marcus is listed at 164 Huron Street in Toronto. He is single, aged 21, a Yiddish-speaking Jew born in Poland who arrived in 1930. He lived as a lodger and worked as a cutter in a dress shop. So, if this is him, he was already using the name Marcus.</p>
+<p>In the same house, on the next line, lived another lodger from Poland: Abie Trumbetzky, a waiter aged 30. The name is very similar to Esther's maiden name as it appears on her passenger list (<a href="#en-esther">page 13</a>). He may have been a relative of hers, and they may have met through him. <span class="tag h">Hypothesis</span></p>
+<figure><img alt="Sam Marcus in the Census of Canada, Toronto 1931" height="955" loading="lazy" src="img/en/census-1931-sam-ann.jpg" tabindex="0" width="1700"/><figcaption>Census of Canada 1931, Toronto, line 3, marked and translated. Source: Library and Archives Canada, via FamilySearch.</figcaption></figure>
+<h3>1935–1936: naturalization <span class="tag s">Strong hypothesis</span></h3>
+<p>Beside the name of Simcha <b>Markuza</b> on the 1930 passenger list, a handwritten note was added that we read as "Appl. Nat. Nov. 18/35", probably an application for naturalization of 18 November 1935.</p>
+<figure><img alt="The note about the naturalization application beside Simcha Markuza's name" height="415" loading="lazy" src="img/en/simcha-1930-note-ann.jpg" tabindex="0" width="1700"/><figcaption>Enlargement from the passenger list on the previous page, marked and translated. Source: FamilySearch, film 008399606.</figcaption></figure>
+<p>About half a year later, on 15 May 1936, Samuel <b>Marcus</b>, a cutter from Poland living in Toronto, received a certificate of citizenship. In Canada's naturalization lists we found no Markuze at all, and he is the only Samuel Marcus from Poland. It is therefore likely that both entries are of the same man.</p>
+<figure><img alt="Samuel Marcus in Canada's naturalization list, May 1936" height="773" loading="lazy" src="img/en/natur-1936-samuel-ann.jpg" tabindex="0" width="1700"/><figcaption>List of naturalized persons, May 1936, marked and translated. Source: Canada Gazette, 29 August 1936, p. 647, Library and Archives Canada, item 307684.</figcaption></figure>
+<div class="folio">12</div>
+</div>
+</section>
+<section aria-label="Chapter 3, Esther and life in Toronto" class="page" id="en-esther">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>Esther and life in Toronto</h2>
+<p class="lead">Esther Feigel, Simcha's wife, née Trembecki, came to Canada in 1927 from the town of Chmielnik in Poland. The couple lived in Toronto to the end of their lives, and were active in the Torah Emeth synagogue. Simcha was probably also active in the Eitz Chaim Schools.</p>
+<h3>1927: Esther arrives in Canada <span class="tag p">Proven</span></h3>
+<p>On 10 April 1927 Estera Fajgla Trembecka, a single Jewish woman from Chmielnik, arrived at the port of Halifax on her way to her uncle in Toronto. This is what the passenger list says. The relative listed in Poland is her parent, Berek Trembecki.</p>
+<p><b>How we know she is Simcha's wife:</b> the shared gravestone says "Esther Feigel daughter of Dov ha-Levi". Both first names are identical, and Berek is a Yiddish form of the name Dov. The family knows that Simcha's wife was called Esther, and Simcha's side also confirmed that her maiden name was Trembecki and that she came from Chmielnik. <span class="tag s">Confirmed by family</span></p>
+<p style="font-size:15px;color:var(--mute)">According to the list she was born in about 1907, and the gravestone says 1910.</p>
+<figure><img alt="Estera Fajgla Trembecka in the passenger list to Canada, 1927" height="1080" loading="lazy" src="img/en/esther-1927-list-ann.jpg" tabindex="0" width="1700"/><figcaption>Passenger list of the ship Regina, April 1927, volume 6, page 154, line 26, marked and translated. The picture is composed of strips from the same page. Source: Library and Archives Canada, item 5695648.</figcaption></figure>
+<h3>1936: Esther Marcus is naturalized <span class="tag h">Hypothesis</span></h3>
+<p>On 19 December 1936 Esther Marcus from Poland was naturalized in Toronto, in a series meant for women whose husbands were already naturalized. This is probably Esther, his wife. The husband's name is not written, and in the same year another Marcus from Poland, Morris, was naturalized in Toronto, so this is only a <span class="tag h">Hypothesis</span>. If it is her, they married between June 1931 and December 1936.</p>
+<figure><img alt="Esther Marcus in Canada's naturalization list, December 1936" height="625" loading="lazy" src="img/en/natur-1936-esther-ann.jpg" tabindex="0" width="1700"/><figcaption>List of naturalized persons, December 1936, marked and translated. Source: Canada Gazette, p. 2976, Library and Archives Canada, item 325010.</figcaption></figure>
+<h3>1934–1940: cutter at Royal Knitting <span class="tag s">Strong hypothesis</span></h3>
+<p>The Toronto directories of 1934, 1937 and 1940 list Samuel (or Sam) Marcus, cutter at the Royal Knitting factory, at 248 Major Street. So he worked at the same place and lived at the same address for at least six years.</p>
+<figure><img alt="Samuel Marcus in the Toronto directories, 1934 and 1940" height="968" loading="lazy" src="img/en/directories-1934-1940-ann.jpg" tabindex="0" width="1700"/><figcaption>Toronto directories, 1934 (page 965) and 1940 (page 872), marked and translated. Source: Might’s Greater Toronto City Directory, archive.org.</figcaption></figure>
+<figure><img alt="Samuel Marcus in the Toronto directory of 1937" height="601" loading="lazy" src="img/en/directory-1937-samuel-ann.jpg" tabindex="0" width="1700"/><figcaption>Toronto directory 1937, page 855, marked and translated. Source: Might’s Greater Toronto City Directory, <a href="https://archive.org/details/torontocitydirectory1937">archive.org</a>.</figcaption></figure>
+<h3>1960–1965: the Torah Emeth synagogue <span class="tag s">Strong hypothesis</span></h3>
+<p>In the spring of 1960 "Mrs. S. Marcus, 35 Ridelle" hosted the spring tea of the women's organization of the Torah Emeth congregation. The address is the couple's, and the family confirmed it, so Mrs. Marcus is Esther.</p>
+<figure><img alt="Notice of a tea at Mrs. Marcus's home, Canadian Jewish News 1960" height="471" loading="lazy" src="img/en/cjn-1960-tea-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1960/04/22/01/page/5/">Canadian Jewish News, 22 April 1960, page 5</a>, marked and translated. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<p>In September of that year S. Marcus is listed on the synagogue's house committee.</p>
+<figure><img alt="S. Marcus on the house committee of Torah Emeth, 1960" height="831" loading="lazy" src="img/en/cjn-1960-house-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1960/09/21/01/page/5/">Canadian Jewish News, 21 September 1960, page 5</a>, marked and translated. The picture is composed of three parts of the same article. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<p>In June 1965 the president of the congregation wrote about its history. He mentioned "Mr. Sam Marcus" among the founding members, without whose efforts and financial support the congregation could not have continued. On the same page S. Marcus also appears on the reception committee for Koussevitzky. No address is given there, but Esther was active in the same congregation, and both are buried in its section.</p>
+<figure><img alt="Sam Marcus among the founders of the Torah Emeth congregation, Canadian Jewish News 1965" height="794" loading="lazy" src="img/en/cjn-1965-founders-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1965/06/11/01/page/6/">Canadian Jewish News, 11 June 1965, page 6</a>, marked and translated. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<h3>1963–1968: the Eitz Chaim Schools <span class="tag s">Strong hypothesis</span></h3>
+<p>In the 1960s Samuel Marcus appears again and again as active in Jewish education in Toronto. In 1963 he was on the committee of the emergency campaign of the Eitz Chaim Schools. In 1966 he was one of three chairmen for tuition fees and a member of the board of directors, and in 1968 he was again a candidate for the board. The news items give no address, but the events of 1963 and 1968 were held at Torah Emeth, the couple's synagogue.</p>
+<figure><img alt="Samuel Marcus on the campaign committee of Eitz Chaim, 1963" height="557" loading="lazy" src="img/en/cjn-1963-campaign-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1963/01/11/01/page/2/">Canadian Jewish News, 11 January 1963, page 2</a>, marked and translated. The picture is composed of two parts of the same page. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<figure><img alt="Sam Marcus among the officers of Eitz Chaim, 1966" height="1054" loading="lazy" src="img/en/cjn-1966-officers-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1966/02/04/01/page/6/">Canadian Jewish News, 4 February 1966, page 6</a>, marked and translated. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<figure><img alt="Samuel Marcus in the list of candidates for the Eitz Chaim board, 1968" height="1032" loading="lazy" src="img/en/cjn-1968-board-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1968/01/26/01/page/3/">Canadian Jewish News, 26 January 1968, page 3</a>, marked and translated. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<p>In February 1965 S. Marcus is also listed on the executive committee of the Committee for Torah Education in Toronto, which raised money to keep open a Talmud Torah for children from less well-off families.</p>
+<figure><img alt="S. Marcus in the Committee for Torah Education in Toronto, 1965" height="838" loading="lazy" src="img/en/cjn-1965-education-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1965/02/12/01/page/9/">Canadian Jewish News, 12 February 1965, page 9</a>, marked and translated. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<h3>1965–1986: 35 Ridelle Avenue <span class="tag p">Proven</span></h3>
+<p>On 24 September 1965 "Mr. and Mrs. Samuel Marcus and family" sent Rosh Hashanah greetings in the Canadian Jewish News, from the address 35 Ridelle Avenue in Toronto. The death notices of Samuel (10 March 1983) and of Esther (9 January 1986) give the same address, and the dates of death in them are identical to those on the gravestone. This proves that the couple in the newspaper is the couple on the gravestone. The family confirmed that this was Simcha's address.</p>
+<figure><img alt="Greeting and death notices of the Marcus family, Canadian Jewish News" height="900" loading="lazy" src="img/en/cjn-marcus-ann.jpg" tabindex="0" width="1700"/><figcaption>Greeting from 1965 and the death notices from 1983 and 1986, marked and translated. Source: Canadian Jewish News, Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<h3>The unveiling of the gravestone, 6 November 1983 <span class="tag p">Proven</span></h3>
+<p>In the newspaper of 3 November 1983 relatives and friends were invited to the unveiling of Samuel Marcus's gravestone, at Bathurst Lawn cemetery, in the Torah Emeth section (46A). This is the section where the gravestone stands.</p>
+<figure><img alt="Notice of the unveiling of Samuel Marcus's gravestone, 1983" height="692" loading="lazy" src="img/en/cjn-1983-unveiling-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/canadianjewishnews/1983/11/03/01/page/51/">Canadian Jewish News, 3 November 1983, page 51</a>, marked and translated. Source: Historical Jewish Press, National Library of Israel.</figcaption></figure>
+<div class="folio">13</div>
+</div>
+</section>
+
+<section aria-label="Chapter 3, the cloth shops" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>Henoch, the textile merchant from Warsaw</h2>
+<p class="lead">Everything we found about Henoch in Warsaw is connected to the cloth trade, in the streets of the northern Jewish quarter. In the official notices his businesses are listed in the branch "towary manufakturowe", meaning factory-made cloth and fabrics (in Yiddish: "manufaktur").</p>
+<ol class="tl">
+<li><span class="y">1900–1909</span>Henoch is listed as a merchant in the birth records of his children, in Tarczyn and in Warsaw. <span class="tag p">Proven</span><small>Tarczyn records 1900, 1904, 1908, 1909; Warsaw, district VI, 1902, record 140</small><div class="duo">
+<figure><img alt="Birth record of Israel Markuza, Tarczyn 1900" data-full="img/israel-birth-1900-scan.jpg" height="665" loading="lazy" src="img/en/israel-birth-1900.jpg" tabindex="0" width="1700"/><figcaption>1900, Tarczyn, Israel. Line 3: "merchant".</figcaption></figure>
+<figure><img alt="Birth record 140, Warsaw district VI, 1902: Henoch Markuza's daughter" data-full="img/birth-1901-ginda.jpg" height="973" loading="lazy" src="img/en/birth-1901-ginda-ann.jpg" tabindex="0" width="1700"/><figcaption>1902, Warsaw, Ginda Machla. Line 3: "merchant".</figcaption></figure>
+<figure><img alt="Birth record of Yitzchak Meir Markuza, Tarczyn 1904" data-full="img/birth-1904-scan.jpg" height="1069" loading="lazy" src="img/en/birth-1904.jpg" tabindex="0" width="1800"/><figcaption>1904, Tarczyn, Yitzchak Meir. Line 3: "merchant".</figcaption></figure>
+<figure><img alt="Birth record of Chaim Pelta Markuza, Tarczyn 1908" height="1187" loading="lazy" src="img/en/birth-1908-chaim.jpg" tabindex="0" width="1700"/><figcaption>1908, Tarczyn, Chaim Pelta. Line 3: "merchant".</figcaption></figure>
+<figure><img alt="Birth record of Simcha Markuza, Tarczyn 1909" height="1187" loading="lazy" src="img/en/birth-1909-simcha.jpg" tabindex="0" width="1700"/><figcaption>1909, Tarczyn, Simcha. Line 3: "merchant".</figcaption></figure>
+</div>
+</li>
+<li class="hy"><span class="y">1909–1914</span>"Markuzy Sz., Twarda 10, t. łokc.": a merchant of cloth sold by length, at 10 Twarda Street. This is <b>not Henoch</b>. Official notices from 1928 and 1930 show that the trader at Twarda 10 was Jakób-Szulim Markuzy, Yaakov Shulim, perhaps Henoch's brother (<a href="#en-yaakov">page 16</a>).<small>Warsaw's trade almanac (Kalendarz Informacyjno-Encyklopedyczny), 1913, p. 737</small><figure><img alt="The entry of Markuzy Sz. at Twarda 10, 1913" height="468" loading="lazy" src="img/kal-1913.jpg" tabindex="0" width="1568"/><figcaption>1913: "Markuzy Sz., Twarda 10", cloth merchant. This is not Henoch but Yaakov Shulim, perhaps his brother.</figcaption></figure>
+</li>
+<li id="en-witness-1913"><span class="y">1913</span>Henoch is a witness in three birth records in district VI of Warsaw (records 242–244, 20 August 1913, three children of the same father): "Геноха Маркузе", aged 33, merchant, living in house 5654, signed "Г. Маркузе". The age roughly fits our Henoch. This is the first evidence that Henoch himself lived in Warsaw in 1913. <span class="tag p">Proven</span><small>Birth registers of Warsaw, district VI, 1913, collection 72/200 (szukajwarchiwach)</small><figure><img alt="Birth record 242, Warsaw district VI, 1913, in which Henoch Markuza is a witness" data-full="img/witness-1913-242.jpg" height="897" loading="lazy" src="img/en/witness-1913-242-ann.jpg" tabindex="0" width="1700"/><figcaption>1913: birth record 242, district VI in Warsaw, marked and translated. Henoch is the first witness. Click to open the scan. Source: szukajwarchiwach, collection 72/200, unit 12482112, scan 61.</figcaption></figure>
+<figure><img alt="The signatures at the end of record 242, including Г. Маркузе" height="140" loading="lazy" src="img/witness-1913-242-sig.jpg" tabindex="0" width="1120"/><figcaption>The signatures at the end of the record: the girl's father; <b>"Г. Маркузе"</b> (G. Markuze, Henoch's own signature); and the second witness, Glander.</figcaption></figure>
+</li>
+<li id="en-house-5654"><span class="y">1915</span>Identifying house 5654: the list of houses in Warsaw says "Plac Witkowskiego, od Siennej do Wroniej: 8, 10 — 5654 — Bachrach bracia". So house 5654 is <b>Witkowski Square 8–10</b>, between Sienna and Wronia Streets, and the owners were the Bachrach brothers. Henoch probably lived there as a tenant. <span class="tag p">Proven</span> Later the square was renamed <b>Kazimierz Wielki Square</b>, and the house kept the number 5654 (<a href="#en-square-1930">1930 directory</a>). <span class="tag p">Proven</span> The change was in 1921, according to Polish Wikipedia. For what this means see <a href="#en-same-address">"One address, 1913–1930"</a> below. The square no longer exists: in 1948–1950 the "House of the Polish Word" (Dom Słowa Polskiego) was built in its place. <small>Kalendarz Informacyjno-Encyklopedyczny na Rok Zwyczajny 1915, "Taryfa posesyj", p. 46 (the digital library of Łódź, Cybra); the change of name: Polish Wikipedia, entry for Wronia Street</small><figure><img alt="List of houses on Witkowski Square from the 1915 almanac, with house 5654" data-full="img/kal-1915-5654.jpg" height="561" loading="lazy" src="img/en/kal-1915-5654-ann.jpg" tabindex="0" width="1700"/><figcaption>1915: the list of houses on Witkowski Square, marked and translated. House 5654 is houses 8 and 10. <span class="tag p">Proven</span></figcaption></figure>
+<figure><img alt="Map of Warsaw from 1914 with Witkowski Square marked" height="610" loading="lazy" src="img/map-1914-witkowskiego.jpg" tabindex="0" width="960"/><figcaption><b>Where it was:</b> a map of Warsaw from 1914 (Baedeker guide, public domain). The red circle marks "Plac Witkowskiego", Witkowski Square, at the western edge of the city centre, near Towarowa Street and near Sienna and Złota. <span class="tag p">Proven</span> Henoch lived here in 1913 (see <a href="#en-same-address">"One address"</a>). The square no longer exists: in 1948–1950 the Dom Słowa Polskiego complex was built on it, between Towarowa and Miedziana Streets. Source: Baedeker 1914, Warschau I (Wikimedia Commons).</figcaption></figure>
+</li>
+<li id="en-gesia-5"><span class="y">1920–1921</span>The company "Henoch Markuze, Pinches-Dawid Kagan i S-ka" at Gęsia 5, which dealt in textiles. The partners were Henoch Markuza, Simcha Bursztyn, David-Pinchas Kagan and Chaim Osias, all of Warsaw. The company operated from 27 March 1920. <span class="tag p">Proven</span><small>Public notices (Obwieszczenia Publiczne) X 379, 27 April 1921, p. 22</small><figure><img alt="The public notice of 1921 about the textile partnership at Gęsia 5" height="411" loading="lazy" src="img/obw-1921.jpg" tabindex="0" width="1568"/><figcaption>1921: the official notice of the partnership "Henoch Markuze, Pinches-Dawid Kagan i S-ka", Gęsia 5. <b>Translation:</b> "X 379. Henoch Markuze, Pinchas-David Kagan and Co., in Warsaw, 5 Gęsia Street. Trade in cloth. The partners: Henoch Markuze, Simcha Bursztyn, David-Pinchas Kagan, Chaim Osias, all in Warsaw. General partnership (spółka firmowa), began operating on 27 March 1920".</figcaption></figure>
+</li>
+<li><span class="y">1923–1926</span>The partnership "J. Pinkert i H. Markuze", trade in fabrics (handel towarami manufakturowymi). Who J. Pinkert was is still unknown. <span class="tag p">Proven</span> This file and the 1925 notice about the shop at Kazimierz Wielki Square 10 have the same number in the trade register, XVIII 367. So this is probably the same company: Pinkert left it in about 1924–1925, and Henoch carried on alone. <span class="tag s">Strong hypothesis</span><small>Registration file RHA XVIII 367, Warsaw District Court, collection 72/639, reference 14.8/3259 (according to the reply of the Warsaw archive, 14 December 2026)</small> <small><b>No image.</b> We have not yet seen the file itself. The details are from the Warsaw archive's letter.</small></li>
+<li id="en-shop-1924"><span class="y">1924–1925</span>"Henoch Markuze w Warszawie, pl. Kazimierza Wielkiego 10": a textile shop owned by Henoch alone, in existence since 1924. <span class="tag p">Proven</span><small>Public notices XVIII 367, 27 June 1925, p. 27</small><figure><img alt="The public notice of 1925 about the textile shop at Kazimierz Wielki Square 10" height="349" loading="lazy" src="img/obw-1925.jpg" tabindex="0" width="1568"/><figcaption>1925: the official notice of Henoch's shop at Kazimierz Wielki Square 10. <b>Translation:</b> "XVIII 367. Henoch Markuze in Warsaw, Kazimierz Wielki Square 10. Trade in cloth. In existence since 1924. Owner: Henoch Markuze of Warsaw".</figcaption></figure>
+<div class="duo">
+<figure><img alt="The covered market on Kazimierz Wielki Square, before 1939" height="631" loading="lazy" src="img/hale-kazimierza.jpg" tabindex="0" width="966"/><figcaption>The covered market halls on Kazimierz Wielki Square, before 1939. The square was a place of market and trade, which explains why a textile merchant opened a shop there. The picture is assigned to the square according to its caption on Wikimedia Commons. <span class="tag s">Strong hypothesis</span> Source: Wikimedia Commons, "Hale na placu Kazimierza Wielkiego w Warszawie", photographer unknown, public domain.</figcaption></figure>
+<figure><img alt="The south side of Kazimierz Wielki Square, 1938" height="626" loading="lazy" src="img/kazimierza-1938.jpg" tabindex="0" width="463"/><figcaption>The south side of the square in 1938: houses 3, 5 and 7, the fence of house 9, and houses 11 and 13 at the corner of Wronia. <span class="tag p">Proven</span> Henoch's houses 8–10 are not seen in the picture. The even numbers were probably on the other side of the square, and we have not yet found a picture of them. <span class="tag h">Hypothesis</span> Source: <a href="https://www.warszawa1939.pl/widok/kazimierza-a">warszawa1939.pl</a> (photo by Referat Gabarytów, Warsaw archive).</figcaption></figure>
+</div>
+</li>
+<li><span class="y">1930</span>The owner of Pawia 36 is "Markuze Enoch" (<a href="#en-pawia36">page 15</a>). <span class="tag s">Strong hypothesis</span><small>"All Warsaw" directory 1930</small><figure><img alt="All Warsaw directory 1930, list of house owners on Pawia Street" height="1204" loading="lazy" src="img/cala-1930.jpg" tabindex="0" width="1365"/><figcaption>The marked line: house 36, owner Markuze Enoch. The full explanation is on page 15.</figcaption></figure>
+</li>
+<li id="en-simcha-father-1930"><span class="y">1930</span>The passenger list of his son Simcha says: "Father, Henoch Markuze, Kazimierz Wielki Square 10". This is the address of the shop from 1925, so it <b>proves</b> that the shop owner is our Henoch. <span class="tag p">Proven</span><small>Passenger list to Canada, September 1930</small><figure><img alt="Passenger list to Canada 1930, line 17: Simcha Markuza" height="1775" loading="lazy" src="img/en/simcha-1930-list.jpg" tabindex="0" width="1599"/><figcaption>The passenger list, September 1930, line 17. In the table in the picture, "Relative in home country": father, Henoch Markuze, Kazimierz Wielki Square 10. Source: FamilySearch, film 008399606.</figcaption></figure>
+</li>
+<li id="en-square-1930"><span class="y">1930</span>In the "All Warsaw" directory, Kazimierz Wielki Square 10 is listed with mortgage number 5654. This is the same number as the house where Henoch lived in 1913. <span class="tag p">Proven</span><small>"All Warsaw" directory (Cała Warszawa) 1930, section VI, p. 39</small><figure><img alt="All Warsaw directory 1930, list of houses on Kazimierz Wielki Square, house 10 with mortgage number 5654" data-full="img/cala-1930-5654.jpg" height="597" loading="lazy" src="img/en/cala-1930-5654-ann.jpg" tabindex="0" width="1700"/><figcaption>1930: the same square under its new name, marked and translated. House 10 has mortgage number 5654, Henoch's house from 1913. <span class="tag p">Proven</span></figcaption></figure>
+</li>
+<li id="en-ger-1930"><span class="y">1930</span><b>Ch. Markuze at the Ger study house.</b> <span class="tag s">Strong hypothesis</span> A list of donors from the study house of the Ger Hasidim at Żelazna 57 includes "Ch. Markuze". This is probably Henoch (in Hebrew and Yiddish his name begins with the letter <bdi lang="he">ח</bdi>, "Ch"): in the newspapers, directories and databases we checked, no other man named Markuza from Warsaw whose name begins with <bdi lang="he">ח</bdi> was found outside his family. This is a hint of his connection to the Ger Hasidim, which also fits the names of his sons (<a href="#en-names">page 10</a>). It is not yet proven, because it could be his son Chaim Pelta, who was then 22.<figure><img alt="List of donors at the Ger study house, Ch. Markuze, 1930" height="1238" loading="lazy" src="img/en/ger-1930-ann.jpg" tabindex="0" width="1700"/><figcaption>The list of donors, June 1930, marked and translated. Source: <a href="https://www.nli.org.il/en/newspapers/?a=d&amp;d=dosyudishetogblat19300606-01.2.58">National Library of Israel</a>.</figcaption></figure>
+</li>
+<li class="hy" id="en-gesia-7"><span class="y">1937–1938</span>The fabric shop "<bdi lang="he">מארקוזע און אייזענבערג</bdi>" (Markuze and Eisenberg) at Gęsia 7 closed in early 1938. According to the newspaper, "the firm existed for a short time". <b>Gęsia 7 and Gęsia 5 are two different addresses:</b> Henoch's company of 1920 was <a href="#en-gesia-5">at Gęsia 5</a>, and this shop at Gęsia 7. <span class="tag p">Proven</span> The same news item also mentions Gęsia 5, but for other shops. The article gives no first name. The official gazette Monitor Polski of 10 March 1938 also mentions the company "Markuze i Ejzenberg": it received a bill for 100 zloty dated 15 August 1937, and the bill was lost (the two pictures below). <span class="tag p">Proven</span> There too no first name is given, so it is not yet known whether this is Henoch. <span class="tag h">Hypothesis</span><small>Naye Folkstsaytung, 5 January 1938 (<a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">National Library of Israel</a>); Monitor Polski nr 56, 10 March 1938, p. 6 (Polona)</small><figure><img alt="Yiddish news item of 5 January 1938 on the closing of Markuze and Eisenberg at Gęsia 7" data-full="img/folkstsaytung-1938.jpg" height="601" loading="lazy" src="img/en/folkstsaytung-1938-ann.jpg" tabindex="0" width="1700"/><figcaption>5 January 1938: the item in the Yiddish newspaper about the closing of the shop, marked and translated. The company name and address <span class="tag p">Proven</span>; who the Markuze in the company was is <b>unknown</b>. Source: <a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">National Library of Israel</a></figcaption></figure>
+<figure><img alt="Court notice in Monitor Polski 1938 about a bill of Markuze i Ejzenberg" data-full="img/monitor-1938-ejzenberg.jpg" height="755" loading="lazy" src="img/en/monitor-1938-ejzenberg-ann.jpg" tabindex="0" width="1700"/><figcaption>1937–1938: the court notice about a lost bill, in which the company "Markuze i Ejzenberg" appears, marked and translated. The company name and dates <span class="tag p">Proven</span>; who the Markuze in the company was is <b>unknown</b></figcaption></figure>
+</li>
+</ol>
+<div class="note" id="en-same-address"><b>One address, 1913–1930.</b> Four separate documents point to the same place: (1) <a href="#en-witness-1913">In 1913</a> Henoch lived in house 5654, which is Witkowski Square 8–10. <span class="tag p">Proven</span> (2) <a href="#en-shop-1924">In 1924</a> his shop opened at Kazimierz Wielki Square 10, which is the new name of the same square. <span class="tag p">Proven</span> (3) <a href="#en-simcha-father-1930">In 1930</a> Simcha gave his father's address as this one. <span class="tag p">Proven</span> (4) <a href="#en-square-1930">In 1930</a>, in the "All Warsaw" directory, Kazimierz Wielki Square 10 is listed with <b>the same mortgage number, 5654</b>. <span class="tag p">Proven</span> So number 10 of the 1920s is exactly the same property as the house of 1913, and the concern that the numbers were changed in 1921 no longer stands. It follows that Henoch probably lived and traded in the same building for at least 17 years, from 1913 to 1930. This is the firmest anchor we have in his life in Warsaw. <span class="tag s">Strong hypothesis</span> (It is not possible to separate completely between flat and shop in the same building.)<br/><b>The building itself:</b> Henoch was not the owner. In 1915 the house belonged to the Bachrach brothers, and in 1930 probably to "M. Kochanowicz" (read from blurred print). <span class="tag s">Strong hypothesis</span> The square was a market square, and at its end (number 14) stood the municipal market halls. <span class="tag p">Proven</span> After the war the square disappeared, and in 1948–1950 the Dom Słowa Polskiego complex was built in its place.</div>
+<p><b>What are the witness records?</b> In Warsaw of that time, when a Jewish baby was born, the father went to the registrar with two witnesses, and each birth was written in a book as a numbered record. On 20 August 1913 a carter named Shevna-Zalman Herzenberg came to the registrar of district VI and registered three of his children on the same day (records 242–244). <span class="tag p">Proven</span> He was probably registering several children late and all at once, which was common then; the girl in record 242, for example, was born already in 1906. <span class="tag s">Strong hypothesis</span> <b>These are not children of the Markuza family.</b> Henoch was the first witness in all three records, and later that year again in record 330. Herzenberg was probably a neighbour or acquaintance, and there is no sign that he was a relative. <b>Why this matters:</b> this is the proof that Henoch himself lived in Warsaw in 1913, and his address was identified through the house number in the records (see above).</p>
+<ul>
+<li><b>The partner Simcha Bursztyn:</b> the name "Simcha" is the same as that of Henoch's younger son. It may be a coincidence, or he may be a relative. <span class="tag h">Hypothesis</span></li>
+<li><b>The son was in the trade too:</b> Simcha is listed in 1930 as a hatter, so he too worked in the clothing field.</li>
+<li><b>Another business with the family name:</b> a Warsaw directory from the same period lists the trading house "Markuze, Kirszrot i Sp." at 4 Moniuszki Street. It has no proven link to Henoch.</li>
+<li><b>What followed in Israel:</b> the family stayed in the trade. Yitzchak Meir had a knitwear factory in Tel Aviv, on Nahalat Binyamin Street.</li>
+</ul>
+<div class="folio">14</div>
+</div>
+</section>
+<section aria-label="Chapter 3, Pawia 36" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2 id="en-pawia36">The house at 36 Pawia Street</h2>
+<p class="lead">The "All Warsaw" directory of 1930 lists "Markuze Enoch" as the owner of the house at 36 Pawia Street. "Enoch" is the Polish form of Henoch. <span class="tag s">Strong hypothesis</span></p>
+<figure><img alt="All Warsaw directory 1930, list of house owners on Pawia Street" height="1204" loading="lazy" src="img/cala-1930.jpg" tabindex="0" width="1365"/><figcaption>"All Warsaw" (Cała Warszawa), 1930, section VI, p. 71. The marked line: house number 36, mortgage number 6770, owner Markuze Enoch.</figcaption></figure>
+<figure><img alt="All Warsaw 1930, 1 Lubeckiego Street, Henoch Merkuze" height="522" loading="lazy" src="img/en/lubeckiego-1930-ann.jpg" tabindex="0" width="1700"/><figcaption>"All Warsaw" 1930, section VI, p. 49: the same mortgage number, 6770, at 1 Lubeckiego Street, in the name of Henoch Merkuze, marked and translated. Source: <a href="https://polona.pl/item-view/561522ae-6433-47d3-a015-ef31bd125a69?page=135">Polona</a>.</figcaption></figure>
+<ul>
+<li><b>When the house was bought:</b> in 1915 and also in 1919 Ruchla Palister is listed as the owner of Pawia 36 (the same mortgage number, 6770). <span class="tag p">Proven</span> So "Markuze Enoch" bought the house roughly between 1919 and 1930.</li>
+<li><b>The public auction:</b> in August 1917 it was announced that the property would be sold on 26 January 1918, because of arrears in repaying the loan. <span class="tag p">Proven</span> It is not known whether it was sold. Palister's name still appeared in 1919.</li>
+<li><b>Why this is probably our Henoch:</b> the name, the trade and the quarter fit. In the same directory, at 1 Lubeckiego Street (ul. Lubeckiego), "Henoch Merkuze" is listed with the same mortgage number, 6770. So this is the same property at two addresses, and the same owner is called once Enoch and once Henoch, as our Henoch is called in other documents. Even so, there is still no document that explicitly connects the owner of the house to our Henoch. <span class="tag s">Strong hypothesis</span></li>
+<li><b>The mortgage book:</b> book number 6770 will show when Henoch bought the house and what became of it. The book is in the State Archive in Warsaw, and we have asked for a scan.</li>
+<li><b>The building:</b> during the ghetto period the building had at least 37 flats. Tova Milrad lived in flat 15 from 1930, so she was probably Henoch's tenant. In 1942 a kitchen serving midday meals operated in flat 12. The street was destroyed in 1943–1944. (Source: <a href="https://getto.pl">Warsaw Ghetto database, getto.pl</a>)</li>
+</ul>
+<figure><img alt="List of houses on Pawia Street from the 1915 almanac, house 36" data-full="img/pawia-1915.jpg" height="735" loading="lazy" src="img/en/pawia-1915-ann.jpg" tabindex="0" width="1700"/><figcaption>1915: Pawia Street, marked and translated. In 1915 house 36 still belonged to Ruchla Palister. <span class="tag p">Proven</span></figcaption></figure>
+<figure><img alt="Notice of the public auction of property 6770, 1917" height="516" loading="lazy" src="img/en/auction-1917-ann.jpg" tabindex="0" width="1700"/><figcaption>1917: the notice of the public auction, marked and translated. Source: <a href="https://polona.pl/item-view/59b07b3c-eb83-4a76-a25d-b1a9a827d86d?page=5">Polona</a>.</figcaption></figure>
+<figure><img alt="List of houses on Pawia Street, 1919, house 36" height="423" loading="lazy" src="img/en/pawia-1919-ann.jpg" tabindex="0" width="1700"/><figcaption>1919: house 36 is still listed in the name of Ruchla Palister, marked and translated. Source: <a href="https://polona.pl/item-view/b374e733-9145-40e3-ba62-84df95d02ceb?page=496">Polona</a>.</figcaption></figure>
+<figure><img alt="Pawia Street during the ghetto period" height="966" loading="lazy" src="img/pawia.jpg" tabindex="0" width="1290"/><figcaption>Pawia Street during the war, the side with the even numbers (<a href="https://www.warszawa1939.pl/widok/pawia-0">warszawa1939.pl</a>). According to the caption on the website, house 36 is the last before the corner. The marking is approximate.</figcaption></figure>
+<div class="folio">15</div>
+</div>
+</section>
+<section aria-label="Chapter 3, Henoch's parents" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>Henoch's parents: Mordechai Leib and Ginda Michla</h2>
+<p class="lead">The marriage record proves that Henoch's parents were called Mordechai Leib and Ginda Michla, and that in 1899 they lived in Warsaw. <span class="tag p">Proven</span> There were two men named Mordechai Leib Markuza in Warsaw, and one of them, Mordechai Lewek, is almost certainly the father. On another possibility, Mordechai Meir, see <a href="#en-yaakov">the end of the page</a>.</p>
+<h3 id="en-graph">Who is connected to whom, and which document shows it</h3>
+<p>Each box is a person, and each line is a link between parent and child. Beside the line is written what it rests on. Solid line: proven. Dashed line: almost certain.</p>
+<div class="rg">
+<div class="n"><b>Mordechai Shaya</b><small>Born about 1778 · his wife Sheindla</small></div>
+<div class="e c"><span class="tag c">Almost certain</span><ul>
+<li><b>Birth index, 1830:</b> Pelta, born 1 December 1827, son of Mordechai Shaya and Sheindla. <span class="tag h">Index only</span></li>
+<li><b>The record before his in the same book:</b> his sister Sarah, with the same parents. Hers we read in the scan (<a href="#en-birth-1820">page 18</a>)</li>
+<li><b>The gravestone and the database:</b> Chaim Paltiel, son of Mordechai. <span class="tag p">Proven</span> The database team read the father's name on the stone (<a href="#en-generations">page 18</a>)</li>
+<li><b>Why it is not proven:</b> the page with Pelta's record is missing from the scans, and we have only the line in the index</li></ul></div>
+<div class="n"><b>Pelta (Chaim Paltiel)</b><small>Born 1827, died probably between 1905 and 1908 · his wife Sarah</small></div>
+<div class="e"><span class="tag p">Proven</span><ul>
+<li><b>Birth record, 1847:</b> Mordechai Lewek, son of Pelta and Sarah (<a href="#en-birth-1847">the scan</a>)</li>
+<li><b>The gravestone and the database, 1911:</b> Mordechai Arie, son of Chaim Paltiel (<a href="#en-stone-1911">the picture</a>)</li>
+<li><b>Death index, 1911:</b> Mordechai Lewek Markus, son of Pelta and Sarah, one day before the date on the gravestone. So Mordechai Lewek and Mordechai Arie are almost certainly the same man. <span class="tag h">Index only</span></li></ul></div>
+<div class="two">
+<div class="n"><b>Mordechai Arie (Leib, Lewek)</b><small>Born 1847, died 1911</small></div>
+<div class="n"><b>Hinda Michla (Ginda)</b><small>née Szydłower · born about 1846, died 11 January 1901</small></div>
+</div>
+<div class="m"><b>Married couple:</b> <span class="tag p">Proven</span> Her gravestone says that she is the wife of Reb Mordechai Arie Markuza. In her death record too the husband is Mordechai, and the maiden name is Szydłower (<a href="#en-ginda-1901">both pictures</a>).</div>
+<div class="e c"><span class="tag c">Almost certain</span><ul>
+<li><b>Marriage record, 1899:</b> Henoch, son of Mordechai Leib and Ginda Michla, who live in Warsaw (<a href="#en-wedding-1899">the scan, page 9</a>). The parents' names <span class="tag p">Proven</span></li>
+<li>That they are the same couple as on the gravestones: <span class="tag c">Almost certain</span></li></ul></div>
+<div class="n me"><b>Henoch</b><small>Born about 1879, Warsaw · his wife Chaya Perl</small></div>
+<div class="e"><span class="tag p">Proven</span><ul>
+<li><b>Birth records:</b> <a href="#en-birth-1901">1901, page 10</a>, and <a href="#en-birth-1908">1908, page 11</a></li></ul></div>
+<div class="two">
+<div class="n"><b>Ginda Machla</b><small>Born 22 November 1901</small><small>Probably named after her grandmother, who had died ten months earlier</small></div>
+<div class="n"><b>Chaim Pelta</b><small>Born 6 February 1908</small><small>Probably named after his great-grandfather, Chaim Paltiel</small></div>
+</div>
+</div>
+<h4>The story in words</h4>
+<p>In 1899 Henoch married, and the record says his parents are Mordechai Leib and Ginda Michla of Warsaw. In the Okopowa cemetery a couple named Markuza is buried, Mordechai Arie and Hinda Michla. These are the same names: Arie is the Hebrew name for Leib, and Hinda is written "Ginda" in Russian. The wife's maiden name, Szydłower, is probably the same too.</p>
+<p>Later the names returned among Henoch's children. Ten months after Hinda Michla died a daughter was born to him, and he called her Ginda Machla. In 1908 he called his son Chaim Pelta, the name of Chaim Paltiel, father of Mordechai Arie.</p>
+<div class="note"><b>What is still missing:</b> one document that mentions Henoch together with Pelta. In a record from 1866 the maiden name of Mordechai Lewek's wife is Goldfeld and not Szydłower, and other men with a similar name lived in Warsaw: Mordechai Leib son of Azriel, and Mordechai Meir. The details are further down the page.</div>
+<h3>Why Mordechai Lewek, and not Mordechai Leib son of Azriel?</h3>
+<p>Henoch's marriage record says that his father is "Mordechai Leib", without the grandfather's name. Two men of this name lived in Warsaw, so we have to show which of them is his father. The difference is in the wife: Henoch's mother is Ginda Michla, and the wife of Azriel's son was called Malka.</p>
+<div class="scroll"><table>
+<thead><tr><th></th><th>Mordechai Lewek son of Pelta</th><th>Mordechai Leib son of Azriel</th></tr></thead>
+<tbody>
+<tr><td><b>Birth</b></td><td>9 July 1847, Mariensztat Street (record 174)</td><td>About 1838</td></tr>
+<tr><td><b>His wife</b></td><td>Hinda Machla née Goldfeld</td><td>Malka</td></tr>
+<tr><td><b>Children we have records of</b></td><td>Shlomo Yitzchak (1866) <span class="tag p">Proven</span> <a href="#en-birth-1847">The scan below</a></td><td>Mordechai Benjamin (1865), Sarah Rivka (1871). We have no image of the records. The father is called "Lewek" in them, and that this is the son of Azriel: <span class="tag h">Hypothesis</span></td></tr>
+<tr><td><b>Occupation</b></td><td>Not written. In 1866 he lived with his parents</td><td>Cotton wadding maker (1871), melamed (1904)</td></tr>
+<tr><td><b>Fits Henoch?</b></td><td><span class="tag c">Almost certain</span> "Ginda Michla" and "Hinda Machla" are the same name</td><td>Less likely: the wife's name does not fit</td></tr>
+</tbody></table></div>
+<h3 id="en-birth-1847">Mordechai Lewek: his birth in 1847 and his son Shlomo Yitzchak in 1866 <span class="tag p">Proven</span></h3>
+<figure><img alt="Birth record of Mordechai Lewek Markuza, Warsaw 1847" height="719" loading="lazy" src="img/en/birth-1847-mordka-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Mordechai Lewek, son of Pelta and Sarah, Warsaw 1847, record 174, marked and translated. Source: Skanoteka, Polish Genealogical Society.</figcaption></figure>
+<figure><img alt="Birth record of Shlomo Yitzchak Markuza, Warsaw 1866" height="1032" loading="lazy" src="img/en/birth-1866-szlama-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Shlomo Yitzchak, son of Mordechai Lewek and Hinda Machla, Warsaw 1866, record 203, marked and translated. Source: szukajwarchiwach, collection 72/180, unit 95.</figcaption></figure>
+<h3 id="en-ginda-1901">Ginda Michla, Henoch's mother, died on 11 January 1901 <span class="tag c">Almost certain</span></h3>
+<p>Two separate documents describe the same woman: her gravestone in the Okopowa cemetery, and the civil death record. <span class="tag p">Proven</span></p>
+<figure><img alt="Gravestone of Hinda Michla Markuza, Okopowa, Warsaw" height="874" loading="lazy" src="img/en/stone-1901-hinda-ann.jpg" tabindex="0" width="1700"/><figcaption>The gravestone of Hinda Michla Markuza, marked and explained. The photo belongs to the <a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland</a> and appears here with their permission, for non-commercial use.</figcaption></figure>
+<figure><img alt="Death record of Ginda Markus née Szydłower, Warsaw 1901" height="772" loading="lazy" src="img/en/death-1901-ginda-ann.jpg" tabindex="0" width="1700"/><figcaption>Death record of Ginda Markus, Warsaw, register for 1900, record 841, marked and translated. Source: szukajwarchiwach, collection 72/200.</figcaption></figure>
+<ul>
+<li><b>Why this is the same woman:</b> the same first name (Hinda is written "Ginda" in Russian), the same father (Meir), the same husband (Mordechai) and the same date. She died on 11 January at ten in the evening, after sunset, so in the Hebrew calendar it was already 21 Tevet. <span class="tag p">Proven</span> It follows that the family was also registered under the name "Markus": the gravestone says "<bdi lang="he">מארקאזע</bdi>", and the record says "Markus". <span class="tag p">Proven</span></li>
+<li><b>Why she is Henoch's mother:</b> in Henoch's marriage record of 1899 his parents are called Mordechai Leib and Ginda Michla, and her maiden name probably reads Szydłower. Arie is the Hebrew name for Leib. All the names fit, but Henoch himself is not mentioned on the gravestone or in the record, so this is almost certain and not proven. <span class="tag c">Almost certain</span></li>
+<li><b>The granddaughter:</b> ten months after her death a daughter was born to Henoch, and he called her Ginda Machla.</li>
+<li><b>New about the family:</b> Ginda's father, Meir Szydłower, was a Kohen. <span class="tag p">Proven</span></li>
+<li><b>The informant:</b> Yaakov Markus, aged 28. Perhaps he is her son, which would make him Henoch's older brother. The record does not say how they were related. <span class="tag h">Hypothesis</span> The age does not fit <a href="#en-yaakov">Yaakov Shulim</a>, who was then 35.</li>
+</ul>
+<h3 id="en-stone-1911">Mordechai Arie, Henoch's father, died in April 1911 <span class="tag c">Almost certain</span></h3>
+<p>In the same cemetery <b>Mordechai Arie Markuza, son of Chaim Paltiel</b>, is buried. <span class="tag p">Proven</span> On the stone the name "Mordechai" is clear in the first letters of the lines (within the line the reading is uncertain), and "Paltiel" can be read. The surname and the date come from the database. That he is Henoch's father is <span class="tag c">Almost certain</span>. "Pelta" is short for Paltiel, so this fits Mordechai Lewek son of Pelta, and fits Mordechai Leib son of Azriel less well. On the link between the two gravestones see <a href="#en-two-stones">page 18</a>.</p>
+<figure><img alt="Gravestone of Mordechai Arie Markuza, Okopowa, Warsaw" height="653" loading="lazy" src="img/en/stone-1911-mordechai-ann.jpg" tabindex="0" width="1700"/><figcaption>The gravestone of Mordechai Arie Markuza, marked and explained. Most of the stone is worn, and the full details come from the database. The photo belongs to the <a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland</a> and appears here with their permission, for non-commercial use.</figcaption></figure>
+<h4 id="en-acrostic">The custom: a name hidden in the first letters of the lines</h4>
+<p>An acrostic is a text in which the first letters of the lines form a word or a name. On the gravestones of Ashkenazi Jews the name of the deceased was sometimes woven in this way (<a href="https://www.jewishvirtuallibrary.org/epitaphs">Jewish Virtual Library</a>). Witold Wrzosiński, who studies Jewish gravestones in Poland, writes that the praises on a typical gravestone in central and eastern Poland could be written as an acrostic (<a href="https://www.jri-poland.org/wp-content/uploads/2022/04/2015FallWrzosinskiHebrewEpitaphs.pdf">Avotaynu, 2015</a>). The cemetery database team also wrote to us that the custom is surprisingly common at Okopowa. Those who know the custom read the first letters of the lines from top to bottom and find the name.</p>
+<p><b>The name Mordechai is on the stone itself.</b> The first letters of the five upper lines are <bdi lang="he">מ</bdi>, <bdi lang="he">ר</bdi>, <bdi lang="he">ד</bdi>, <bdi lang="he">כ</bdi>, <bdi lang="he">י</bdi>. The surname and the date still rest on the database alone. On the gravestone of <a href="#en-generations">Chaim Paltiel, on page 18</a>, the name is hidden in the same way.</p>
+<figure><img alt="The first letters of the lines on Mordechai Arie's gravestone form the name Mordechai" height="616" loading="lazy" src="img/en/stone-1911-acrostic-ann.jpg" tabindex="0" width="1700"/><figcaption>The first letters of the lines on Mordechai Arie's gravestone, marked. The photo belongs to the <a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland</a> and appears here with their permission, for non-commercial use.</figcaption></figure>
+<p>The JRI-Poland index also lists Mordechai Lewek Markus, son of Pelta and Sarah, who died on <b>21 April 1911</b>, one day before the date in the gravestone database. <span class="tag h">Index only</span> We have not yet seen the record itself, and it is not scanned online.</p>
+<ul>
+<li><b>The grandfather and grandmother:</b> Henoch's grandfather was <b>Pelta Markuza</b>, a merchant, and his grandmother <b>Sarah</b>. <span class="tag c">Almost certain</span> Shlomo Yitzchak would then be Henoch's older brother.</li>
+<li><b>New support:</b> in 1908 Henoch called his son "Chaim Pelta". Such a name is usually given after a relative who has died, and this fits Pelta as Henoch's grandfather.</li>
+<li><b>More support:</b> "Hinda" is written in Russian "Гинда", Ginda. So "Hinda Machla", wife of Mordechai Lewek in 1866, and "Ginda Machla", Henoch's daughter, are the same name. The grandmother's age fits too: Hinda Machla was 20 in 1866, and Ginda Markus was 55 in January 1901, so both were born in about 1846. And on the gravestone the double name is almost identical: "Hinda Michla".</li>
+<li><b>The contradiction that remains:</b> in 1866 the maiden name of Mordechai Lewek's wife is <b>Goldfeld</b>. We read the original record, and this is not a mistake in the index. The person who gave the details was the house manager and not the father, and he may have been wrong. But in the death record of 1901, and probably in the marriage record of 1899 too, it is <b>Szydłower</b>. Perhaps one of the records is wrong, and perhaps these are two different women. Until this is resolved, identifying Mordechai Lewek as Henoch's father is almost certain, but not proven. His marriage record (no later than 1866, probably) will settle it.</li>
+<li><b>One Pelta or two?</b> Pelta appears as a father from 1847 to 1880. The ages roughly fit one man: 21 in 1847, 37 in 1865, 42 in 1870 and 50 in 1880. We found no other Pelta Markuza in those years. <span class="tag c">Almost certain</span></li>
+<li><b>And his wife Sarah?</b> In 1847 she is listed as "z Fajwlów", and in 1865 and 1880 as "née Apelblat". The expression can also mean "daughter of Feivel", and the son of 1880 was called Baruch Feivel, so perhaps this is the same Sarah. Her ages are not consistent: 20 in 1847, 35 in 1865, 38 in 1870 and 47 in 1880. So there may also have been two women. <span class="tag h">Hypothesis</span></li>
+</ul>
+<h3 id="en-yaakov">Yaakov Shulim, perhaps Henoch's older brother <span class="tag h">Hypothesis</span></h3>
+<p>In 1935 <b>Yaakov Markuza, son of Mordechai</b>, died aged 70. He was buried in Warsaw. <span class="tag p">Proven</span></p>
+<figure><img alt="Death notice of Yaakov Markuza, Der Moment, 1935" height="720" loading="lazy" src="img/en/yaakov-1935-ann.jpg" tabindex="0" width="1700"/><figcaption>The death notice, Der Moment, 18 September 1935, marked and translated. Source: National Library of Israel.</figcaption></figure>
+<p>The age fits <b>Yaakov Shulim</b>, who was born in Warsaw in March 1865. His mother's name was Hinda Machla née <b>Szydłower</b>, the same name and maiden name as Henoch's mother. The surname in the record is Koze, but he was born in house 1101, where <a href="#en-generations">Daniel Markuza</a> lived in 1838 and probably also in 1854, so this is probably a shortened Markuza. <span class="tag s">Strong hypothesis</span></p>
+<figure><img alt="Birth record of Yaakov Shulim, Warsaw 1865" height="602" loading="lazy" src="img/en/jakob-1865-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Yaakov Shulim, Warsaw 1865, district IV, record 397, marked and translated. Source: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1865d&amp;kt=1&amp;plik=395-398.jpg">Skanoteka</a>.</figcaption></figure>
+<ul>
+<li><b>For a brother:</b> the mother's double first name and her maiden name are the same as those of Henoch's mother, and the father's name is Mordechai.</li>
+<li><b>Against:</b> the father is listed as Mordechai <b>Meir</b>, aged 22, living with his parents in house 1101. Mordechai Lewek was then 17, and his parents lived in another house. The mother's age does not fit either: she is listed as 24, so she was born in about 1841, while Henoch's mother was born in about 1846. So Mordechai Meir may be a different man, perhaps a son of Daniel, and Yaakov a more distant relative. But this is not certain either, because Daniel is listed as having died already in 1855. <span class="tag h">Index only</span></li>
+<li><b>What this says about the grandfather:</b> if this really is the same mother, we also need to check whether Henoch's father is Mordechai Meir, and then the grandfather would perhaps be Daniel and not Pelta. The gravestone of Mordechai Arie <b>son of Paltiel</b>, and the name Chaim Pelta that Henoch gave his son, support Pelta, so the link to Pelta remains almost certain.</li>
+</ul>
+<div class="note"><b>The conclusion about the family's origin:</b> our Markuza family has been a Warsaw family at least since the middle of the 19th century, and probably already since 1820 (see <a href="#en-generations">"The earlier generations"</a>). We found no evidence of another town from which it came.</div>
+<div class="folio">16</div>
+</div>
+</section>
+<section aria-label="Chapter 3, Ordynacka Street" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2 id="en-ordynacka">Pelta, Mordechai and Lewek on Ordynacka Street</h2>
+<p class="lead">In 1870, about ten years before Henoch was born, Pelta and Mordechai Markus lived <b>in the same house</b>: 7 Ordynacka Street in Warsaw. <span class="tag p">Proven</span> Lewek lived on the same street, in house 6. <span class="tag p">Proven</span> Pelta Markus is Pelta Markuza: the family was registered under both names. <span class="tag p">Proven</span></p>
+<h3>1869: Lewek Markuza and Pelta Markus, same trade and same street <span class="tag p">Proven</span></h3>
+<figure><img alt="Warsaw directory 1869, list of cotton wadding makers" height="1009" loading="lazy" src="img/en/directory-1869-waty-ann.jpg" tabindex="0" width="1700"/><figcaption>Warsaw directory, 1869, p. 247, marked and translated. Source: <a href="https://polona.pl/item-view/c340f1d8-d628-41c6-bf06-5d82be3448bb?page=278">Polona</a>.</figcaption></figure>
+<h3>1870: Mordechai and Pelta in the same house <span class="tag p">Proven</span></h3>
+<figure><img alt="Warsaw directory 1870, the Markus family on Ordynacka Street" height="500" loading="lazy" src="img/en/directory-1870-markus-ann.jpg" tabindex="0" width="1700"/><figcaption>Warsaw directory, 1870, p. 234, marked and translated. Source: <a href="https://polona.pl/item-view/6d79def6-76aa-4d69-bc61-fb48978a063a?page=335">Polona</a>.</figcaption></figure>
+<h3>1870: Pelta, his wife Sarah and their house <span class="tag p">Proven</span></h3>
+<p>In April 1870 Pelta Markus reported the death of his daughter Devora, aged one month. The record gives his age, his wife's name and the house number.</p>
+<figure><img alt="Death record of Devora Markus, Warsaw 1870" height="850" loading="lazy" src="img/en/death-1870-dwora-ann.jpg" tabindex="0" width="1700"/><figcaption>Death record of Devora, daughter of Pelta and Sarah, Warsaw 1870, record 55, marked and translated. Source: szukajwarchiwach, collection 72/200.</figcaption></figure>
+<h3>1865 and 1880: Pelta Markus is Pelta Markuza <span class="tag p">Proven</span></h3>
+<p>In 1865 the father was registered as Markus, and in 1880 as Markuza. Everything else is the same: the name Pelta, the trade (cotton wadding maker), the wife Sarah née Apelblat, and house number 1312.</p>
+<figure><img alt="Birth record of Ides Markus, Warsaw 1865" height="691" loading="lazy" src="img/en/birth-1865-ides-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Ides, Warsaw 1865, record 249, marked and translated. Source: Skanoteka, Polish Genealogical Society.</figcaption></figure>
+<figure><img alt="Birth record of Nachuma Markus, born 1862, registered 1865" height="762" loading="lazy" src="img/en/birth-1862-nachuma-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Nachuma, Ides's sister. She was born in 1862 and registered on the same day as Ides, record 248. Source: Skanoteka, Polish Genealogical Society.</figcaption></figure>
+<figure><img alt="Birth record of Baruch Feivel Markuza, Warsaw 1880" height="870" loading="lazy" src="img/en/birth-1880-boruch-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Baruch Feivel, Warsaw 1880, district X, record 56, marked and translated. Source: szukajwarchiwach, collection 72/200, unit 151.</figcaption></figure>
+<p>The ending of the surname changes from document to document (A, I or S). Explanation and pictures <a href="#en-spelling">on page 4</a>. The identification of Pelta does not depend on the last letter: it rests on the trade, the wife and the house number.</p>
+<h3>What the documents prove, and what they do not</h3>
+<div class="scroll"><table>
+<thead><tr><th>Claim</th><th>Level</th><th>What it rests on</th></tr></thead>
+<tbody>
+<tr><td>Pelta and Mordechai Markus lived in the same house in 1870</td><td><span class="tag p">Proven</span></td><td>Ordynacka 7, in two adjacent lines of the directory</td></tr>
+<tr><td>Pelta of the directory is Pelta of the death record</td><td><span class="tag p">Proven</span></td><td>Same name, same trade (cotton) and same house: 1312b in 1869, and 1312 in 1870</td></tr>
+<tr><td>Lewek Markuza (1869) and Lewek Markus (1870) are the same man</td><td><span class="tag s">Strong hypothesis</span></td><td>Same first name, same trade and same street, one year apart</td></tr>
+<tr><td>Pelta Markus is Pelta Markuza</td><td><span class="tag p">Proven</span></td><td>Same name, same trade, same wife (Sarah née Apelblat) and same house number (1312, 1312a), in records from 1865, 1870 and 1880</td></tr>
+<tr><td>Mordechai Arie Markuza, buried at Okopowa, is the son of Chaim Paltiel</td><td><span class="tag p">Proven</span></td><td>The stone, on which "Mordechai" is clear in the first letters of the lines and "Paltiel" can be read, and the cemetery database (<a href="#en-ginda-1901">page 16</a>). The surname and the date come from the database</td></tr>
+<tr><td>This Mordechai Arie is Henoch's father, and Pelta is his grandfather</td><td><span class="tag c">Almost certain</span></td><td>The parents' names in Henoch's marriage record fit, and Henoch called his son Chaim Pelta. There is no document that mentions them together</td></tr>
+<tr><td>Mordechai of Ordynacka 7 is the same Mordechai</td><td><span class="tag h">Hypothesis</span></td><td>Same name, and a house shared with Pelta. The directory does not say how they were related</td></tr>
+</tbody></table></div>
+<div class="note"><b>What is missing:</b> a document that mentions Henoch or his mother on this street. "Mordechai" and "Markus" were common names: the same list from 1870 has another Mordka Markus, on a different street.</div>
+<div class="folio">17</div>
+</div>
+</section>
+<section aria-label="Chapter 3, the earlier generations" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2 id="en-generations">The earlier generations: Pelta and his parents</h2>
+<p class="lead">Pelta is Henoch's grandfather. <span class="tag c">Almost certain</span> All the links and evidence at a glance: <a href="#en-graph">in the chart on page 16</a>.</p>
+<ul>
+<li><b>What the documents show:</b> Mordechai Lewek, born in 1847, is Pelta's son. <span class="tag p">Proven</span> In the birth record. Mordechai Arie Markuza, who died in 1911, is the son of Chaim Paltiel. <span class="tag p">Proven</span> On the stone the name "Mordechai" is clear in the first letters of the lines (within the line the reading is uncertain), and "Paltiel" can be read. The surname and the date come from the cemetery database (<a href="#en-ginda-1901">page 16</a>).</li>
+<li><b>The missing link:</b> a document showing that this Mordechai is Henoch's father. <span class="tag c">Almost certain</span> In Henoch's marriage record his father is called Mordechai Leib, but we have not yet found a document that mentions Henoch together with Pelta. There is also a mismatch in the maiden name of Mordechai's wife (page 16).</li>
+</ul>
+<p>Through Pelta it is possible to go back one more generation, to the end of the 18th century.</p>
+<h3>The gravestone of Chaim Paltiel, son of Mordechai <span class="tag p">Proven</span></h3>
+<p>Chaim Paltiel Markuza, son of Mordechai, is also buried at Okopowa. <span class="tag p">Proven</span> That he is Pelta himself, Henoch's grandfather, is <span class="tag c">Almost certain</span>: Pelta's father was also called Mordechai, and the gravestone of his son Mordechai Arie also says Paltiel. We found no date on the visible part of the stone, and the date is missing in the database too.</p>
+<p><b>What the database team read on the stone:</b> the name itself was already below ground. The team wrote to us in December 2026 that they dug about 30 cm, read the father's name, Mordechai, and confirmed the surname. So these details come from reading the stone itself. <span class="tag p">Proven</span> The reading is the team's, and we have no photo of this part. The date of death may also be deeper down. Digging further than that is allowed only as part of paid professional conservation, supervised by the Rabbinical Commission for Jewish Cemeteries.</p>
+<figure><img alt="Gravestone of Chaim Paltiel Markuza, Okopowa, Warsaw" height="761" loading="lazy" src="img/en/stone-paltiel-ann.jpg" tabindex="0" width="1700"/><figcaption>The gravestone of Chaim Paltiel Markuza, marked and explained. The photo belongs to the <a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland</a> and appears here with their permission, for non-commercial use.</figcaption></figure>
+<p><b>Here too the name is hidden in an acrostic: Paltiel.</b> <span class="tag s">Strong hypothesis</span> Each line is made of two halves. The first letters of the halves in lines 2 to 4 are <bdi lang="he">פ</bdi>, <bdi lang="he">ל</bdi>, <bdi lang="he">ט</bdi>, <bdi lang="he">י</bdi>, <bdi lang="he">א</bdi>, <bdi lang="he">ל</bdi>, and this is the name listed in the database. We asked the database team about the acrostic, and they answered that the custom is surprisingly common at Okopowa. On the custom see <a href="#en-acrostic">page 16</a>.</p>
+<p><b>The small lines:</b> beside each of these letters a small slanted line is carved, probably to show the reader which letters to join. This is our own impression of the stone, and we found no source that describes such marking. We asked the database team about this too, and their answer did not refer to the lines. There are similar lines in line 1 as well, beside <bdi lang="he">א</bdi> and <bdi lang="he">צ</bdi>. This line is probably only an opening, and the name begins in line 2. It is also possible that the letters hint at "<bdi lang="he">איש צדיק</bdi>" (a righteous man): this is one of the 12 meanings of <bdi lang="he">א"צ</bdi> in <a href="https://benyehuda.org/read/37578">Abraham Isaac Stern's book of abbreviations, 1926</a>, but we have not found that it is an accepted abbreviation on gravestones. <span class="tag h">Hypothesis</span> Line 5 also has lines, and we do not yet know what the letters there mean.</p>
+<figure><img alt="The name Paltiel in the first letters of the half-lines on Chaim Paltiel's gravestone" height="643" loading="lazy" src="img/en/stone-paltiel-acrostic-ann.jpg" tabindex="0" width="1700"/><figcaption>The letters that form the name Paltiel, marked. The photo belongs to the <a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland</a> and appears here with their permission, for non-commercial use.</figcaption></figure>
+<h4 id="en-two-stones">How the two gravestones fit together <span class="tag c">Almost certain</span></h4>
+<p>According to the cemetery database, on one gravestone Mordechai is the son of Paltiel, and on the other Paltiel is the son of Mordechai. <span class="tag p">Proven</span> These are two different men named Mordechai, grandfather and grandson. The names recur in the family from generation to generation:</p>
+<p style="text-align:center"><b>Mordechai Shaya → Chaim Paltiel (Pelta) → Mordechai Arie, died 1911 → Henoch → Chaim Pelta, born 1908</b></p>
+<h4>When did Chaim Paltiel die? Probably between June 1905 and early 1908 <span class="tag h">Hypothesis</span></h4>
+<p>We checked the neighbouring graves in the same row in the database. <span class="tag h">Index only</span> In graves 41, 43 and 44 the dates are April, May and June 1905, and in grave 47 the date is May 1908. Chaim Paltiel is buried in grave 45, between them. This fits what we already knew: Pelta was still alive in 1880, and in February 1908 Henoch called his son Chaim Pelta.</p>
+<p>This is an estimate and not a proven date, because the order in the row is not perfect: in graves 40 and 50 the dates are from 1904, in grave 35 from 1885, and in graves 32, 34, 48 and 52 from the 1920s and 1930s.</p>
+<figure><img alt="The database entries of graves 44 to 47 in Chaim Paltiel's row" height="549" loading="lazy" src="img/en/okopowa-row-ann.jpg" tabindex="0" width="1700"/><figcaption>The database entries of four adjacent graves, marked and translated. <span class="tag h">Index only</span> Source: <a href="https://cemetery.jewish.org.pl/id_59751/info.html">Database of Jewish Cemeteries in Poland</a>.</figcaption></figure>
+<h3>Pelta, born 1 December 1827 <span class="tag h">Index only</span></h3>
+<p>The JRI-Poland index lists Pelta Markuz, son of Mordechai Shaya and Sheindla, whose birth was registered only in 1830. This fits the age of Pelta Markus, 42 in April 1870.</p>
+<h3>1854: Pelta in the list of residents of Warsaw <span class="tag c">Almost certain</span></h3>
+<p>Pelta Markuz, pedlar, is listed in house 2650a. Mordechai Lewek, Pelta's son, was born in 1847 in house 2650, so this is almost certainly the same Pelta.</p>
+<figure><img alt="List of residents of Warsaw 1854, Pelta Markuz, house 2650a" height="555" loading="lazy" src="img/en/pelta-1854-ann.jpg" tabindex="0" width="1700"/><figcaption>Pelta in the list of residents, 1854, marked and translated. Source: <a href="https://polona.pl/item-view/c0a46e1e-a420-4bd6-a3d4-af1b2848610c?page=231">Polona</a>.</figcaption></figure>
+<h3 id="en-birth-1820">Mordechai Shaya and Sheindla, Rybaki Street, 1830</h3>
+<p>The birth record of their daughter Sarah shows <b>Mordechai Shaya Markuza</b>, a private clerk, and his wife <b>Sheindla</b>. <span class="tag p">Proven</span> That they are also Pelta's parents is almost certain. <span class="tag c">Almost certain</span> In the JRI-Poland index Pelta is listed as their son, in the next record of the same book (number 3). His age fits the records from 1847, 1865 and 1870, we found no other Pelta Markuza in those years, and on the gravestone too, according to the database team's reading, Chaim Paltiel is the son of Mordechai. It is not proven only because the page of record 3 is missing from the archive's scans, and we have only the line in the index.</p>
+<figure><img alt="Birth record of Sarah Markuza, born 1820, registered 1830" height="781" loading="lazy" src="img/en/birth-1820-sura-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Sarah, daughter of Mordechai Shaya and Sheindla, marked and translated. Source: szukajwarchiwach, collection 72/180.</figcaption></figure>
+<h3>April 1836: the son Herszek dies, and Mordechai Shaya signs in his own hand <span class="tag p">Proven</span></h3>
+<p>Herszek, son of Mordechai Shaya and Sheindla, died at the age of three. The father came to register the death and signed himself "markuza Mordka Szaie", in Latin letters. This is the earliest signature of a member of the Markuza family that we have found. The wife's name and the occupation are the same as in the 1830 record, so this is the same man.</p>
+<figure><img alt="Death record of Herszek Markuza, 1836, with the signature of his father Mordechai Shaya" height="809" loading="lazy" src="img/en/herszek-1836-ann.jpg" tabindex="0" width="1700"/><figcaption>Death record of Herszek, Warsaw 1836, record 177, marked and translated. Source: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1836a&amp;kt=3&amp;plik=172-177.jpg">Skanoteka</a>.</figcaption></figure>
+<h3>July 1836: Mordechai Shaya loses an identity booklet <span class="tag p">Proven</span></h3>
+<p>Three months later the Warsaw municipality announced in the newspaper that Mordechai Shaya Markuza had lost his identity booklet. The full name and the house number, 2137, are the same as in the death record.</p>
+<figure><img alt="Notice of the Warsaw municipality about Mordechai Shaya Markuza, 1836" height="905" loading="lazy" src="img/en/gazeta-1836-ann.jpg" tabindex="0" width="1700"/><figcaption>The notice in the newspaper, 1 August 1836, marked and translated. Source: <a href="https://polona.pl/item-view/3127593e-7808-413b-9136-b685ed101c92?page=3">Polona</a>.</figcaption></figure>
+<h3>1838: Daniel son of Mordechai Markuza, perhaps Pelta's brother <span class="tag h">Hypothesis</span></h3>
+<p>Daniel, a cotton wadding maker, was born in about 1817 and lived in house 1101 on Twarda Street. His father's name was Mordechai. <span class="tag p">Proven</span> <a href="#en-yaakov">Yaakov Shulim (page 16)</a> was also born in the same house, in 1865. This may be Mordechai Shaya, and then Daniel is the brother of Sarah and perhaps also of Pelta. But in those years Azriel Markuza also lived in Warsaw, son of a different Mordechai (Mordechai Benjamin), so the father's name alone is not enough.</p>
+<figure><img alt="Birth record of Freida Leah, daughter of Daniel son of Mordechai Markuza, 1838" height="588" loading="lazy" src="img/en/frejda-1838-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Freida Leah, Warsaw 1839, record 7, marked and translated. Source: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1838&amp;kt=2&amp;plik=007-010.jpg">Skanoteka</a>.</figcaption></figure>
+<h3>The chain of generations, as far as is known today</h3>
+<div class="scroll"><table>
+<thead><tr><th>Generation</th><th>Who</th><th>How certain it is</th></tr></thead>
+<tbody>
+<tr><td>Henoch's parents</td><td>Mordechai Leib (Arie) and Ginda Michla</td><td><span class="tag p">Proven</span> In the marriage record, 1899</td></tr>
+<tr><td>Henoch's grandfather</td><td>Pelta (Chaim Paltiel), born 1827, died probably between 1905 and 1908</td><td><span class="tag c">Almost certain</span></td></tr>
+<tr><td>Pelta's parents</td><td>Mordechai Shaya, born about 1778, and Sheindla, born about 1795</td><td><span class="tag c">Almost certain</span> The birth index, and the father's name on the gravestone, according to the database team's reading</td></tr>
+<tr><td>Sheindla's father</td><td>Joel</td><td><span class="tag h">Hypothesis</span> Sarah's record says "z Joelów", and the index also lists him as the mother's father</td></tr>
+</tbody></table></div>
+<div class="folio">18</div>
+</div>
+</section>
+<section aria-label="Chapter 3, Yitzchak Meir and the passport" class="page">
+<div class="sheet">
+<div class="run"><span>Chapter 3</span><span>Henoch and Yitzchak Meir</span></div>
+<h2>Yitzchak Meir in Warsaw, until his immigration</h2>
+<p><b>From the family:</b> Yitzchak Meir was always called "Yitzchak" or "Yitzchak Meir", and never just "Meir". In Warsaw he married his first wife, <b>Devora née Zilberstein</b>, who came to the Land of Israel with him and died some time after they arrived. Their marriage record has not yet been found.</p>
+<h3>The Polish passport <span class="tag p">Proven</span></h3>
+<p>The passport is kept in the Israel State Archives (item 000csz7). It was issued at the Polish consulate in Tel Aviv on 7 April 1934.</p>
+<ul>
+<li><b>The name:</b> "Obywatel polski: ICEK-MAJER MARKUZE", a Polish citizen. Residence: Tel Aviv, Palestine.</li>
+<li><b>Birth:</b> 1904, Tarczyn. <b>Occupation:</b> merchant (kupiec). <b>Marital status:</b> married.</li>
+<li><b>What the passport was based on:</b> emigration passport III/1-678/33, issued on 17 March 1933 in the Warsaw-North district (Starostwo Grodzkie Warszawa-Północ). This is the district of Muranów and Nalewki, the quarter where Henoch was active.</li>
+<li><b>The wife and children:</b> the field "accompanied by his wife" and the children's field are empty. So this passport does not include his wife, although he is listed as married. This does not tell us whether Devora was already in the Land of Israel or not. <span class="tag p">Proven</span></li>
+<li><b>A visa of the Government of Palestine:</b> dated 9 April 1934, for one journey to the country, for one person, valid for three months. He was probably planning to travel abroad and return <span class="tag h">Hypothesis</span>. The pages for Polish border stamps have no stamp at all, so it is not known whether he travelled.</li>
+</ul>
+<div class="duo">
+<figure><img alt="Passport, the name page" height="650" loading="lazy" src="img/passport-1.jpg" tabindex="0" width="547"/><figcaption>The name page: ICEK-MAJER MARKUZE</figcaption></figure>
+<figure><img alt="Passport, the photo and signature" height="650" loading="lazy" src="img/passport-3.jpg" tabindex="0" width="547"/><figcaption>The photo and the signature "I. M. Markuze"</figcaption></figure>
+<figure><img alt="Passport, the birth details" height="650" loading="lazy" src="img/passport-2.jpg" tabindex="0" width="530"/><figcaption>Personal details: born 1904 in Tarczyn</figcaption></figure>
+<figure><img alt="Passport, the emigration passport note" height="326" loading="lazy" src="img/passport-4.jpg" tabindex="0" width="756"/><figcaption>The note about the emigration passport from Warsaw, 17 March 1933</figcaption></figure>
+</div>
+<p>It follows that Yitzchak Meir left Warsaw as an emigrant in the spring of 1933, aged 28. He had probably worked before that in his father's textile business, and he carried on in the same way in the Land of Israel, in the knitwear trade. <span class="tag h">Hypothesis</span></p>
+<div class="folio">19</div>
+</div>
+</section>
+<section aria-label="What is still open, and sources" class="page">
+<div class="sheet">
+<div class="run"><span>Appendix</span><span>What is still open, and sources</span></div>
+<h2>What is still open</h2>
+<p>State of the searches as of 24 December 2026.</p>
+<h3>Awaiting an answer from the State Archive in Warsaw</h3>
+<ol>
+<li><b>The final confirmation that Pelta is Henoch's grandfather:</b> Mordechai Leib's father is Pelta, Chaim Paltiel of the gravestone (<a href="#en-generations">page 18</a>). <span class="tag c">Almost certain</span> The death record of Mordechai Lewek Markus from 1911 should give the final confirmation. It is not scanned online, and we requested it on 22 December 2026.</li>
+<li><b>Pawia 36:</b> mortgage book 6770 is in the archive (collection 72/662, references 22354 and 22355). It should show whether "Enoch" is our Henoch, when the house was bought and what happened to it. We have asked for a scan.</li>
+<li><b>Who was J. Pinkert, Henoch's partner?</b> The partnership's file from 1923–1926 is in the archive (collection 72/639, reference 14.8/3259). We have asked for a scan.</li>
+<li><b>"<bdi lang="he">מארקוזע און אייזענבערג</bdi>" (Markuze and Eisenberg), 1937–1938:</b> the entry in the trade register should show whether this was Henoch. We requested it on 18 December 2026.</li>
+<li><b>Simcha's passport, Warsaw 1930:</b> we asked the archive to check whether a record of it survives.</li>
+</ol>
+<h3>The cemetery database has answered, and the date is still missing</h3>
+<ol start="6">
+<li><b>When did Chaim Paltiel, son of Mordechai, die?</b> (Okopowa cemetery, 51/4/45, page 18): according to the neighbouring graves he probably died between 1905 and 1908. The database team answered that they do not have the full text of the inscription. They dug about 30 cm, read the father's name and confirmed the surname. <span class="tag p">Proven</span> The date may be deeper in the ground, but digging further is allowed only as part of paid professional conservation, supervised by the Rabbinical Commission for Jewish Cemeteries. We received no answer about the small lines beside the letters.</li>
+</ol>
+<h3>Awaiting an answer from the State Archive, Grodzisk branch</h3>
+<ol start="7">
+<li><b>The annexes to the marriage of Henoch and Chaya Perl:</b> Tarczyn, 1899, record 13 (<a href="#en-wedding-1899">page 9</a>). On 24 December 2026 we asked whether the annexes survive, and whether they contain Henoch's birth record or another document about his parents. Such a document may finally settle that the Mordechai of the gravestone is Henoch's father.</li>
+</ol>
+<h3>Questions that the documents we have do not settle</h3>
+<ol start="8">
+<li><b>Was Yaakov Shulim Markuza (1865–1935) Henoch's brother?</b> The mother's name and maiden name fit Henoch's mother. But the father is listed as "Mordka Majer Koze", aged 22, in the house where Daniel Markuza had lived earlier, so this may be a different Mordechai, Daniel's son (<a href="#en-yaakov">page 16</a>). <span class="tag h">Hypothesis</span></li>
+<li><b>Where did Yaakov die, and who were his two sons in America?</b> In the notice from 1935 the name of the place is blurred, and only the first letter, <bdi lang="he">מ</bdi> (M), is clear. The sons' names are not written, and the family had not heard of them.</li>
+<li><b>Who was "Ch. Markuze" of the Ger study house, 1930?</b> Probably Henoch, but only the first letter is written. The other possibility we know of is his son Chaim Pelta, who was then 22 (page 14). <span class="tag s">Strong hypothesis</span></li>
+<li><b>Was Daniel Markuza Pelta's brother?</b> Both had a father named Mordechai, but in those years there was another Mordechai Markuza in Warsaw (page 18). <span class="tag h">Hypothesis</span></li>
+</ol>
+<h3>We searched and did not find</h3>
+<ol start="12">
+<li><b>The page with Pelta's birth record:</b> Warsaw, 1830, record 3. The page is missing from the scans, and we have only the line in the index (<a href="#en-birth-1820">page 18</a>). If it is found, the link between Mordechai Shaya and Pelta will be proven.</li>
+<li><b>Henoch's birth:</b> Warsaw, about 1878–1881. According to JRI-Poland, their index now covers the surviving records from 1864–1904. We searched it for both Markuze and Markus, and Henoch was not found. His volume may not have survived, but this is not proven. We have not read the books themselves page by page.</li>
+<li><b>The marriage of Mordechai Lewek and Hinda Machla</b> (probably no later than 1866): the record would show whether her maiden name was Goldfeld or Szydłower. It does not appear in the name indexes we checked. Some of the books have no index, and those we have not read.</li>
+<li><b>The marriage of Yitzchak Meir and Devora Zilberstein:</b> the Warsaw civil registry office (USC) answered on 21 December 2026 that no record was found. The book may have been lost in the war.</li>
+<li><b>Yitzchak Meir in Warsaw, 1920–1933:</b> we searched the newspapers and directories available online, and no address or place of work was found.</li>
+<li><b>What became of Henoch and Chaya Perl?</b> We found no certain record of them after 1930. No death record for Henoch was found either (USC answer, 21 December 2026).</li>
+<li><b>What became of Chaim Pelta?</b> After the birth record of 1908 there is no record of him in the databases we checked. If he perished in the Holocaust, a Page of Testimony can be filled in for him at Yad Vashem.</li>
+<li><b>What became of the daughter Ginda Machla (1901)?</b> Unknown. The death registers of district VI for 1901–1905 are not scanned online.</li>
+<li><b>Was the mother "née Markus" in record 146 (1902) a relative of Henoch?</b> No document shows a link between them, and Markus was a common name.</li>
+</ol>
+<p><b>The newspaper search, completed on 24 December 2026:</b> we searched for everyone who carried the surname, not only Henoch. No new mention of Henoch was found. From our branch one new thing was found, the death notice of Yaakov Shulim, who is perhaps his brother.</p>
+<ul>
+<li><b>By surname:</b> 19 spellings in Hebrew and Yiddish, exactly as written, in the Jewish press on the National Library's website. They include <bdi lang="he">מארקוזע</bdi>, <bdi lang="he">מרקוזע</bdi>, <bdi lang="he">מארקוזא</bdi>, <bdi lang="he">מרקוזא</bdi>, <bdi lang="he">מארקוזה</bdi>, <bdi lang="he">מרקוזה</bdi>, <bdi lang="he">מארקוזי</bdi>, <bdi lang="he">מרקוזי</bdi> and <bdi lang="he">מארקאזע</bdi>. We read the summaries that the website shows.</li>
+<li><b>With one wrong or missing letter:</b> only the spellings <bdi lang="he">מארקוזע</bdi> and <bdi lang="he">מרקוזע</bdi>, in five Yiddish newspapers from Warsaw and in "HaTsefira", 1912–1939. We read the text excerpts that the website shows, not the scans.</li>
+<li><b>By Henoch's addresses and partners:</b> in the five Yiddish newspapers, 1919–1939. All the articles found were checked by computer, but not read in full.</li>
+<li><b>In the Polish press:</b> 30 combinations.</li>
+</ul>
+<p><b>What the search may miss:</b> the press was not checked in full. A name that was read with more than one or two wrong letters, or a line that was not captured, will not be found. Of the donor lists of 1930 we found only two, 33 and 34, and Ch. Markuze appears only in 33.</p>
+<h3>Not checked</h3>
+<ol start="21">
+<li><b>Simcha's naturalization file in Canada</b> (probably certificate 141774 A, in the name of Samuel Marcus): the Canadian archive has no copies of the files themselves, and they are held by the Canadian immigration department (IRCC). Both surnames may be written in it. The file was not ordered.</li>
+</ol>
+<p><b>Archives that have already answered:</b> the Jewish Historical Institute (ŻIH) answered on 11 December 2026 that it has no material on the family. The Grodzisk archive answered on 3 December 2026 that the population registers of Tarczyn from before 1947 have not survived. The team of the Database of Jewish Cemeteries answered in December 2026 about the gravestone of Chaim Paltiel (item 6).</p>
+<h3>Main sources</h3>
+<div class="scroll"><table>
+<thead><tr><th>Source</th><th>What it contains</th></tr></thead>
+<tbody>
+<tr><td><a href="https://skanoteka.genealodzy.pl/id1124">Skanoteka, registers of the Jewish community of Tarczyn</a></td><td>The 1899 marriage, births 1900, 1904, 1908 and 1909, death 1900, the Racimor family</td></tr>
+<tr><td><a href="https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=paslisandborent&amp;IdNumber=5819197">Library and Archives Canada, passenger lists, item 5819197</a></td><td>Simcha Markuza arrives in Quebec, 1930</td></tr>
+<tr><td>FamilySearch, film 008399606, image 143</td><td>Simcha's original passenger list</td></tr>
+<tr><td><a href="https://www.findagrave.com/memorial/287559092/samuel-marcus">Find a Grave, 287559092</a></td><td>The gravestone of Simcha (Samuel Marcus) and Esther, Toronto</td></tr>
+<tr><td>Census of Canada 1931, via FamilySearch</td><td>Sam Marcus, cutter, 164 Huron Street</td></tr>
+<tr><td>Library and Archives Canada, naturalization lists 1936, items 307684 and 325010</td><td>Samuel Marcus and Esther Marcus</td></tr>
+<tr><td>Library and Archives Canada, passenger lists, item 5695648</td><td>Estera Fajgla Trembecka, Halifax 1927</td></tr>
+<tr><td>archive.org, Toronto directories: 1934 page 965, <a href="https://archive.org/details/torontocitydirectory1937">1937 page 855</a>, 1940 page 872</td><td>Samuel Marcus, cutter</td></tr>
+<tr><td>Canadian Jewish News, 22 April 1960, 21 September 1960, 11 January 1963, 12 February 1965, 11 June 1965, 24 September 1965, 4 February 1966, 26 January 1968, 10 March 1983, 3 November 1983 and 9 January 1986 (National Library of Israel)</td><td>Simcha and Esther in Toronto, Torah Emeth, Eitz Chaim, the death notices and the unveiling of the gravestone</td></tr>
+<tr><td><a href="https://sammlungen.ub.uni-frankfurt.de/jd/content/pageview/1737893">Frankfurt University Library, "Sefer Refuot, called Ezer Yisrael", Poryck 1790</a></td><td>Moshe "called by everyone Markuzi", son of Rabbi Mordechai</td></tr>
+<tr><td><a href="https://www.genami.org/en/culture/origin-of-jewish-names.php">GenAmi, article on the name Marcus</a>, and <a href="https://dbs.anumuseum.org.il/skn/en/c6/e142020/Family_Name/MARCEAU">ANU, Museum of the Jewish People</a></td><td>Origin of the name: Marcus as a kinnui for Mordechai</td></tr>
+<tr><td>Polona: Gazeta Codzienna 1 August 1836, list of residents of Warsaw 1854, Kurjer Polski 31 August 1917, almanac 1919</td><td>Mordechai Shaya, Pelta, and the owners of Pawia 36</td></tr>
+<tr><td>Dos Yudishe Togblat, June 1930 (National Library of Israel)</td><td>Ch. Markuze, the Ger study house</td></tr>
+<tr><td>Skanoteka: Warsaw deaths 1836, record 177, and Warsaw births 1839, record 7</td><td>Herszek son of Mordechai Shaya, and Daniel son of Mordechai</td></tr>
+<tr><td>Israel State Archives, item 000csz7</td><td>Yitzchak Meir's Polish passport</td></tr>
+<tr><td>Polona: "All Warsaw" 1930, public notices 1921 and 1925, the trade almanac 1913</td><td>Henoch's businesses and Pawia 36</td></tr>
+<tr><td><a href="https://cybra.lodz.pl/dlibra/publication/edition/28588">Cybra: Warsaw almanac 1915, list of houses</a></td><td>Identifying house 5654</td></tr>
+<tr><td>szukajwarchiwach: birth registers of Warsaw, collection 72/200 (district VI)</td><td>The daughter Ginda Machla 1901, Henoch as a witness in 1902 and in 1913</td></tr>
+<tr><td>Polona: Warsaw directories (Przewodnik Warszawski), 1869 and 1870</td><td>Lewek, Pelta and Mordechai on Ordynacka Street</td></tr>
+<tr><td>szukajwarchiwach: death registers of Warsaw, collection 72/200, units 221 and 93</td><td>Devora daughter of Pelta Markus 1870, Ginda Markus née Szydłower 1901</td></tr>
+<tr><td>szukajwarchiwach: birth register of Warsaw 1830, collection 72/180, unit 8</td><td>Sarah daughter of Mordechai Shaya Markuza and Sheindla</td></tr>
+<tr><td><a href="https://skanoteka.genealodzy.pl/">Skanoteka</a>: Jewish birth registers of Warsaw, 1847 and 1865</td><td>Mordechai Lewek Markuza, Nachuma and Ides Markus</td></tr>
+<tr><td>szukajwarchiwach: birth registers of Warsaw, 72/180 unit 95 and 72/200 unit 151</td><td>Shlomo Yitzchak Markuza 1866, Baruch Feivel Markuza 1880</td></tr>
+<tr><td><a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland, Okopowa</a></td><td>The gravestones of Hinda Michla, Mordechai Arie and Chaim Paltiel, and a letter from the database team, December 2026</td></tr>
+<tr><td><a href="https://benyehuda.org/read/37578">Abraham Isaac Stern, book of abbreviations (Sefer Rashei Tevot), 1926 (Project Ben-Yehuda)</a></td><td><bdi lang="he">א"צ</bdi>, "<bdi lang="he">איש צדיק</bdi>" (a righteous man)</td></tr>
+<tr><td><a href="https://www.jewishvirtuallibrary.org/epitaphs">Jewish Virtual Library, Epitaphs</a></td><td>The custom of weaving the name of the deceased into the first letters of the lines</td></tr>
+<tr><td><a href="https://www.jri-poland.org/wp-content/uploads/2022/04/2015FallWrzosinskiHebrewEpitaphs.pdf">Witold Wrzosiński, Hebrew Epitaphs, Avotaynu, fall 2015, page 5</a></td><td>Acrostics on gravestones in central and eastern Poland</td></tr>
+<tr><td>Der Moment, Warsaw, 18 September 1935 (National Library of Israel)</td><td>The death notice of Yaakov Markuza</td></tr>
+<tr><td>Skanoteka: Warsaw births 1865, district IV, record 397</td><td>Yaakov Shulim, son of Mordechai Meir and Hinda Machla</td></tr>
+<tr><td>Obwieszczenia Publiczne, 3 March 1928 and 28 June 1930</td><td>Jakób-Szulim Markuzy, Twarda 10</td></tr>
+<tr><td>JRI-Poland (index)</td><td>41 Markuza records in Warsaw, and the entries under the name Markus</td></tr>
+<tr><td><a href="https://cemetery.jewish.org.pl/id_79455/info/">Gravestone of Israel Markuzy, Okopowa</a></td><td>An early Markuza in Warsaw</td></tr>
+<tr><td><a href="https://www.nli.org.il/he/newspapers/nfolkscajtung/1938/01/05/01/article/37">Naye Folkstsaytung, 5 January 1938</a></td><td>"<bdi lang="he">מארקוזע און אייזענבערג</bdi>" (Markuze and Eisenberg)</td></tr>
+<tr><td>Monitor Polski nr 56, 10 March 1938, p. 6 (Polona)</td><td>The bill of "Markuze i Ejzenberg"</td></tr>
+<tr><td><a href="https://getto.pl">Warsaw Ghetto database, getto.pl</a></td><td>The tenants of Pawia 36 during the ghetto period</td></tr>
+<tr><td>HaTsefira, 14 March 1889 (National Library of Israel)</td><td>The death of Azriel Markuza</td></tr>
+<tr><td><a href="https://www.warszawa1939.pl/widok/pawia-0">warszawa1939.pl, Pawia Street</a></td><td>A photo of the street during the war</td></tr>
+</tbody></table></div>
+<p style="font-size:15px;color:var(--mute);margin-top:18px">The research was carried out in November–December 2026. The booklet will be updated when answers arrive from the archives.</p>
+<div class="folio">20</div>
+</div>
+</section>
+</main>
 <nav class="bar" aria-label="ניווט בין הדפים">
  <button id="prev" aria-label="הדף הקודם">→ הקודם</button>
  <span class="count" id="count">דף 1 מתוך 20</span>
@@ -1077,35 +1967,57 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 
 <script>
 {
-const book=document.getElementById('book');
-const pages=[...book.querySelectorAll('.page')];
-const count=document.getElementById('count'),prev=document.getElementById('prev'),next=document.getElementById('next');
-let cur=0;
-const show=i=>{cur=i;count.textContent='דף '+(i+1)+' מתוך '+pages.length;prev.disabled=i===0;next.disabled=i===pages.length-1;};
-const go=i=>{i=Math.max(0,Math.min(pages.length-1,i));pages[i].scrollIntoView({behavior:'smooth',block:'nearest',inline:'start'});show(i);};
-const io=new IntersectionObserver(es=>{for(const e of es){if(e.isIntersecting&&e.intersectionRatio>.6)show(pages.indexOf(e.target));}},{root:book,threshold:[.6]});
-pages.forEach(p=>io.observe(p));
+const $=id=>document.getElementById(id);
+const L={
+ he:{book:$('book'),tree:$('treebox'),title:'ספרון משפחת מרקוזה',page:(n,t)=>'דף '+n+' מתוך '+t,prev:'→ הקודם',next:'הבא ←',prevA:'הדף הקודם',nextA:'הדף הבא',nav:'ניווט בין הדפים',lb:'תצוגה מוגדלת',zoomIn:'הגדלה',zoomOut:'הקטנה',close:'סגירה ✕',dir:'rtl'},
+ en:{book:$('book-en'),tree:$('en-treebox'),title:'The Markuza Family Booklet',page:(n,t)=>'Page '+n+' of '+t,prev:'← Previous',next:'Next →',prevA:'Previous page',nextA:'Next page',nav:'Page navigation',lb:'Enlarged view',zoomIn:'Enlarge',zoomOut:'Reduce',close:'Close ✕',dir:'ltr'}};
+for(const k in L)L[k].pages=[...L[k].book.querySelectorAll('.page')];
+const count=$('count'),prev=$('prev'),next=$('next');
+let lang='he',cur=0;
+const show=i=>{const l=L[lang];cur=i;count.textContent=l.page(i+1,l.pages.length);prev.disabled=i===0;next.disabled=i===l.pages.length-1;};
+const go=(i,b)=>{const p=L[lang].pages;i=Math.max(0,Math.min(p.length-1,i));p[i].scrollIntoView({behavior:b||'smooth',block:'nearest',inline:'start'});show(i);};
+for(const k in L){const l=L[k];const io=new IntersectionObserver(es=>{for(const e of es){if(k===lang&&e.isIntersecting&&e.intersectionRatio>.6)show(l.pages.indexOf(e.target));}},{root:l.book,threshold:[.6]});l.pages.forEach(p=>io.observe(p));}
 prev.addEventListener('click',()=>go(cur-1));
 next.addEventListener('click',()=>go(cur+1));
 document.querySelectorAll('[data-go]').forEach(b=>b.addEventListener('click',()=>go(+b.dataset.go)));
-const lb=document.getElementById('lb'),lbimg=document.getElementById('lbimg'),lbbox=document.getElementById('lbbox'),lbcap=document.getElementById('lbcap'),lbzoom=document.getElementById('lbzoom');
-const open=img=>{lbimg.src=img.dataset.full||img.src;lbimg.alt=img.alt;lbcap.textContent=img.alt;lbbox.classList.remove('big');lbzoom.textContent='הגדלה';lb.classList.add('on');document.getElementById('lbclose').focus();};
+const lb=$('lb'),lbimg=$('lbimg'),lbbox=$('lbbox'),lbcap=$('lbcap'),lbzoom=$('lbzoom');
+const open=img=>{lbimg.src=img.dataset.full||img.src;lbimg.alt=img.alt;lbcap.textContent=img.alt;lbbox.classList.remove('big');lbzoom.textContent=L[lang].zoomIn;lb.classList.add('on');$('lbclose').focus();};
 const close=()=>{lb.classList.remove('on');lbimg.removeAttribute('src');};
-const zoom=()=>{const b=lbbox.classList.toggle('big');lbzoom.textContent=b?'הקטנה':'הגדלה';};
+const zoom=()=>{const b=lbbox.classList.toggle('big');lbzoom.textContent=b?L[lang].zoomOut:L[lang].zoomIn;};
 document.querySelectorAll('figure img,.photo img').forEach(img=>{img.addEventListener('click',()=>open(img));img.addEventListener('keydown',e=>{if(e.key==='Enter')open(img);});});
-document.getElementById('lbclose').addEventListener('click',close);
+$('lbclose').addEventListener('click',close);
 lbzoom.addEventListener('click',zoom);
 lbimg.addEventListener('click',zoom);
 document.addEventListener('keydown',e=>{
  if(lb.classList.contains('on')){if(e.key==='Escape')close();return;}
- if(e.key==='ArrowLeft'){e.preventDefault();go(cur+1);}
- else if(e.key==='ArrowRight'){e.preventDefault();go(cur-1);}
+ const d=L[lang].dir==='rtl'?1:-1;
+ if(e.key==='ArrowLeft'){e.preventDefault();go(cur+d);}
+ else if(e.key==='ArrowRight'){e.preventDefault();go(cur-d);}
 });
-show(0);
 // on narrow screens open the tree centred on Yitzchak Meir
-const tb=document.getElementById('treebox'),me=tb.querySelector('.bx.me');
-const centre=()=>{const a=tb.getBoundingClientRect(),m=me.getBoundingClientRect();tb.scrollLeft+=(m.left+m.width/2)-(a.left+a.width/2);};
-centre();addEventListener('resize',centre);
+const centre=()=>{const tb=L[lang].tree,me=tb.querySelector('.bx.me');const a=tb.getBoundingClientRect(),m=me.getBoundingClientRect();tb.scrollLeft+=(m.left+m.width/2)-(a.left+a.width/2);};
+addEventListener('resize',centre);
+// language switch: same page in the other language
+const setLang=(k,save)=>{
+ const i=cur;lang=k;const l=L[k];
+ for(const x in L)L[x].book.hidden=x!==k;
+ const h=document.documentElement;h.lang=k;h.dir=l.dir;document.title=l.title;
+ prev.textContent=l.prev;next.textContent=l.next;prev.setAttribute('aria-label',l.prevA);next.setAttribute('aria-label',l.nextA);
+ prev.parentElement.setAttribute('aria-label',l.nav);lb.setAttribute('aria-label',l.lb);lbzoom.textContent=l.zoomIn;$('lbclose').textContent=l.close;
+ l.pages[i].querySelector('.sheet').scrollTop=0;
+ go(i,'instant');centre();
+ if(save)try{localStorage.setItem('booklet-lang',k)}catch(e){}
+};
+for(const [k,o,name] of [['he','en','English'],['en','he','עברית']])L[k].pages.forEach(p=>{
+ const b=document.createElement('button');b.className='lang';b.lang=o;b.textContent=name;
+ b.addEventListener('click',()=>{setLang(o,true);L[o].pages[cur].querySelector('.lang').focus({preventScroll:true});});
+ (p.querySelector('.run')||p.querySelector('.sheet')).append(b);
+});
+let first='he';
+try{first=localStorage.getItem('booklet-lang')||'he'}catch(e){}
+if(location.hash.startsWith('#en-'))first='en';else if(location.hash.length>1)first='he';
+if(first==='en'){setLang('en');if(location.hash.startsWith('#en-')){const t=$(location.hash.slice(1));if(t)t.scrollIntoView();}}
+else{show(0);centre();}
 }
 </script>
 </body>
