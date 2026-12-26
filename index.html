@@ -87,7 +87,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 #book-en .cover .sheet,#book-en.book .cover .sheet{background-image:linear-gradient(to right,rgba(0,0,0,.28),rgba(0,0,0,0) 34px)}
 #book-en .tl li{padding:0 0 16px 18px}
 #book-en .cv h1{font-size:clamp(40px,7vw,72px)}
-#book-en .tree .nm{font-size:14px}#book-en .tree .dt,#book-en .tree .lb{font-size:11.8px}
+#book-en .tree .nm{font-size:14px}#book-en .tree .dt,#book-en .tree .lb{font-size:11.2px}
 </style>
 </head>
 <body>
@@ -115,19 +115,22 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    </div>
    <div class="photo"><img src="img/cover.jpg" data-full="img/passport-3.jpg" alt="יצחק מאיר מרקוזה, תמונת הדרכון" tabindex="0"><p>יצחק מאיר מרקוזה<br>מתוך דרכונו הפולני, 1934</p></div>
   </div>
-  <div class="cvfoot">להחלפת דף: החלקה, החצים בתחתית, או מקשי החצים במקלדת<br><span style="font-size:12.5px;opacity:.8">עודכן לאחרונה: 26 בדצמבר 2026</span></div>
+  <div class="cvfoot">להחלפת דף: החלקה, החצים בתחתית, או מקשי החצים במקלדת<br><span style="font-size:12.5px;opacity:.8">עודכן לאחרונה: 27 בדצמבר 2026</span></div>
  </div>
 </section>
 
 <style>
 .treehint{display:none;font-size:14px;color:var(--mute);margin:0 0 6px}@media(max-width:860px){.treehint{display:block}}
-.tree{width:100%;height:auto;display:block;direction:ltr}
+.tree{width:100%;min-width:740px;height:auto;display:block;direction:ltr}
+@media(max-width:600px){.tree{min-width:900px}}
 .tree text{font-family:Assistant,sans-serif}
 .tree .nm{font-size:15px;font-weight:700;fill:var(--ink)}
 .tree .dt{font-size:12.5px;fill:var(--mute)}
 .tree .lb{font-size:12.5px;fill:var(--mute)}
 .tree .bx{fill:var(--paper);stroke:var(--mute);stroke-width:1.2}
 .tree .bx.h{stroke:var(--amber);stroke-dasharray:6 5}
+.tree .bx.dl{stroke:var(--blue);stroke-width:2.2}
+.tree .pl{fill:var(--paper)}
 .tree .bx.me{fill:var(--blue-t);stroke:var(--blue);stroke-width:2.2}
 .tree .s{stroke:var(--mute);stroke-width:1.4;fill:none}
 .tree .hl{stroke:var(--amber);stroke-width:1.5;stroke-dasharray:6 5;fill:none}
@@ -135,96 +138,143 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 <section class="page" aria-label="עץ המשפחה">
  <div class="sheet">
   <div class="run"><span>משפחת מרקוזה</span><span>עץ המשפחה</span></div>
-  <h2>עץ המשפחה: הענף של חנוך</h2>
-  <p>על האנשים האלה מספר הספרון, והמסמכים עצמם מופיעים בפרקים 3 עד 7. העץ מציג רק את הענף של חנוך. קו רציף נשען על מסמך, וקו מקווקו הוא קשר שעוד לא מוכח, ולידו כתוב כמה הוא בטוח. קרובים שהקשר אליהם פחות בטוח מופיעים במסגרת מקווקוות. ארבעת הבנים מתועדים ברשומות הלידה של טרצ׳ין, והבת גינדה-מחלה בספר הלידות של ורשה (נמצאה בדצמבר 2026).</p>
-  <p class="treehint">אפשר לגרור את העץ לצדדים.</p>
-  <div class="scroll" id="treebox"><svg class="tree" viewBox="0 -65 1050 755" role="img" aria-label="עץ משפחת מרקוזה, הענף של חנוך" style="min-width:740px">
-   <path class="hl" d="M470 128V164"/>
-   <path class="s" d="M470 133H885V170"/>
-   <path class="hl" d="M470 22V56"/>
-   <path class="hl" d="M470 39H800V56"/>
-   <rect class="bx" x="330" y="-50" width="280" height="72" rx="8"/>
-   <text class="nm" x="470" y="-26" text-anchor="middle" direction="rtl">מרדכי שעיה ושיינדלה מרקוזה</text>
-   <text class="dt" x="470" y="-9" text-anchor="middle" direction="rtl">הוא: נולד בערך 1778, לבלר · היא: כנראה בת יואל</text>
-   <text class="dt" x="470" y="8" text-anchor="middle" direction="rtl">ורשה, רחוב ריבאקי 1830, קלופוט 1836</text>
-   <text class="lb" x="460" y="34" text-anchor="end" style="fill:var(--blue)">מוכח במצבה: חיים פלטיאל בן מרדכי</text>
-   <text class="lb" x="460" y="49" text-anchor="end" style="fill:var(--amber)">כמעט ודאי: שזה פלטה, ושאביו מרדכי שעיה</text>
-   <text class="lb" x="810" y="51" style="fill:var(--amber)">השערה</text>
-   <rect class="bx" x="760" y="170" width="250" height="88" rx="8"/>
-   <text class="nm" x="885" y="194" text-anchor="middle" direction="rtl">יצחק מאיר מרקוס</text>
-   <text class="dt" x="885" y="211" text-anchor="middle" direction="rtl">נולד 2.11.1868, ורשה · בן פלטה ושרה</text>
-   <text class="dt" x="885" y="227" text-anchor="middle" direction="rtl">כמעט ודאי: דוד של חנוך</text>
-   <text class="dt" x="885" y="244" text-anchor="middle" direction="rtl" style="fill:var(--ink);font-weight:700">לא יצחק מאיר שלנו, שנולד ב-1904</text>
-   <rect class="bx h" x="690" y="56" width="220" height="56" rx="8"/>
-   <text class="nm" x="800" y="80" text-anchor="middle" direction="rtl">דניאל מרקוזה</text>
-   <text class="dt" x="800" y="97" text-anchor="middle" direction="rtl">נולד בערך 1817 · אולי אח של פלטה</text>
-   <path class="s" d="M470 252V276H405V300"/>
-   <path class="hl" d="M470 276H665V300"/>
-   <path class="s" d="M145 236V300"/>
-   <path class="s" d="M250 328H290"/>
-   <path class="s" d="M270 328V428M90 428H930M90 428V450M270 428V450M500 428V450M725 428V450M930 428V450"/>
-   <path class="s" d="M500 538V600M270 600V570H500"/>
-   <text class="lb" x="480" y="147" style="fill:var(--blue)">מוכח: מרדכי אריה הוא בן חיים פלטיאל</text>
-   <text class="lb" x="480" y="160" style="fill:var(--amber)">כמעט ודאי: שהוא מרדכי לייב, אביו של חנוך</text>
-   <text class="lb" x="398" y="294" text-anchor="end">רשומת 1899</text>
-   <text class="lb" x="153" y="272">רשומת 1899</text>
-   <text class="lb" x="278" y="412">נישאו בטרצ׳ין, 27.7.1899</text>
-   <rect class="bx" x="330" y="56" width="280" height="72" rx="8"/>
-   <text class="nm" x="470" y="80" text-anchor="middle" direction="rtl">פלטה (חיים פלטיאל) ושרה מרקוזה</text>
-   <text class="dt" x="470" y="97" text-anchor="middle" direction="rtl">הוא: נולד בערך 1827 · נקרא גם מרקוס</text>
-   <text class="dt" x="470" y="114" text-anchor="middle" direction="rtl">נפטר כנראה בין 1905 ל-1908</text>
-   <rect class="bx" x="330" y="164" width="280" height="88" rx="8"/>
-   <text class="nm" x="470" y="188" text-anchor="middle">מרדכי לייב וגינדה מיכלה מרקוזה</text>
-   <text class="dt" x="470" y="205" text-anchor="middle">הורי חנוך · גרו בוורשה ב-1899</text>
-   <text class="dt" x="470" y="221" text-anchor="middle">הוא: כמעט ודאי מרדכי לבק (מרדכי אריה), 1847–1911</text>
-   <text class="dt" x="470" y="237" text-anchor="middle">היא: כמעט ודאי לבית שידלובר, נפטרה 11.1.1901</text>
-   <rect class="bx" x="40" y="164" width="210" height="72" rx="8"/>
-   <text class="nm" x="145" y="188" text-anchor="middle">אברהם משה וברכה רצימור</text>
-   <text class="dt" x="145" y="205" text-anchor="middle">נישאו באופוצ׳נו, 24.10.1878</text>
-   <text class="dt" x="145" y="221" text-anchor="middle">סוחר מטרצ׳ין · היא: לבית אלפוס</text>
-   <rect class="bx" x="40" y="300" width="210" height="56" rx="8"/>
-   <text class="nm" x="145" y="324" text-anchor="middle">חיה פרל רצימור</text>
-   <text class="dt" x="145" y="341" text-anchor="middle">נולדה 20.8.1880, אופוצ׳נו</text>
-   <rect class="bx" x="290" y="300" width="230" height="88" rx="8"/>
-   <text class="nm" x="405" y="324" text-anchor="middle">חנוך מרקוזה</text>
-   <text class="dt" x="405" y="341" text-anchor="middle">נולד בערך 1879, ורשה</text>
-   <text class="dt" x="405" y="357" text-anchor="middle">סוחר טקסטיל, טרצ׳ין ווורשה</text>
-   <text class="dt" x="405" y="373" text-anchor="middle">כנראה בעל פאביה 36 (1930)</text>
-   <rect class="bx h" x="550" y="300" width="230" height="72" rx="8"/>
-   <text class="nm" x="665" y="324" text-anchor="middle" direction="rtl">אחים (השערה)</text>
-   <text class="dt" x="665" y="341" text-anchor="middle" direction="rtl">יעקב שולים, 1865–1935</text>
-   <text class="dt" x="665" y="357" text-anchor="middle" direction="rtl">שלמה יצחק, 1866</text>
-   <rect class="bx" x="15" y="450" width="150" height="72" rx="8"/>
-   <text class="nm" x="90" y="474" text-anchor="middle">ישראל</text>
-   <text class="dt" x="90" y="491" text-anchor="middle">נולד 3.9.1900, טרצ׳ין</text>
-   <text class="dt" x="90" y="507" text-anchor="middle">נפטר 21.12.1900</text>
-   <rect class="bx" x="185" y="450" width="170" height="72" rx="8"/>
-   <text class="nm" x="270" y="474" text-anchor="middle">גינדה-מחלה</text>
-   <text class="dt" x="270" y="491" text-anchor="middle">נולדה 22.11.1901, ורשה</text>
-   <text class="dt" x="270" y="507" text-anchor="middle">גורלה לא ידוע</text>
-   <rect class="bx me" x="375" y="450" width="250" height="104" rx="8"/>
-   <text class="nm" x="500" y="474" text-anchor="middle">יצחק מאיר מרקוזה</text>
-   <text class="dt" x="500" y="491" text-anchor="middle" style="fill:var(--ink)">נולד 27.4.1904, טרצ׳ין</text>
-   <text class="dt" x="500" y="507" text-anchor="middle" style="fill:var(--ink)">סוחר בוורשה · עלה לארץ, כנראה ב-1933</text>
-   <text class="dt" x="500" y="523" text-anchor="middle" style="fill:var(--ink)">אשתו הראשונה: דבורה זילברשטיין</text>
-   <text class="dt" x="500" y="540" text-anchor="middle" style="fill:var(--ink)">היא: נולדה בערך 1905, נפטרה כנראה ב-1936</text>
-   <rect class="bx" x="645" y="450" width="160" height="72" rx="8"/>
-   <text class="nm" x="725" y="474" text-anchor="middle">חיים פלטה</text>
-   <text class="dt" x="725" y="491" text-anchor="middle">נולד 6.2.1908, טרצ׳ין</text>
-   <text class="dt" x="725" y="507" text-anchor="middle">גורלו לא ידוע</text>
-   <rect class="bx me" x="825" y="450" width="210" height="106" rx="8"/>
-   <text class="nm" x="930" y="474" text-anchor="middle">שמחה מרקוזה</text>
-   <text class="dt" x="930" y="491" text-anchor="middle">נולד 21.4.1909, טרצ׳ין</text>
-   <text class="dt" x="930" y="507" text-anchor="middle" direction="rtl">היגר לקנדה ב-1930 · Samuel Marcus</text>
-   <text class="dt" x="930" y="523" text-anchor="middle" direction="rtl">נפטר 28.2.1983, טורונטו</text>
-   <text class="dt" x="930" y="539" text-anchor="middle" direction="rtl">אשתו: אסתר מרקוס</text>
-   <rect class="bx" x="165" y="600" width="210" height="72" rx="8"/>
-   <text class="nm" x="270" y="624" text-anchor="middle">שמחה מרקוזה</text>
-   <text class="dt" x="270" y="641" text-anchor="middle">בנם של יצחק מאיר ודבורה</text>
-   <text class="dt" x="270" y="657" text-anchor="middle">נולד בערך 1926, נפטר ב-1949</text>
-   <rect class="bx" x="415" y="600" width="170" height="56" rx="8"/>
-   <text class="nm" x="500" y="624" text-anchor="middle">חיים מרקוזה</text>
-   <text class="dt" x="500" y="641" text-anchor="middle">בנו של יצחק מאיר</text>
+  <h2>עץ המשפחה</h2>
+  <p>על האנשים האלה מספר הספרון, והמסמכים עצמם מופיעים בפרקים 3 עד 7. הקו הישיר של המשפחה נמצא באמצע, במסגרות כחולות. בצדדים מופיעים האחים והאחיות ממשפחת מרקוזה שמצאנו בכל דור, גם מי שנפטרו צעירים וגם מי שלא המשכנו לחקור. "אינדקס בלבד" פירושו שראינו רק שורה באינדקס, ולא את הרשומה עצמה. קו רציף נשען על מסמך, וקו מקווקו הוא קשר שעוד לא מוכח, ולידו כתוב כמה הוא בטוח. קרובים שהקשר אליהם פחות בטוח מופיעים במסגרת מקווקוות. ארבעת הבנים מתועדים ברשומות הלידה של טרצ׳ין, והבת גינדה-מחלה בספר הלידות של ורשה (נמצאה בדצמבר 2026).</p>
+  <p class="treehint">אפשר לגרור את העץ לצדדים, כדי לראות את האחים והאחיות.</p>
+  <div class="scroll" id="treebox"><svg class="tree" viewBox="0 0 860 1300" role="img" aria-label="עץ משפחת מרקוזה, הקו הישיר באמצע והאחים והאחיות בצדדים">
+   <rect class="bx dl ctr" x="280" y="10" width="300" height="72" rx="8"/>
+   <text class="nm" x="430" y="32" text-anchor="middle" direction="rtl">מרדכי שעיה ושיינדלה מרקוזה</text>
+   <text class="dt" x="430" y="49" text-anchor="middle" direction="rtl">הוא: נולד בערך 1778, לבלר · היא: כנראה בת יואל</text>
+   <text class="dt" x="430" y="65" text-anchor="middle" direction="rtl">ורשה, רחוב ריבאקי 1830, קלופוט 1836</text>
+   <path class="hl" d="M430 82V150"/>
+   <rect class="pl" x="282" y="102" width="296" height="35"/>
+   <text class="lb" x="430" y="115" text-anchor="middle" direction="rtl" style="fill:var(--blue)">מוכח במצבה: חיים פלטיאל בן מרדכי</text>
+   <text class="lb" x="430" y="131" text-anchor="middle" direction="rtl" style="fill:var(--amber)">כמעט ודאי: שזה פלטה, ושאביו מרדכי שעיה</text>
+   <text class="lb" x="130" y="140" text-anchor="middle" direction="rtl">עוד ילדים של מרדכי שעיה ושיינדלה</text>
+   <rect class="bx" x="10" y="150" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="172" text-anchor="middle" direction="rtl">שרה</text>
+   <text class="dt" x="130" y="189" text-anchor="middle" direction="rtl">נולדה 15.5.1820</text>
+   <rect class="bx" x="10" y="216" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="238" text-anchor="middle" direction="rtl">הרשק</text>
+   <text class="dt" x="130" y="255" text-anchor="middle" direction="rtl">נפטר צעיר, בן שלוש (17.4.1836)</text>
+   <path class="s" d="M320 82V96H265V244M265 178H250M265 244H250"/>
+   <text class="lb" x="730" y="140" style="fill:var(--amber)" text-anchor="middle" direction="rtl">אולי עוד ילדים, הקשר לא מוכח</text>
+   <rect class="bx h" x="610" y="150" width="240" height="72" rx="8"/>
+   <text class="nm" x="730" y="172" text-anchor="middle" direction="rtl">דניאל מרקוזה</text>
+   <text class="dt" x="730" y="189" text-anchor="middle" direction="rtl">נולד בערך 1817</text>
+   <text class="dt" x="730" y="205" text-anchor="middle" direction="rtl">השערה: אולי אח של פלטה</text>
+   <rect class="bx h" x="610" y="232" width="240" height="72" rx="8"/>
+   <text class="nm" x="730" y="254" text-anchor="middle" direction="rtl">היל יוסל</text>
+   <text class="dt" x="730" y="271" text-anchor="middle" direction="rtl">נולד 4.7.1824, נפטר תינוק ב-1825</text>
+   <text class="dt" x="730" y="287" text-anchor="middle" direction="rtl" style="fill:var(--amber);font-weight:700">אינדקס בלבד</text>
+   <rect class="bx h" x="610" y="314" width="240" height="72" rx="8"/>
+   <text class="nm" x="730" y="336" text-anchor="middle" direction="rtl">חיה טמה</text>
+   <text class="dt" x="730" y="353" text-anchor="middle" direction="rtl">נולדה 14.2.1832</text>
+   <text class="dt" x="730" y="369" text-anchor="middle" direction="rtl" style="fill:var(--amber);font-weight:700">אינדקס בלבד</text>
+   <path class="hl" d="M540 82V96H595V350M595 186H610M595 268H610M595 350H610"/>
+   <rect class="bx dl" x="280" y="150" width="300" height="72" rx="8"/>
+   <text class="nm" x="430" y="172" text-anchor="middle" direction="rtl">פלטה (חיים פלטיאל) ושרה מרקוזה</text>
+   <text class="dt" x="430" y="189" text-anchor="middle" direction="rtl">הוא: נולד בערך 1827 · נקרא גם מרקוס</text>
+   <text class="dt" x="430" y="205" text-anchor="middle" direction="rtl">נפטר כנראה בין 1905 ל-1908</text>
+   <path class="hl" d="M430 222V458"/>
+   <rect class="pl" x="282" y="407" width="296" height="35"/>
+   <text class="lb" x="430" y="420" text-anchor="middle" direction="rtl" style="fill:var(--blue)">מוכח: מרדכי אריה הוא בן חיים פלטיאל</text>
+   <text class="lb" x="430" y="436" text-anchor="middle" direction="rtl" style="fill:var(--amber)">כמעט ודאי: שהוא מרדכי לייב, אביו של חנוך</text>
+   <text class="lb" x="130" y="448" text-anchor="middle" direction="rtl">עוד ילדים של פלטה ושרה</text>
+   <text class="lb" x="730" y="448" text-anchor="middle" direction="rtl">עוד ילדים של פלטה ושרה</text>
+   <rect class="bx" x="10" y="458" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="480" text-anchor="middle" direction="rtl">דבורה</text>
+   <text class="dt" x="130" y="497" text-anchor="middle" direction="rtl">נפטרה תינוקת, בת חודש (13.4.1870)</text>
+   <rect class="bx" x="10" y="524" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="546" text-anchor="middle" direction="rtl">ברוך פייבל</text>
+   <text class="dt" x="130" y="563" text-anchor="middle" direction="rtl">נולד 26.6.1880</text>
+   <path class="s" d="M320 222V400H265V552M265 486H250M265 552H250"/>
+   <rect class="bx h" x="10" y="590" width="240" height="72" rx="8"/>
+   <text class="nm" x="130" y="612" text-anchor="middle" direction="rtl">רבקה</text>
+   <text class="dt" x="130" y="629" text-anchor="middle" direction="rtl">נרשמה ב-1871 · בת פלטה</text>
+   <text class="dt" x="130" y="645" text-anchor="middle" direction="rtl" style="fill:var(--amber);font-weight:700">אינדקס בלבד</text>
+   <path class="hl" d="M335 222V406H273V626H250"/>
+   <rect class="bx" x="610" y="458" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="480" text-anchor="middle" direction="rtl">נחומה</text>
+   <text class="dt" x="730" y="497" text-anchor="middle" direction="rtl">נולדה 20.12.1862</text>
+   <rect class="bx" x="610" y="524" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="546" text-anchor="middle" direction="rtl">עידס</text>
+   <text class="dt" x="730" y="563" text-anchor="middle" direction="rtl">נולדה 18.7.1865</text>
+   <rect class="bx" x="610" y="590" width="240" height="88" rx="8"/>
+   <text class="nm" x="730" y="612" text-anchor="middle" direction="rtl">יצחק מאיר מרקוס</text>
+   <text class="dt" x="730" y="629" text-anchor="middle" direction="rtl">נולד 2.11.1868, ורשה</text>
+   <text class="dt" x="730" y="645" text-anchor="middle" direction="rtl">כמעט ודאי: דוד של חנוך</text>
+   <text class="dt" x="730" y="661" text-anchor="middle" direction="rtl" style="fill:var(--ink);font-weight:700">לא יצחק מאיר שלנו, שנולד ב-1904</text>
+   <path class="s" d="M540 222V400H595V634M595 486H610M595 552H610M595 634H610"/>
+   <rect class="bx dl" x="280" y="458" width="300" height="88" rx="8"/>
+   <text class="nm" x="430" y="480" text-anchor="middle" direction="rtl">מרדכי לייב וגינדה מיכלה מרקוזה</text>
+   <text class="dt" x="430" y="497" text-anchor="middle" direction="rtl">הורי חנוך · גרו בוורשה ב-1899</text>
+   <text class="dt" x="430" y="513" text-anchor="middle" direction="rtl">הוא: כמעט ודאי מרדכי לבק (מרדכי אריה), 1847–1911</text>
+   <text class="dt" x="430" y="529" text-anchor="middle" direction="rtl">היא: כמעט ודאי לבית שידלובר, נפטרה 11.1.1901</text>
+   <rect class="bx" x="10" y="722" width="240" height="72" rx="8"/>
+   <text class="nm" x="130" y="744" text-anchor="middle" direction="rtl">אברהם משה וברכה רצימור</text>
+   <text class="dt" x="130" y="761" text-anchor="middle" direction="rtl">הורי חיה פרל · נישאו באופוצ׳נו, 24.10.1878</text>
+   <text class="dt" x="130" y="777" text-anchor="middle" direction="rtl">סוחר מטרצ׳ין · היא: לבית אלפוס</text>
+   <path class="s" d="M130 794V828"/>
+   <text class="lb" x="138" y="815" text-anchor="start">רשומת 1899</text>
+   <path class="s" d="M430 546V828"/>
+   <rect class="pl" x="282" y="678" width="296" height="19"/>
+   <text class="lb" x="430" y="691" text-anchor="middle" direction="rtl" style="fill:var(--blue)">מוכח: רשומת הנישואים, 1899</text>
+   <rect class="bx" x="10" y="828" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="850" text-anchor="middle" direction="rtl">חיה פרל רצימור</text>
+   <text class="dt" x="130" y="867" text-anchor="middle" direction="rtl">נולדה 20.8.1880, אופוצ׳נו</text>
+   <rect class="bx dl" x="280" y="828" width="300" height="88" rx="8"/>
+   <text class="nm" x="430" y="850" text-anchor="middle" direction="rtl">חנוך מרקוזה</text>
+   <text class="dt" x="430" y="867" text-anchor="middle" direction="rtl">נולד בערך 1879, ורשה</text>
+   <text class="dt" x="430" y="883" text-anchor="middle" direction="rtl">סוחר טקסטיל, טרצ׳ין ווורשה</text>
+   <text class="dt" x="430" y="899" text-anchor="middle" direction="rtl">כנראה בעל פאביה 36 (1930)</text>
+   <path class="s" d="M250 856H280"/>
+   <text class="lb" x="730" y="804" style="fill:var(--amber)" text-anchor="middle" direction="rtl">אולי אחים של חנוך (השערה)</text>
+   <rect class="bx h" x="610" y="814" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="836" text-anchor="middle" direction="rtl">יעקב שולים</text>
+   <text class="dt" x="730" y="853" text-anchor="middle" direction="rtl">נולד 7.3.1865, נפטר ב-1935, בן 70</text>
+   <rect class="bx h" x="610" y="880" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="902" text-anchor="middle" direction="rtl">שלמה יצחק</text>
+   <text class="dt" x="730" y="919" text-anchor="middle" direction="rtl">נולד 3.5.1866</text>
+   <path class="hl" d="M540 546V692H595V908M595 842H610M595 908H610"/>
+   <path class="s" d="M265 856V966M181 966H767M306 966V988M554 966V988M767 966V988"/>
+   <text class="lb" x="275" y="957" text-anchor="start">נישאו בטרצ׳ין, 27.7.1899</text>
+   <rect class="bx" x="10" y="988" width="161" height="88" rx="8"/>
+   <text class="nm" x="90.5" y="1010" text-anchor="middle" direction="rtl">ישראל</text>
+   <text class="dt" x="90.5" y="1027" text-anchor="middle" direction="rtl">נולד 3.9.1900, טרצ׳ין</text>
+   <text class="dt" x="90.5" y="1043" text-anchor="middle" direction="rtl">נפטר תינוק, 21.12.1900</text>
+   <text class="dt" x="90.5" y="1059" text-anchor="middle" direction="rtl">בן שלושה וחצי חודשים</text>
+   <rect class="bx" x="10" y="1086" width="161" height="72" rx="8"/>
+   <text class="nm" x="90.5" y="1108" text-anchor="middle" direction="rtl">גינדה-מחלה</text>
+   <text class="dt" x="90.5" y="1125" text-anchor="middle" direction="rtl">נולדה 22.11.1901, ורשה</text>
+   <text class="dt" x="90.5" y="1141" text-anchor="middle" direction="rtl">גורלה לא ידוע</text>
+   <path class="s" d="M181 966V1122M181 1032H171M181 1122H171"/>
+   <rect class="bx me" x="187" y="988" width="238" height="120" rx="8"/>
+   <text class="nm" x="306" y="1010" text-anchor="middle" direction="rtl">יצחק מאיר מרקוזה</text>
+   <text class="dt" x="306" y="1027" text-anchor="middle" direction="rtl" style="fill:var(--ink)">נולד 27.4.1904, טרצ׳ין</text>
+   <text class="dt" x="306" y="1043" text-anchor="middle" direction="rtl" style="fill:var(--ink)">סוחר בוורשה · עלה לארץ, כנראה ב-1933</text>
+   <text class="dt" x="306" y="1059" text-anchor="middle" direction="rtl" style="fill:var(--ink)">אשתו הראשונה: דבורה זילברשטיין</text>
+   <text class="dt" x="306" y="1075" text-anchor="middle" direction="rtl" style="fill:var(--ink)">היא: נולדה בערך 1905,</text>
+   <text class="dt" x="306" y="1091" text-anchor="middle" direction="rtl" style="fill:var(--ink)">נפטרה כנראה ב-1936</text>
+   <rect class="bx me" x="435" y="988" width="238" height="104" rx="8"/>
+   <text class="nm" x="554" y="1010" text-anchor="middle" direction="rtl">שמחה מרקוזה</text>
+   <text class="dt" x="554" y="1027" text-anchor="middle" direction="rtl" style="fill:var(--ink)">נולד 21.4.1909, טרצ׳ין</text>
+   <text class="dt" x="554" y="1043" text-anchor="middle" direction="rtl" style="fill:var(--ink)">היגר לקנדה ב-1930 · Samuel Marcus</text>
+   <text class="dt" x="554" y="1059" text-anchor="middle" direction="rtl" style="fill:var(--ink)">נפטר 28.2.1983, טורונטו</text>
+   <text class="dt" x="554" y="1075" text-anchor="middle" direction="rtl" style="fill:var(--ink)">אשתו: אסתר מרקוס</text>
+   <rect class="bx" x="689" y="988" width="161" height="72" rx="8"/>
+   <text class="nm" x="769.5" y="1010" text-anchor="middle" direction="rtl">חיים פלטה</text>
+   <text class="dt" x="769.5" y="1027" text-anchor="middle" direction="rtl">נולד 6.2.1908, טרצ׳ין</text>
+   <text class="dt" x="769.5" y="1043" text-anchor="middle" direction="rtl">גורלו לא ידוע</text>
+   <path class="s" d="M306 1108V1182M195 1202V1182H415V1202"/>
+   <rect class="bx" x="85" y="1202" width="220" height="88" rx="8"/>
+   <text class="nm" x="195" y="1224" text-anchor="middle" direction="rtl">שמחה מרקוזה</text>
+   <text class="dt" x="195" y="1241" text-anchor="middle" direction="rtl">בנם של יצחק מאיר ודבורה</text>
+   <text class="dt" x="195" y="1257" text-anchor="middle" direction="rtl">נולד בערך 1926</text>
+   <text class="dt" x="195" y="1273" text-anchor="middle" direction="rtl">נפטר צעיר, בן 22 (1949)</text>
+   <rect class="bx" x="320" y="1202" width="190" height="56" rx="8"/>
+   <text class="nm" x="415" y="1224" text-anchor="middle" direction="rtl">חיים מרקוזה</text>
+   <text class="dt" x="415" y="1241" text-anchor="middle" direction="rtl">בנו של יצחק מאיר</text>
   </svg></div>
   <div class="folio">2</div>
  </div>
@@ -246,7 +296,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <h2>תוכן הספרון</h2>
   <p class="lead">יצחק מאיר מרקוזה עלה לארץ מוורשה, כנראה ב-1933. הספרון מספר מאיפה הוא בא: מקור השם, המקומות שבהם חיה המשפחה, ומה שמצאנו על אביו חנוך, עליו, על אשתו הראשונה דבורה ובנם שמחה, ועל אחיו שמחה בונים שהיגר לקנדה.</p>
   <div class="toc">
-   <button data-go="1"><span class="n"></span><span><b>עץ המשפחה</b><br><span>הענף של חנוך, במבט אחד</span></span><span class="pg">2</span></button>
+   <button data-go="1"><span class="n"></span><span><b>עץ המשפחה</b><br><span>כל הדורות, עם האחים והאחיות</span></span><span class="pg">2</span></button>
    <button data-go="3"><span class="n">1</span><span><b>השם מרקוזה</b><br><span>מה הוא אומר, מתי נוצר, ואיפה חיו משפחות מרקוזה בפולין</span></span><span class="pg">4</span></button>
    <button data-go="6"><span class="n">2</span><span><b>טרצ׳ין וורשה</b><br><span>העיירה של משפחת האם והעיר של משפחת האב</span></span><span class="pg">7</span></button>
    <button data-go="8"><span class="n">3</span><span><b>הדורות הקודמים</b><br><span>מבט כללי, ואחריו דף לכל דור: הורי חנוך, פלטה ושרה, מרדכי שעיה ושיינדלה</span></span><span class="pg">9</span></button>
@@ -589,7 +639,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <figure><img alt="רשימת תושבי ורשה 1854, פלטה מרקוז, בית 2650a" loading="lazy" src="img/pelta-1854-ann.jpg" tabindex="0"/><figcaption>פלטה ברשימת התושבים, 1854, עם סימון ותרגום. מקור: <a href="https://polona.pl/item-view/c0a46e1e-a420-4bd6-a3d4-af1b2848610c?page=231">Polona</a>.</figcaption></figure>
   <h3 id="stone-paltiel">המצבה של חיים פלטיאל, בן מרדכי <span class="tag p">מוכח</span></h3>
   <p>באוקופובה קבור גם חיים פלטיאל מרקוזה, בן מרדכי. <span class="tag p">מוכח</span> שהוא פלטה עצמו, סבו של חנוך, זה <span class="tag c">כמעט ודאי</span>: גם אביו של פלטה נקרא מרדכי, וגם על המצבה של בנו מרדכי אריה כתוב פלטיאל. בחלק הגלוי של האבן לא מצאנו תאריך, וגם במאגר התאריך חסר.</p>
-  <p><b>מה צוות המאגר קרא על האבן:</b> השם עצמו כבר היה מתחת לאדמה. הצוות כתב לנו בדצמבר 2026 שחפר כ-30 ס"מ, קרא את שם האב, מרדכי, ואישר את שם המשפחה. כלומר, הפרטים האלה באים מקריאה של האבן עצמה. <span class="tag p">מוכח</span> הקריאה היא של הצוות, ואין לנו צילום של החלק הזה. אולי גם תאריך הפטירה נמצא עמוק יותר. לחפור יותר מזה מותר רק בשיקום מקצועי בתשלום, בפיקוח הוועדה הרבנית לבתי קברות.</p>
+  <p><b>מה צוות המאגר קרא על האבן:</b> השם עצמו כבר היה מתחת לאדמה. הצוות כתב לנו בדצמבר 2026 שחפר כ-30 ס"מ, קרא את שם האב, מרדכי, ואישר את שם המשפחה. כלומר, הפרטים האלה באים מקריאה של האבן עצמה. <span class="tag p">מוכח</span> הקריאה היא של הצוות, ואין לנו צילום של החלק הזה.</p>
   <figure><img alt="המצבה של חיים פלטיאל מרקוזה, אוקופובה, ורשה" loading="lazy" src="img/stone-paltiel-ann.jpg" tabindex="0"/><figcaption>המצבה של חיים פלטיאל מרקוזה, עם סימון והסבר. התצלום שייך ל<a href="https://cemetery.jewish.org.pl/">מאגר בתי הקברות היהודיים בפולין</a>, ומופיע כאן באישורם, לשימוש לא מסחרי.</figcaption></figure>
   <p><b>גם כאן השם מוסתר באקרוסטיכון: פלטיאל.</b> <span class="tag s">השערה חזקה</span> כל שורה בנויה משני חצאים. האותיות הראשונות של החצאים בשורות 2 עד 4 הן פ, ל, ט, י, א, ל, וזה השם שרשום במאגר. שאלנו את צוות המאגר על האקרוסטיכון, והם ענו שהמנהג נפוץ באופן מפתיע באוקופובה. על המנהג ראו <a href="#acrostic">בדף 10</a>.</p>
   <p><b>הקווים הקטנים:</b> ליד כל אחת מהאותיות האלה חרוט קו קטן ואלכסוני, כנראה כדי להראות לקורא אילו אותיות לחבר. זו התרשמות שלנו מהאבן, ולא מצאנו מקור שמתאר סימון כזה. שאלנו על כך גם את צוות המאגר, והתשובה שלהם לא התייחסה לקווים. קווים דומים יש גם בשורה 1, ליד א ו-צ. כנראה השורה הזאת היא רק פתיחה, והשם מתחיל בשורה 2. אפשר גם שהאותיות רומזות ל"איש צדיק": זה אחד מ-12 הפירושים של א"צ ב<a href="https://benyehuda.org/read/37578">ספר ראשי תיבות של אברהם יצחק שטרן, 1926</a>, אבל לא מצאנו שזה קיצור מקובל על מצבות. <span class="tag h">השערה</span> גם בשורה 5 יש קווים, ועדיין לא ידוע לנו מה האותיות שם אומרות.</p>
@@ -615,6 +665,8 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <figure><img alt="רשומת הלידה של עידס מרקוס, ורשה 1865" loading="lazy" src="img/birth-1865-ides-ann.jpg" tabindex="0"/><figcaption>רשומת הלידה של עידס, ורשה 1865, רשומה 249, עם סימון ותרגום. מקור: Skanoteka, האגודה הגנאלוגית הפולנית.</figcaption></figure>
   <figure><img alt="רשומת הלידה של נחומה מרקוס, נולדה 1862, נרשמה 1865" loading="lazy" src="img/birth-1862-nachuma-ann.jpg" tabindex="0"/><figcaption>רשומת הלידה של נחומה, אחותה של עידס. היא נולדה ב-1862 ונרשמה באותו יום כמו עידס, רשומה 248. מקור: Skanoteka, האגודה הגנאלוגית הפולנית.</figcaption></figure>
   <figure><img alt="רשומת הלידה של ברוך פייבל מרקוזה, ורשה 1880" loading="lazy" src="img/birth-1880-boruch-ann.jpg" tabindex="0"/><figcaption>רשומת הלידה של ברוך פייבל, ורשה 1880, רובע X, רשומה 56, עם סימון ותרגום. מקור: szukajwarchiwach, אוסף 72/200, יחידה 151.</figcaption></figure>
+  <h3 id="rivka-1871">1871: רבקה, כנראה עוד בת של פלטה <span class="tag h">אינדקס בלבד</span></h3>
+  <p>באינדקס של JRI-Poland רשומה גם רבקה, בת של פלטה (רשומת לידה 116, ורשה 1871). ליד האם כתוב Fajwel ולא Apelblat, ולכן לא ברור אם גם היא בתה של שרה. גם ברשומה של מרדכי לבק מ-1847 האם היא "z Fajwlów". את הרשומה של רבקה לא ראינו, ולכן אין כאן צילום.</p>
   <h3 id="uncle-1868">1895: יצחק מאיר מרקוס, בן של פלטה ושרה <span class="tag p">מוכח</span></h3>
   <div class="note"><b>לא לבלבל:</b> זה <b>לא</b> יצחק מאיר מרקוזה שלנו, סבא רבא, שנולד ב-1904 (<a href="#yitzchak-meir">דף 17</a>). אלה שני אנשים שונים עם אותו שם פרטי, בהפרש של כ-35 שנים.</div>
   <p>ברשומת נישואים מוורשה, 1895, החתן הוא יצחק מאיר מרקוס (Icyk Majer Markus), זבן. הוא נולד בוורשה ב-2 בנובמבר 1868, והתחתן עם לאיה לינדה (Łaja Linde). הוריו הם פלטה ושרה לבית אפלבלט, והוא גר בבית 1312b ברחוב אורדינצקה. <span class="tag p">מוכח</span> אלה אותם הורים ואותו בית כמו ברשומות מ-1865 ומ-1880.</p>
@@ -655,6 +707,9 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <h3>אפריל 1836: הבן הרשק נפטר, ומרדכי שעיה חותם בכתב ידו <span class="tag p">מוכח</span></h3>
   <p>הרשק, בנם של מרדכי שעיה ושיינדלה, נפטר בגיל שלוש. האב בא לרשום את הפטירה וחתם בעצמו "markuza Mordka Szaie", באותיות לטיניות. זו החתימה הקדומה ביותר של בן משפחת מרקוזה שמצאנו. שם האישה והמקצוע זהים לאלה שברשומה מ-1830, ולכן זה אותו אדם.</p>
   <figure><img alt="רשומת הפטירה של הרשק מרקוזה, 1836, עם חתימת אביו מרדכי שעיה" loading="lazy" src="img/herszek-1836-ann.jpg" tabindex="0"/><figcaption>רשומת הפטירה של הרשק, ורשה 1836, רשומה 177, עם סימון ותרגום. מקור: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1836a&amp;kt=3&amp;plik=172-177.jpg">Skanoteka</a>.</figcaption></figure>
+  <h3 id="index-children">עוד ילדים של מרדכי שעיה ושיינדלה <span class="tag h">אינדקס בלבד</span></h3>
+  <p>באינדקס של JRI-Poland רשומים להם עוד ילדים. לא ראינו את הרשומות עצמן, ולכן אין כאן צילום:</p>
+  <ul><li><b>היל יוסל</b> (Hil Josel): נולד ב-4.7.1824, ונפטר תינוק ב-1825. בשדה של שם הסבא כתוב Lajb, ולא ברור של מי מההורים, ולכן הקשר פחות בטוח.</li><li><b>חיה טמה</b> (Chaia Tema): נולדה ב-14.2.1832. שם המשפחה כתוב באינדקס Markuzer.</li><li><b>Hetzke</b>: נולד ב-20.10.1833. זה כנראה הרשק, שנפטר באפריל 1836 ונרשם כבן שלוש, ולכן הוא לא מופיע בנפרד בעץ. <span class="tag h">השערה</span></li></ul>
   <h3>יולי 1836: מרדכי שעיה מאבד פנקס זיהוי <span class="tag p">מוכח</span></h3>
   <p>שלושה חודשים אחר כך פרסמה עיריית ורשה בעיתון שמרדכי שעיה מרקוזה איבד את פנקס הזיהוי שלו. השם המלא ומספר הבית, 2137, זהים לאלה שברשומת הפטירה.</p>
   <figure><img alt="הודעת עיריית ורשה על מרדכי שעיה מרקוזה, 1836" loading="lazy" src="img/gazeta-1836-ann.jpg" tabindex="0"/><figcaption>ההודעה בעיתון, 1 באוגוסט 1836, עם סימון ותרגום. מקור: <a href="https://polona.pl/item-view/3127593e-7808-413b-9136-b685ed101c92?page=3">Polona</a>.</figcaption></figure>
@@ -691,6 +746,10 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   </ul>
   <figure><img src="img/marriage-1878-ann.jpg" alt="רשומת הנישואים של אברהם משה רצימור וברכה אלפוס, אופוצ׳נו 1878" loading="lazy" tabindex="0"><figcaption>רשומת הנישואים של אברהם משה וברכה, אופוצ׳נו 1878, רשומה 24, עם סימון ותרגום. מקור: <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042966">szukajwarchiwach</a>, אוסף 48/332, יחידה 27.</figcaption></figure>
   <p>התאריכים מ-1878 ומ-1880 הם כמו שכתובים ברשומות, בלי ציון הלוח.</p>
+  <h3 id="racimor-daughters">האחיות של חיה פרל <span class="tag p">מוכח</span></h3>
+  <p>לאברהם משה וברכה נולדו שש בנות שמצאנו: חיה פרל, הבכורה מביניהן, ועוד חמש אחיות. קראנו את רשומות הלידה של כולן בסריקות, ובכולן האם היא ברכה לבית אלפוס:</p>
+  <ul><li><b>יוכבד:</b> נולדה ב-1883, אופוצ׳נו (רשומה 30/1883).</li><li><b>ציפורה גיטלה:</b> נולדה ב-1887, טרצ׳ין (רשומה 16/1887).</li><li><b>שרה:</b> נולדה ב-1888, ונרשמה בטרצ׳ין ב-1895 (רשומה 46/1895).</li><li><b>שפרינצה:</b> נולדה ב-1891, ונרשמה בטרצ׳ין ב-1892 (רשומה 3/1892).</li><li><b>חנה:</b> נולדה ב-1902, טרצ׳ין (רשומה 18/1902).</li></ul>
+  <p>בספרים ובאינדקסים שבדקנו באופוצ׳נו ובטרצ׳ין לא מצאנו בת נוספת. לא כל השנים והערים נבדקו.</p>
   <div class="folio">13</div>
  </div>
 </section>
@@ -729,15 +788,13 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   </ul>
   <figure><img src="img/birth-1901-ginda-ann.jpg" data-full="img/birth-1901-ginda.jpg" alt="רשומת לידה 140, רובע VI בוורשה, 1902: הבת של חנוך מרקוזה" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של גינדה-מחלה, ורשה 1902, רשומה 140, עם סימון ותרגום. בלחיצה נפתחת הסריקה. מקור: szukajwarchiwach, אוסף 72/200.</figcaption></figure>
   <figure><img src="img/witness-1902-139-ann.jpg" data-full="img/witness-1902-139.jpg" alt="רשומה 139, ורשה 1902, חנוך מרקוזה עד" loading="lazy" tabindex="0"><figcaption>רשומה 139, ורשה 1902: חנוך עד באותו בוקר, עם סימון ותרגום. <span class="tag p">מוכח</span></figcaption></figure>
-  <div class="note"><b>אולי עוד קרובת משפחה, אבל הקשר חלש:</b> ששה ימים אחר כך, ברשומה 146, נרשם דוד, בנם של מורדקה-זלמן ליפשיץ ושל אשתו "פוצה(?) <b>לבית מרקוס</b>", בת 36. <span class="tag p">מוכח</span> אחד העדים היה מנהל הבית של בית 1147, הבית שבו גר חנוך. גם המשפחה שלנו נרשמה לפעמים בשם מרקוס, אבל זה היה שם נפוץ. שהיא קרובה של חנוך זו רק <span class="tag h">השערה</span></div>
-  <figure><img src="img/birth-1902-146-ann.jpg" data-full="img/birth-1902-146.jpg" alt="רשומה 146, ורשה 1902, אם לבית מרקוס" loading="lazy" tabindex="0"><figcaption>רשומה 146, ורשה 1902: אם "לבית מרקוס", עם סימון ותרגום.</figcaption></figure>
   <h3 id="birth-1908">חיים פלטה, נולד 6 בפברואר 1908 <span class="tag p">מוכח</span></h3>
   <ul>
    <li><b>הרשומה:</b> מספר 2 בספר הלידות של טרצ׳ין, 1908. הוא נולד ב-24 בינואר לפי הלוח הרוסי, שהוא 6 בפברואר 1908, בחמש בבוקר.</li>
    <li><b>האב:</b> "חנוך מרקוזה, סוחר, בן 27, גר בטרצ׳ין". <b>האם:</b> חיה פרלה לבית רצימור, בת 27.</li>
    <li><b>הערה ברשומה:</b> "המצהיר אמר שאינו יודע קרוא וכתוב", כלומר ברוסית, ולכן לא חתם. ב-1904 חנוך חתם בעצמו, כך שכנראה הכוונה לכתיבה ברוסית.</li>
    <li><b>העדים:</b> אברהם לוין וחיים יוסק סמלסון, השמשים של הקהילה.</li>
-   <li><b>מה ידוע עליו:</b> בן שלא היה ידוע במשפחה. אין לו רשומת פטירה בטרצ׳ין בשנים 1908–1913, ולא נמצא עליו שום תיעוד אחר.</li>
+   <li><b>מה ידוע עליו:</b> בן שלא היה ידוע במשפחה. לא מצאנו רשומת פטירה שלו, לא בטרצ׳ין ולא במאגרים של ורשה, ולא שום תיעוד אחר עליו.</li>
   </ul>
   <figure><img src="img/birth-1908-chaim.jpg" alt="רשומת הלידה של חיים פלטה מרקוזה, טרצ'ין 1908" loading="lazy" tabindex="0"><figcaption>רשומת הלידה של חיים פלטה, טרצ׳ין 1908, רשומה 2, עם סימון ותרגום. מקור: Skanoteka, אוסף 1400 (טרצ׳ין).</figcaption></figure>
   <div class="note"><b>השם פלטה:</b> זה שמו של סבו של חנוך, פלטה מרקוזה (ראו "הורי חנוך"). לפי המנהג האשכנזי קוראים לילד על שם קרוב שנפטר, ולכן גם השם תומך בקשר הזה. <span class="tag c">כמעט ודאי</span></div>
@@ -919,7 +976,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <p>במאי 1939 כתב העיתון "המשקיף" על תערוכת הטקסטיל של ארץ ישראל. ברשימת בתי החרושת לתפירה מופיע: "סריגה": י. מ. מרקוזה. <span class="tag p">מוכח</span> לפי המשפחה, "י. מ. מרקוזה" היה שם הפירמה של יצחק מאיר. <span class="tag s">אושר במשפחה</span> גם על הדרכון שלו הוא חתם בראשי תיבות: "I. M. Markuze".</p>
   <figure><img src="img/sriga-1939-ann.jpg" alt="המפעל סריגה, י. מ. מרקוזה, בעיתון המשקיף, 23 במאי 1939, עם סימון ותרגום" loading="lazy" tabindex="0"><figcaption><a href="https://www.nli.org.il/he/newspapers/hmf/1939/05/23/01/article/42/">המשקיף, 23.5.1939, עמוד 6</a>, עם סימון והסבר. מקור: אוסף העיתונות, הספרייה הלאומית.</figcaption></figure>
   <h3 id="voters">1944 ו-1947: יצחק מאיר ומלכה בתל אביב <span class="tag p">מוכח</span></h3>
-  <p>בשני פנקסי בוחרים של תל אביב רשום יצחק מאיר, וב-1944 כתוב במפורש "יצחק בן חנוך". בשורה שאחריו רשומה מלכה בת חיים, אשתו השנייה. <span class="tag s">אושר במשפחה</span> הכתובת היא נ"ב 16, כלומר נחלת בנימין 16, הרחוב של המפעל. הגילים בפנקסים לא מדויקים. ב-1971 נכתב על יצחק מאיר בעיתון שהוא מוותיקי חסידי גור (<a href="#ger-1971">דף 21</a>).</p>
+  <p>בשני פנקסי בוחרים של תל אביב רשום יצחק מאיר, וב-1944 כתוב במפורש "יצחק בן חנוך". בשורה שאחריו רשומה מלכה בת חיים, אשתו השנייה ואמו של חיים מרקוזה, סבא שלנו. <span class="tag s">אושר במשפחה</span> הכתובת היא נ"ב 16, כלומר נחלת בנימין 16, הרחוב של המפעל. הגילים בפנקסים לא מדויקים. ב-1971 נכתב על יצחק מאיר בעיתון שהוא מוותיקי חסידי גור (<a href="#ger-1971">דף 21</a>).</p>
   <figure><img src="img/voters-1944-1947-ann.jpg" alt="יצחק מאיר ומלכה מרקוזה בפנקסי הבוחרים של תל אביב, 1944 ו-1947" loading="lazy" tabindex="0"><figcaption>פנקסי הבוחרים של תל אביב, 1944 ו-1947, עם סימון והסבר. מקור: ארכיון תל אביב-יפו, דרך IGRA.</figcaption></figure>
   <h3 id="simcha-son">שמחה, הבן של יצחק מאיר ודבורה</h3>
   <p>לפי המשפחה, שמחה נפטר ב-1949. <span class="tag s">עדות משפחתית</span> באפריל 1949 כתבו על שמחה מרקוזה שני עיתונים. <span class="tag p">מוכח</span> "הצפה" כתב עליו שבעה ימים אחרי מותו: הוא היה בן למשפחת חסידים, מפקד גדוד נוער ומדריך ב"בני עקיבא", והשאיר אחריו כתבי יד. הוא היה רק בן 22.</p>
@@ -1039,7 +1096,6 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
     <tr><td>Estera Fajgla, רשומה 42, בתוך שמונה ילדים ממשפחת טרמבצקי שנרשמו ברצף, רשומות 38–45<br><small>מפתח הלידות של חמיילניק, 1914 (JRI-Poland)</small></td><td>כנראה אסתר ואחיה, שנרשמו יחד באיחור. <span class="tag s">השערה חזקה</span> תאריך הלידה לא כתוב במפתח, ולכן הגיל של אסתר נשאר פתוח. אחד הילדים הוא Abram, ואולי הוא Abie Trumbetzky שגר באותו בית עם שמחה ב-1931 (<a href="#abie">דף 19</a>). <span class="tag h">השערה</span></td></tr>
     <tr><td>Trembecki Berek, מספר 407 ברשימת הפטורים מתשלום לקהילה<br><small><a href="https://swietokrzyskisztetl.pl/asp/apel-poleglych,155">Świętokrzyski Sztetl</a>, אתר על יהודי האזור</small></td><td>לפי האתר, האנשים ברשימה היו פטורים בגלל עוני. זה מתאים לסיפור שאסתר יצאה לעבוד בבית אחר, אבל לא מוכיח אותו. הרשימה מועתקת באתר בהדפסה, בלי מקור ובלי שנה, ולא מצאנו צילום של המסמך. כנראה היא מ-1933: <a href="https://www.swietokrzyskisztetl.pl/asp/chmielnik,36,,1">דף אחר באתר</a> מתאר את התשלומים באותה שנה, והסכומים ומספר הפטורים מתאימים. <span class="tag s">השערה חזקה</span></td></tr>
     <tr><td>Berek Trombecki, נרצח בחמיילניק ב-5 בספטמבר 1939<br><small><a href="https://collections.yadvashem.org/en/names/10654325">יד ושם, 10654325</a></small></td><td>כנראה אביה של אסתר. <span class="tag s">השערה חזקה</span> גיל והורים לא רשומים.</td></tr>
-    <tr><td>Berl Trombetzky מחמיילניק, נשוי, נרצח ב-6 באוקטובר 1942<br><small><a href="https://collections.yadvashem.org/en/names/10878598">יד ושם, 10878598</a></small></td><td>לא ידוע אם זה אותו אדם. התאריכים סותרים.</td></tr>
     <tr><td>Gerszon Jankiel Trembacki, נולד ב-1901, היה בגטו לודז׳, וכנראה נרצח<br><small><a href="https://collections.yadvashem.org/en/names/4656155">יד ושם, 4656155</a></small></td><td>כנראה אח של אסתר: אותו שם כפול רשום לידה במפתח מ-1914. <span class="tag s">השערה חזקה</span></td></tr>
    </tbody></table></div>
 
@@ -1133,23 +1189,19 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <li><b>"מארקוזע און אייזענבערג", 1937–1938:</b> הרישום במרשם המסחרי אמור לגלות אם זה היה חנוך. ביקשנו אותו ב-18.12.2026.</li>
    <li><b>הדרכון של שמחה, ורשה 1930:</b> ביקשנו מהארכיון לבדוק אם נשאר רישום.</li>
   </ol>
-  <h3>מאגר בתי הקברות ענה, והתאריך עדיין חסר</h3>
-  <ol start="6">
-   <li><b>מתי נפטר חיים פלטיאל, בן מרדכי?</b> (בית העלמין אוקופובה, 51/4/45, דף 11): לפי הקברים השכנים הוא נפטר כנראה בין 1905 ל-1908. צוות המאגר ענה שאין אצלו נוסח מלא של הכתובת. הוא חפר כ-30 ס"מ, קרא את שם האב ואישר את שם המשפחה. <span class="tag p">מוכח</span> אולי התאריך נמצא עמוק יותר באדמה, אבל לחפור עוד מותר רק בשיקום מקצועי בתשלום, בפיקוח הוועדה הרבנית לבתי קברות. על הקווים הקטנים שליד האותיות לא קיבלנו תשובה.</li>
-  </ol>
   <h3>ממתינים לתשובה מארכיון המדינה בוורשה, סניף גרודז׳יסק</h3>
-  <ol start="7">
+  <ol start="6">
    <li><b>הנספחים לנישואי חנוך וחיה פרל:</b> טרצ׳ין, 1899, רשומה 13 (<a href="#wedding-1899">דף 13</a>). ב-24.12.2026 שאלנו אם הנספחים נשמרו, ואם יש בהם את רשומת הלידה של חנוך או מסמך אחר על הוריו. מסמך כזה אולי יכריע סופית שמרדכי מהמצבה הוא אביו של חנוך.</li>
   </ol>
   <h3>שאלות שהמסמכים שבידינו לא מכריעים</h3>
-  <ol start="8">
+  <ol start="7">
    <li><b>האם יעקב שולים מרקוזה (1865–1935) היה אח של חנוך?</b> שם האם ושם הנעורים שלה מתאימים לאמו של חנוך. אבל האב רשום "Mordka Majer Koze", בן 22, בבית שבו גר קודם דניאל מרקוזה, ולכן ייתכן שזה מרדכי אחר, בנו של דניאל (<a href="#yaakov">דף 10</a>). <span class="tag h">השערה</span></li>
    <li><b>היכן נפטר יעקב, ומי היו שני בניו באמריקה?</b> במודעה מ-1935 שם המקום מטושטש, ורק האות הראשונה, מ, ברורה. שמות הבנים לא כתובים, ובמשפחה לא שמעו עליהם.</li>
    <li><b>מי היה "ח. מרקוזה" מבית המדרש של גור, 1930?</b> כנראה חנוך, אבל כתובה רק האות הראשונה. האפשרות האחרת שאנחנו מכירים היא בנו חיים פלטה, שהיה אז בן 22 (דף 15). <span class="tag s">השערה חזקה</span></li>
    <li><b>האם דניאל מרקוזה היה אח של פלטה?</b> לשניהם היה אב בשם מרדכי, אבל באותן שנים חי בוורשה עוד מרדכי מרקוזה (דף 12). <span class="tag h">השערה</span></li>
   </ol>
   <h3>חיפשנו ולא מצאנו</h3>
-  <ol start="12">
+  <ol start="11">
    <li><b>הדף עם רשומת הלידה של פלטה:</b> ורשה, 1830, רשומה 3. הדף חסר בסריקות, ויש לנו רק את השורה באינדקס (<a href="#birth-1820">דף 12</a>). אם הוא יימצא, הקשר בין מרדכי שעיה לפלטה יהיה מוכח.</li>
    <li><b>לידת חנוך:</b> ורשה, בערך 1878–1881. לפי JRI-Poland, האינדקס שלהם מכסה היום את הרשומות ששרדו מהשנים 1864–1904. חיפשנו בו Markuze וגם Markus, וחנוך לא נמצא. ייתכן שהכרך שלו לא שרד, אבל זה לא מוכח. את הספרים עצמם לא קראנו דף אחר דף.</li>
    <li><b>נישואי מרדכי לבק והינדה מחלה</b> (כנראה לא יאוחר מ-1866): הרשומה הייתה מראה אם שם הנעורים שלה היה גולדפלד או שידלובר. במפתחות השמות שבדקנו היא לא מופיעה. חלק מהספרים הם בלי מפתח, ואותם לא קראנו.</li>
@@ -1158,7 +1210,6 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
    <li><b>מה עלה בגורלם של חנוך וחיה פרל?</b> לא מצאנו עליהם תיעוד ודאי אחרי 1930. גם רשומת פטירה של חנוך לא נמצאה (תשובת USC, 21.12.2026).</li>
    <li><b>מה עלה בגורל חיים פלטה?</b> אחרי רשומת הלידה מ-1908 אין עליו שום תיעוד במאגרים שבדקנו. ייתכן שהוא האח שמוזכר בסיפור המשפחתי על אסתר ושמחה, ואז הוא עוד היה בחיים באמצע שנות ה-20 (<a href="#love">דף 20</a>). <span class="tag h">השערה</span> אם נספה בשואה, אפשר למלא עליו דף עד ביד ושם.</li>
    <li><b>מה עלה בגורל הבת גינדה-מחלה (1901)?</b> לא ידוע. ספרי הפטירות של רובע VI מ-1901–1905 לא סרוקים ברשת.</li>
-   <li><b>האם האם "לבית מרקוס" מרשומה 146 (1902) הייתה קרובה של חנוך?</b> אין מסמך שמראה קשר ביניהם, ומרקוס היה שם נפוץ.</li>
   </ol>
   <p><b>החיפוש בעיתונים, הסתיים ב-24.12.2026:</b> חיפשנו את כל מי שנשא את שם המשפחה, ולא רק את חנוך. לא נמצא אזכור חדש של חנוך. מהענף שלנו נמצא דבר חדש אחד, מודעת האבל של יעקב שולים, שהוא אולי אחיו.</p>
   <ul>
@@ -1169,16 +1220,16 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   </ul>
   <p><b>מה החיפוש עלול לפספס:</b> העיתונות לא נבדקה במלואה. שם שנקרא עם יותר מאות או שתיים שגויות, או שורה שלא נקלטה, לא יימצאו. מרשימות התורמים של 1930 מצאנו רק שתיים, 33 ו-34, וח. מרקוזה מופיע רק ב-33.</p>
   <h3>לא נבדק</h3>
-  <ol start="21">
+  <ol start="19">
    <li><b>תיק ההתאזרחות של שמחה בקנדה</b> (כנראה תעודה 141774 A, על שם Samuel Marcus): לארכיון קנדה אין עותקים של התיקים עצמם, והם מוחזקים במשרד ההגירה הקנדי (IRCC). ייתכן שכתובים בו שני שמות המשפחה. התיק לא הוזמן.</li>
   </ol>
-  <p><b>ארכיונים שכבר ענו:</b> המכון ההיסטורי היהודי (ŻIH) ענה ב-11.12.2026 שאין אצלו חומר על המשפחה. ארכיון גרודז׳יסק ענה ב-3.12.2026 שספרי האוכלוסין של טרצ׳ין מלפני 1947 לא נשמרו. צוות מאגר בתי הקברות היהודיים ענה בדצמבר 2026 על המצבה של חיים פלטיאל (סעיף 6).</p>
+  <p><b>ארכיונים שכבר ענו:</b> המכון ההיסטורי היהודי (ŻIH) ענה ב-11.12.2026 שאין אצלו חומר על המשפחה. ארכיון גרודז׳יסק ענה ב-3.12.2026 שספרי האוכלוסין של טרצ׳ין מלפני 1947 לא נשמרו. צוות מאגר בתי הקברות היהודיים ענה בדצמבר 2026 על המצבה של חיים פלטיאל (<a href="#stone-paltiel">דף 11</a>).</p>
   <h3>מקורות ראשיים</h3>
   <div class="scroll"><table>
    <thead><tr><th>מקור</th><th>מה נמצא בו</th></tr></thead>
    <tbody>
     <tr><td><a href="https://skanoteka.genealodzy.pl/id1124">Skanoteka, ספרי הקהילה היהודית של טרצ׳ין</a></td><td>הנישואים ב-1899, לידות 1900, 1904, 1908 ו-1909, פטירה 1900, משפחת רצימור</td></tr>
-    <tr><td>szukajwarchiwach: ספרי הקהילה היהודית של אופוצ׳נו, אוסף 48/332, <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042966">יחידה 27</a> (1878, רשומה 24) ו<a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042968">יחידה 29</a> (1880, רשומה 57)</td><td>הנישואים של אברהם משה רצימור וברכה אלפוס, הלידה של חיה פרל</td></tr>
+    <tr><td>szukajwarchiwach: ספרי הקהילה היהודית של אופוצ׳נו, אוסף 48/332, <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042966">יחידה 27</a> (1878, רשומה 24), <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042968">יחידה 29</a> (1880, רשומה 57) ו<a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042972">ספר 1883</a> (רשומה 30)</td><td>הנישואים של אברהם משה רצימור וברכה אלפוס, הלידות של חיה פרל ושל אחותה יוכבד</td></tr>
     <tr><td><a href="https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=paslisandborent&amp;IdNumber=5819197">ארכיון קנדה, רשימות נוסעים, פריט 5819197</a></td><td>שמחה מרקוזה מגיע לקוויבק, 1930</td></tr>
     <tr><td>FamilySearch, סרט 008399606, תמונה 143</td><td>רשימת הנוסעים המקורית של שמחה</td></tr>
     <tr><td><a href="https://www.findagrave.com/memorial/287559092/samuel-marcus">Find a Grave, 287559092</a></td><td>המצבה של שמחה (Samuel Marcus) ואסתר, טורונטו</td></tr>
@@ -1242,104 +1293,151 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 </div>
 <div class="photo"><img alt="Yitzchak Meir Markuza, the passport photo" data-full="img/passport-3.jpg" height="420" loading="lazy" src="img/cover.jpg" tabindex="0" width="265"/><p>Yitzchak Meir Markuza<br/>From his Polish passport, 1934</p></div>
 </div>
-<div class="cvfoot">To turn the page: swipe, use the arrows below, or the arrow keys on the keyboard<br/><span style="font-size:12.5px;opacity:.8">Last updated: 26 December 2026</span></div>
+<div class="cvfoot">To turn the page: swipe, use the arrows below, or the arrow keys on the keyboard<br/><span style="font-size:12.5px;opacity:.8">Last updated: 27 December 2026</span></div>
 </div>
 </section>
 
 <section aria-label="Family tree" class="page">
 <div class="sheet">
 <div class="run"><span>The Markuza Family</span><span>Family tree</span></div>
-<h2>The family tree: Henoch's branch</h2>
-<p>These are the people this booklet is about; the documents themselves appear in Chapters 3 to 7. The tree shows only Henoch's branch. A solid line rests on a document, and a dashed line is a link not yet proven, with a note beside it saying how certain it is. Relatives whose link is less certain appear in a dashed frame. The four sons are documented in the birth records of Tarczyn, and the daughter Ginda Machla in the birth register of Warsaw (found in December 2026).</p>
-<p class="treehint">You can drag the tree sideways.</p>
-<div class="scroll" id="en-treebox"><svg aria-label="The Markuza family tree, Henoch's branch" class="tree" role="img" style="min-width:740px" viewbox="0 -65 1050 755">
-<path class="hl" d="M470 128V164"></path>
-<path class="s" d="M470 133H885V170"></path>
-<path class="hl" d="M470 22V56"></path>
-<path class="hl" d="M470 39H800V56"></path>
-<rect class="bx" height="72" rx="8" width="280" x="330" y="-50"></rect>
-<text class="nm" style="font-size:13px" text-anchor="middle" x="470" y="-26">Mordechai Shaya and Sheindla Markuza</text>
-<text class="dt" text-anchor="middle" x="470" y="-9">He: b. about 1778, clerk · She: probably daughter of Joel</text>
-<text class="dt" text-anchor="middle" x="470" y="8">Warsaw, Rybaki Street 1830, Kłopot 1836</text>
-<text class="lb" style="fill:var(--blue)" text-anchor="end" x="460" y="34">Proven on the stone: Chaim Paltiel son of Mordechai</text>
-<text class="lb" style="fill:var(--amber)" text-anchor="end" x="460" y="49">Almost certain: he is Pelta, son of Mordechai Shaya</text>
-<text class="lb" style="fill:var(--amber)" x="810" y="51">Hypothesis</text>
-<rect class="bx" height="88" rx="8" width="250" x="760" y="170"></rect>
-<text class="nm" text-anchor="middle" x="885" y="194">Yitzchak Meir Markus</text>
-<text class="dt" text-anchor="middle" x="885" y="211">Born 2 Nov 1868 · son of Pelta and Sarah</text>
-<text class="dt" text-anchor="middle" x="885" y="227">Almost certain: Henoch's uncle</text>
-<text class="dt" style="fill:var(--ink);font-weight:700" text-anchor="middle" x="885" y="244">Not our Yitzchak Meir, born 1904</text>
-<rect class="bx h" height="56" rx="8" width="220" x="690" y="56"></rect>
-<text class="nm" text-anchor="middle" x="800" y="80">Daniel Markuza</text>
-<text class="dt" text-anchor="middle" x="800" y="97">Born about 1817 · perhaps Pelta's brother</text>
-<path class="s" d="M470 252V276H405V300"></path>
-<path class="hl" d="M470 276H665V300"></path>
-<path class="s" d="M145 236V300"></path>
-<path class="s" d="M250 328H290"></path>
-<path class="s" d="M270 328V428M90 428H930M90 428V450M270 428V450M500 428V450M725 428V450M930 428V450"></path>
-<path class="s" d="M500 538V600M270 600V570H500"></path>
-<text class="lb" style="fill:var(--blue)" x="480" y="147">Proven: Mordechai Arie is the son of Chaim Paltiel</text>
-<text class="lb" style="fill:var(--amber)" x="480" y="160">Almost certain: he is Mordechai Leib, Henoch's father</text>
-<text class="lb" text-anchor="end" x="398" y="294">1899 record</text>
-<text class="lb" x="153" y="272">1899 record</text>
-<text class="lb" x="278" y="412">Married in Tarczyn, 27 July 1899</text>
-<rect class="bx" height="72" rx="8" width="280" x="330" y="56"></rect>
-<text class="nm" style="font-size:13px" text-anchor="middle" x="470" y="80">Pelta (Chaim Paltiel) and Sarah Markuza</text>
-<text class="dt" text-anchor="middle" x="470" y="97">He: born about 1827 · also called Markus</text>
-<text class="dt" text-anchor="middle" x="470" y="114">Died probably between 1905 and 1908</text>
-<rect class="bx" height="88" rx="8" width="280" x="330" y="164"></rect>
-<text class="nm" style="font-size:13px" text-anchor="middle" x="470" y="188">Mordechai Leib and Ginda Michla Markuza</text>
-<text class="dt" text-anchor="middle" x="470" y="205">Henoch's parents · lived in Warsaw in 1899</text>
-<text class="dt" text-anchor="middle" x="470" y="221">He: almost certainly Mordechai Lewek (Arie), 1847–1911</text>
-<text class="dt" text-anchor="middle" x="470" y="237">She: almost certainly née Szydłower, died 11 Jan 1901</text>
-<rect class="bx" height="72" rx="8" width="210" x="40" y="164"></rect>
-<text class="nm" style="font-size:12.5px" text-anchor="middle" x="145" y="188">Avraham Moshe and Bracha Racimor</text>
-<text class="dt" text-anchor="middle" x="145" y="205">Married in Opoczno, 24 Oct 1878</text>
-<text class="dt" text-anchor="middle" x="145" y="221">Merchant, Tarczyn · she: née Alfus</text>
-<rect class="bx" height="56" rx="8" width="210" x="40" y="300"></rect>
-<text class="nm" text-anchor="middle" x="145" y="324">Chaya Perl Racimor</text>
-<text class="dt" text-anchor="middle" x="145" y="341">Born 20 Aug 1880, Opoczno</text>
-<rect class="bx" height="88" rx="8" width="230" x="290" y="300"></rect>
-<text class="nm" text-anchor="middle" x="405" y="324">Henoch Markuza</text>
-<text class="dt" text-anchor="middle" x="405" y="341">Born about 1879, Warsaw</text>
-<text class="dt" text-anchor="middle" x="405" y="357">Textile merchant, Tarczyn and Warsaw</text>
-<text class="dt" text-anchor="middle" x="405" y="373">Probably owner of Pawia 36 (1930)</text>
-<rect class="bx h" height="72" rx="8" width="230" x="550" y="300"></rect>
-<text class="nm" text-anchor="middle" x="665" y="324">Brothers (hypothesis)</text>
-<text class="dt" text-anchor="middle" x="665" y="341">Yaakov Shulim, 1865–1935</text>
-<text class="dt" text-anchor="middle" x="665" y="357">Shlomo Yitzchak, 1866</text>
-<rect class="bx" height="72" rx="8" width="150" x="15" y="450"></rect>
-<text class="nm" text-anchor="middle" x="90" y="474">Israel</text>
-<text class="dt" text-anchor="middle" x="90" y="491">Born 3 Sep 1900, Tarczyn</text>
-<text class="dt" text-anchor="middle" x="90" y="507">Died 21 Dec 1900</text>
-<rect class="bx" height="72" rx="8" width="170" x="185" y="450"></rect>
-<text class="nm" text-anchor="middle" x="270" y="474">Ginda Machla</text>
-<text class="dt" text-anchor="middle" x="270" y="491">Born 22 Nov 1901, Warsaw</text>
-<text class="dt" text-anchor="middle" x="270" y="507">Her fate is unknown</text>
-<rect class="bx me" height="104" rx="8" width="250" x="375" y="450"></rect>
-<text class="nm" text-anchor="middle" x="500" y="474">Yitzchak Meir Markuza</text>
-<text class="dt" style="fill:var(--ink)" text-anchor="middle" x="500" y="491">Born 27 April 1904, Tarczyn</text>
-<text class="dt" style="fill:var(--ink)" text-anchor="middle" x="500" y="507">Warsaw merchant · to Israel, probably 1933</text>
-<text class="dt" style="fill:var(--ink)" text-anchor="middle" x="500" y="523">His first wife: Devora Zilberstein</text>
-<text class="dt" style="fill:var(--ink)" text-anchor="middle" x="500" y="540">She: born about 1905, probably died 1936</text>
-<rect class="bx" height="72" rx="8" width="160" x="645" y="450"></rect>
-<text class="nm" text-anchor="middle" x="725" y="474">Chaim Pelta</text>
-<text class="dt" text-anchor="middle" x="725" y="491">Born 6 Feb 1908, Tarczyn</text>
-<text class="dt" text-anchor="middle" x="725" y="507">His fate is unknown</text>
-<rect class="bx me" height="106" rx="8" width="210" x="825" y="450"></rect>
-<text class="nm" text-anchor="middle" x="930" y="474">Simcha Markuza</text>
-<text class="dt" text-anchor="middle" x="930" y="491">Born 21 April 1909, Tarczyn</text>
-<text class="dt" text-anchor="middle" x="930" y="507">To Canada 1930 · Samuel Marcus</text>
-<text class="dt" text-anchor="middle" x="930" y="523">Died 28 Feb 1983, Toronto</text>
-<text class="dt" text-anchor="middle" x="930" y="539">His wife: Esther Marcus</text>
-<rect class="bx" height="72" rx="8" width="210" x="165" y="600"></rect>
-<text class="nm" text-anchor="middle" x="270" y="624">Simcha Markuza</text>
-<text class="dt" text-anchor="middle" x="270" y="641">Son of Yitzchak Meir and Devora</text>
-<text class="dt" text-anchor="middle" x="270" y="657">Born about 1926, died 1949</text>
-<rect class="bx" height="56" rx="8" width="170" x="415" y="600"></rect>
-<text class="nm" text-anchor="middle" x="500" y="624">Chaim Markuza</text>
-<text class="dt" text-anchor="middle" x="500" y="641">Son of Yitzchak Meir</text>
-</svg></div>
+<h2>The family tree</h2>
+<p>These are the people this booklet is about; the documents themselves appear in Chapters 3 to 7. The direct line of the family is in the middle, in blue frames. At the sides are the Markuza brothers and sisters we found in each generation, including those who died young and those we did not research further. "Index only" means that we saw only a line in an index, not the record itself. A solid line rests on a document, and a dashed line is a link not yet proven, with a note beside it saying how certain it is. Relatives whose link is less certain appear in a dashed frame. The four sons are documented in the birth records of Tarczyn, and the daughter Ginda Machla in the birth register of Warsaw (found in December 2026).</p>
+<p class="treehint">You can drag the tree sideways to see the brothers and sisters.</p>
+<div class="scroll" id="en-treebox"><svg class="tree" viewBox="0 0 860 1300" role="img" aria-label="The Markuza family tree, the direct line in the middle and the brothers and sisters at the sides">
+   <rect class="bx dl ctr" x="280" y="10" width="300" height="72" rx="8"/>
+   <text class="nm" x="430" y="32" text-anchor="middle">Mordechai Shaya and Sheindla Markuza</text>
+   <text class="dt" x="430" y="49" text-anchor="middle">He: b. about 1778, clerk · She: probably daughter of Joel</text>
+   <text class="dt" x="430" y="65" text-anchor="middle">Warsaw, Rybaki Street 1830, Kłopot 1836</text>
+   <path class="hl" d="M430 82V150"/>
+   <rect class="pl" x="282" y="102" width="296" height="35"/>
+   <text class="lb" x="430" y="115" text-anchor="middle" style="fill:var(--blue)">Proven on the stone: Chaim Paltiel son of Mordechai</text>
+   <text class="lb" x="430" y="131" text-anchor="middle" style="fill:var(--amber)">Almost certain: he is Pelta, son of Mordechai Shaya</text>
+   <text class="lb" x="130" y="140" text-anchor="middle">More children of Mordechai Shaya and Sheindla</text>
+   <rect class="bx" x="10" y="150" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="172" text-anchor="middle">Sarah</text>
+   <text class="dt" x="130" y="189" text-anchor="middle">Born 15 May 1820</text>
+   <rect class="bx" x="10" y="216" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="238" text-anchor="middle">Herszek</text>
+   <text class="dt" x="130" y="255" text-anchor="middle">Died young, aged three (17 April 1836)</text>
+   <path class="s" d="M320 82V96H265V244M265 178H250M265 244H250"/>
+   <text class="lb" x="730" y="140" style="fill:var(--amber)" text-anchor="middle">Perhaps more children, link not proven</text>
+   <rect class="bx h" x="610" y="150" width="240" height="72" rx="8"/>
+   <text class="nm" x="730" y="172" text-anchor="middle">Daniel Markuza</text>
+   <text class="dt" x="730" y="189" text-anchor="middle">Born about 1817</text>
+   <text class="dt" x="730" y="205" text-anchor="middle">Hypothesis: perhaps Pelta's brother</text>
+   <rect class="bx h" x="610" y="232" width="240" height="72" rx="8"/>
+   <text class="nm" x="730" y="254" text-anchor="middle">Hil Yosel</text>
+   <text class="dt" x="730" y="271" text-anchor="middle">Born 4 July 1824, died a baby in 1825</text>
+   <text class="dt" x="730" y="287" text-anchor="middle" style="fill:var(--amber);font-weight:700">Index only</text>
+   <rect class="bx h" x="610" y="314" width="240" height="72" rx="8"/>
+   <text class="nm" x="730" y="336" text-anchor="middle">Chaya Tema</text>
+   <text class="dt" x="730" y="353" text-anchor="middle">Born 14 February 1832</text>
+   <text class="dt" x="730" y="369" text-anchor="middle" style="fill:var(--amber);font-weight:700">Index only</text>
+   <path class="hl" d="M540 82V96H595V350M595 186H610M595 268H610M595 350H610"/>
+   <rect class="bx dl" x="280" y="150" width="300" height="72" rx="8"/>
+   <text class="nm" x="430" y="172" text-anchor="middle">Pelta (Chaim Paltiel) and Sarah Markuza</text>
+   <text class="dt" x="430" y="189" text-anchor="middle">He: born about 1827 · also called Markus</text>
+   <text class="dt" x="430" y="205" text-anchor="middle">Died probably between 1905 and 1908</text>
+   <path class="hl" d="M430 222V458"/>
+   <rect class="pl" x="282" y="407" width="296" height="35"/>
+   <text class="lb" x="430" y="420" text-anchor="middle" style="fill:var(--blue)">Proven: Mordechai Arie is the son of Chaim Paltiel</text>
+   <text class="lb" x="430" y="436" text-anchor="middle" style="fill:var(--amber)">Almost certain: he is Mordechai Leib, Henoch's father</text>
+   <text class="lb" x="130" y="448" text-anchor="middle">More children of Pelta and Sarah</text>
+   <text class="lb" x="730" y="448" text-anchor="middle">More children of Pelta and Sarah</text>
+   <rect class="bx" x="10" y="458" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="480" text-anchor="middle">Devora</text>
+   <text class="dt" x="130" y="497" text-anchor="middle">Died a baby, aged one month (13 April 1870)</text>
+   <rect class="bx" x="10" y="524" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="546" text-anchor="middle">Baruch Feivel</text>
+   <text class="dt" x="130" y="563" text-anchor="middle">Born 26 June 1880</text>
+   <path class="s" d="M320 222V400H265V552M265 486H250M265 552H250"/>
+   <rect class="bx h" x="10" y="590" width="240" height="72" rx="8"/>
+   <text class="nm" x="130" y="612" text-anchor="middle">Rivka</text>
+   <text class="dt" x="130" y="629" text-anchor="middle">Registered in 1871 · daughter of Pelta</text>
+   <text class="dt" x="130" y="645" text-anchor="middle" style="fill:var(--amber);font-weight:700">Index only</text>
+   <path class="hl" d="M335 222V406H273V626H250"/>
+   <rect class="bx" x="610" y="458" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="480" text-anchor="middle">Nachuma</text>
+   <text class="dt" x="730" y="497" text-anchor="middle">Born 20 December 1862</text>
+   <rect class="bx" x="610" y="524" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="546" text-anchor="middle">Ides</text>
+   <text class="dt" x="730" y="563" text-anchor="middle">Born 18 July 1865</text>
+   <rect class="bx" x="610" y="590" width="240" height="88" rx="8"/>
+   <text class="nm" x="730" y="612" text-anchor="middle">Yitzchak Meir Markus</text>
+   <text class="dt" x="730" y="629" text-anchor="middle">Born 2 Nov 1868, Warsaw</text>
+   <text class="dt" x="730" y="645" text-anchor="middle">Almost certain: Henoch's uncle</text>
+   <text class="dt" x="730" y="661" text-anchor="middle" style="fill:var(--ink);font-weight:700">Not our Yitzchak Meir, born 1904</text>
+   <path class="s" d="M540 222V400H595V634M595 486H610M595 552H610M595 634H610"/>
+   <rect class="bx dl" x="280" y="458" width="300" height="88" rx="8"/>
+   <text class="nm" x="430" y="480" text-anchor="middle">Mordechai Leib and Ginda Michla Markuza</text>
+   <text class="dt" x="430" y="497" text-anchor="middle">Henoch's parents · lived in Warsaw in 1899</text>
+   <text class="dt" x="430" y="513" text-anchor="middle">He: almost certainly Mordechai Lewek (Arie), 1847–1911</text>
+   <text class="dt" x="430" y="529" text-anchor="middle">She: almost certainly née Szydłower, died 11 Jan 1901</text>
+   <rect class="bx" x="10" y="722" width="240" height="72" rx="8"/>
+   <text class="nm" x="130" y="744" text-anchor="middle">Avraham Moshe and Bracha Racimor</text>
+   <text class="dt" x="130" y="761" text-anchor="middle">Chaya Perl's parents · m. Opoczno, 24 Oct 1878</text>
+   <text class="dt" x="130" y="777" text-anchor="middle">Merchant, Tarczyn · she: née Alfus</text>
+   <path class="s" d="M130 794V828"/>
+   <text class="lb" x="138" y="815" text-anchor="start">1899 record</text>
+   <path class="s" d="M430 546V828"/>
+   <rect class="pl" x="282" y="678" width="296" height="19"/>
+   <text class="lb" x="430" y="691" text-anchor="middle" style="fill:var(--blue)">Proven: the 1899 marriage record</text>
+   <rect class="bx" x="10" y="828" width="240" height="56" rx="8"/>
+   <text class="nm" x="130" y="850" text-anchor="middle">Chaya Perl Racimor</text>
+   <text class="dt" x="130" y="867" text-anchor="middle">Born 20 Aug 1880, Opoczno</text>
+   <rect class="bx dl" x="280" y="828" width="300" height="88" rx="8"/>
+   <text class="nm" x="430" y="850" text-anchor="middle">Henoch Markuza</text>
+   <text class="dt" x="430" y="867" text-anchor="middle">Born about 1879, Warsaw</text>
+   <text class="dt" x="430" y="883" text-anchor="middle">Textile merchant, Tarczyn and Warsaw</text>
+   <text class="dt" x="430" y="899" text-anchor="middle">Probably owner of Pawia 36 (1930)</text>
+   <path class="s" d="M250 856H280"/>
+   <text class="lb" x="730" y="804" style="fill:var(--amber)" text-anchor="middle">Perhaps Henoch's brothers (hypothesis)</text>
+   <rect class="bx h" x="610" y="814" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="836" text-anchor="middle">Yaakov Shulim</text>
+   <text class="dt" x="730" y="853" text-anchor="middle">Born 7 March 1865, died 1935, aged 70</text>
+   <rect class="bx h" x="610" y="880" width="240" height="56" rx="8"/>
+   <text class="nm" x="730" y="902" text-anchor="middle">Shlomo Yitzchak</text>
+   <text class="dt" x="730" y="919" text-anchor="middle">Born 3 May 1866</text>
+   <path class="hl" d="M540 546V692H595V908M595 842H610M595 908H610"/>
+   <path class="s" d="M265 856V966M181 966H767M306 966V988M554 966V988M767 966V988"/>
+   <text class="lb" x="275" y="957" text-anchor="start">Married in Tarczyn, 27 July 1899</text>
+   <rect class="bx" x="10" y="988" width="161" height="88" rx="8"/>
+   <text class="nm" x="90.5" y="1010" text-anchor="middle">Israel</text>
+   <text class="dt" x="90.5" y="1027" text-anchor="middle">Born 3 Sep 1900, Tarczyn</text>
+   <text class="dt" x="90.5" y="1043" text-anchor="middle">Died a baby, 21 Dec 1900</text>
+   <text class="dt" x="90.5" y="1059" text-anchor="middle">aged 3½ months</text>
+   <rect class="bx" x="10" y="1086" width="161" height="72" rx="8"/>
+   <text class="nm" x="90.5" y="1108" text-anchor="middle">Ginda Machla</text>
+   <text class="dt" x="90.5" y="1125" text-anchor="middle">Born 22 Nov 1901, Warsaw</text>
+   <text class="dt" x="90.5" y="1141" text-anchor="middle">Her fate is unknown</text>
+   <path class="s" d="M181 966V1122M181 1032H171M181 1122H171"/>
+   <rect class="bx me" x="187" y="988" width="238" height="120" rx="8"/>
+   <text class="nm" x="306" y="1010" text-anchor="middle">Yitzchak Meir Markuza</text>
+   <text class="dt" x="306" y="1027" text-anchor="middle" style="fill:var(--ink)">Born 27 April 1904, Tarczyn</text>
+   <text class="dt" x="306" y="1043" text-anchor="middle" style="fill:var(--ink)">Warsaw merchant · to Israel, probably 1933</text>
+   <text class="dt" x="306" y="1059" text-anchor="middle" style="fill:var(--ink)">His first wife: Devora Zilberstein</text>
+   <text class="dt" x="306" y="1075" text-anchor="middle" style="fill:var(--ink)">She: born about 1905,</text>
+   <text class="dt" x="306" y="1091" text-anchor="middle" style="fill:var(--ink)">probably died 1936</text>
+   <rect class="bx me" x="435" y="988" width="238" height="104" rx="8"/>
+   <text class="nm" x="554" y="1010" text-anchor="middle">Simcha Markuza</text>
+   <text class="dt" x="554" y="1027" text-anchor="middle" style="fill:var(--ink)">Born 21 April 1909, Tarczyn</text>
+   <text class="dt" x="554" y="1043" text-anchor="middle" style="fill:var(--ink)">To Canada 1930 · Samuel Marcus</text>
+   <text class="dt" x="554" y="1059" text-anchor="middle" style="fill:var(--ink)">Died 28 Feb 1983, Toronto</text>
+   <text class="dt" x="554" y="1075" text-anchor="middle" style="fill:var(--ink)">His wife: Esther Marcus</text>
+   <rect class="bx" x="689" y="988" width="161" height="72" rx="8"/>
+   <text class="nm" x="769.5" y="1010" text-anchor="middle">Chaim Pelta</text>
+   <text class="dt" x="769.5" y="1027" text-anchor="middle">Born 6 Feb 1908, Tarczyn</text>
+   <text class="dt" x="769.5" y="1043" text-anchor="middle">His fate is unknown</text>
+   <path class="s" d="M306 1108V1182M195 1202V1182H415V1202"/>
+   <rect class="bx" x="85" y="1202" width="220" height="88" rx="8"/>
+   <text class="nm" x="195" y="1224" text-anchor="middle">Simcha Markuza</text>
+   <text class="dt" x="195" y="1241" text-anchor="middle">Son of Yitzchak Meir and Devora</text>
+   <text class="dt" x="195" y="1257" text-anchor="middle">Born about 1926</text>
+   <text class="dt" x="195" y="1273" text-anchor="middle">Died young, aged 22 (1949)</text>
+   <rect class="bx" x="320" y="1202" width="190" height="56" rx="8"/>
+   <text class="nm" x="415" y="1224" text-anchor="middle">Chaim Markuza</text>
+   <text class="dt" x="415" y="1241" text-anchor="middle">Son of Yitzchak Meir</text>
+  </svg></div>
 <div class="folio">2</div>
 </div>
 </section>
@@ -1350,7 +1448,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 <h2>Contents</h2>
 <p class="lead">Yitzchak Meir Markuza came to the Land of Israel from Warsaw, probably in 1933. This booklet tells where he came from: the origin of the name, the places where the family lived, and what we found about his father Henoch, about him, about his first wife Devora and their son Simcha, and about his brother Simcha Bunim, who emigrated to Canada.</p>
 <div class="toc">
-<button data-go="1"><span class="n"></span><span><b>The family tree</b><br/><span>Henoch's branch at a glance</span></span><span class="pg">2</span></button>
+<button data-go="1"><span class="n"></span><span><b>The family tree</b><br/><span>All the generations, with the brothers and sisters</span></span><span class="pg">2</span></button>
 <button data-go="3"><span class="n">1</span><span><b>The name Markuza</b><br/><span>What it means, when it was formed, and where Markuza families lived in Poland</span></span><span class="pg">4</span></button>
 <button data-go="6"><span class="n">2</span><span><b>Tarczyn and Warsaw</b><br/><span>The town of the mother's family and the city of the father's family</span></span><span class="pg">7</span></button>
 <button data-go="8"><span class="n">3</span><span><b>The earlier generations</b><br/><span>An overview, then a page for each generation: Henoch's parents, Pelta and Sarah, Mordechai Shaya and Sheindla</span></span><span class="pg">9</span></button>
@@ -1677,7 +1775,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <figure><img alt="List of residents of Warsaw 1854, Pelta Markuz, house 2650a" height="555" loading="lazy" src="img/en/pelta-1854-ann.jpg" tabindex="0" width="1700"/><figcaption>Pelta in the list of residents, 1854, marked and translated. Source: <a href="https://polona.pl/item-view/c0a46e1e-a420-4bd6-a3d4-af1b2848610c?page=231">Polona</a>.</figcaption></figure>
   <h3 id="en-stone-paltiel">The gravestone of Chaim Paltiel, son of Mordechai <span class="tag p">Proven</span></h3>
   <p>Chaim Paltiel Markuza, son of Mordechai, is also buried at Okopowa. <span class="tag p">Proven</span> That he is Pelta himself, Henoch's grandfather, is <span class="tag c">Almost certain</span>: Pelta's father was also called Mordechai, and the gravestone of his son Mordechai Arie also says Paltiel. We found no date on the visible part of the stone, and the date is missing in the database too.</p>
-  <p><b>What the database team read on the stone:</b> the name itself was already below ground. The team wrote to us in December 2026 that they dug about 30 cm, read the father's name, Mordechai, and confirmed the surname. So these details come from reading the stone itself. <span class="tag p">Proven</span> The reading is the team's, and we have no photo of this part. The date of death may also be deeper down. Digging further than that is allowed only as part of paid professional conservation, supervised by the Rabbinical Commission for Jewish Cemeteries.</p>
+  <p><b>What the database team read on the stone:</b> the name itself was already below ground. The team wrote to us in December 2026 that they dug about 30 cm, read the father's name, Mordechai, and confirmed the surname. So these details come from reading the stone itself. <span class="tag p">Proven</span> The reading is the team's, and we have no photo of this part.</p>
   <figure><img alt="Gravestone of Chaim Paltiel Markuza, Okopowa, Warsaw" height="761" loading="lazy" src="img/en/stone-paltiel-ann.jpg" tabindex="0" width="1700"/><figcaption>The gravestone of Chaim Paltiel Markuza, marked and explained. The photo belongs to the <a href="https://cemetery.jewish.org.pl/">Database of Jewish Cemeteries in Poland</a> and appears here with their permission, for non-commercial use.</figcaption></figure>
   <p><b>Here too the name is hidden in an acrostic: Paltiel.</b> <span class="tag s">Strong hypothesis</span> Each line is made of two halves. The first letters of the halves in lines 2 to 4 are <bdi lang="he">פ</bdi>, <bdi lang="he">ל</bdi>, <bdi lang="he">ט</bdi>, <bdi lang="he">י</bdi>, <bdi lang="he">א</bdi>, <bdi lang="he">ל</bdi>, and this is the name listed in the database. We asked the database team about the acrostic, and they answered that the custom is surprisingly common at Okopowa. On the custom see <a href="#en-acrostic">page 10</a>.</p>
   <p><b>The small lines:</b> beside each of these letters a small slanted line is carved, probably to show the reader which letters to join. This is our own impression of the stone, and we found no source that describes such marking. We asked the database team about this too, and their answer did not refer to the lines. There are similar lines in line 1 as well, beside <bdi lang="he">א</bdi> and <bdi lang="he">צ</bdi>. This line is probably only an opening, and the name begins in line 2. It is also possible that the letters hint at "<bdi lang="he">איש צדיק</bdi>" (a righteous man): this is one of the 12 meanings of <bdi lang="he">א"צ</bdi> in <a href="https://benyehuda.org/read/37578">Abraham Isaac Stern's book of abbreviations, 1926</a>, but we have not found that it is an accepted abbreviation on gravestones. <span class="tag h">Hypothesis</span> Line 5 also has lines, and we do not yet know what the letters there mean.</p>
@@ -1703,6 +1801,8 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <figure><img alt="Birth record of Ides Markus, Warsaw 1865" height="691" loading="lazy" src="img/en/birth-1865-ides-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Ides, Warsaw 1865, record 249, marked and translated. Source: Skanoteka, Polish Genealogical Society.</figcaption></figure>
   <figure><img alt="Birth record of Nachuma Markus, born 1862, registered 1865" height="762" loading="lazy" src="img/en/birth-1862-nachuma-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Nachuma, Ides's sister. She was born in 1862 and registered on the same day as Ides, record 248. Source: Skanoteka, Polish Genealogical Society.</figcaption></figure>
   <figure><img alt="Birth record of Baruch Feivel Markuza, Warsaw 1880" height="870" loading="lazy" src="img/en/birth-1880-boruch-ann.jpg" tabindex="0" width="1700"/><figcaption>Birth record of Baruch Feivel, Warsaw 1880, district X, record 56, marked and translated. Source: szukajwarchiwach, collection 72/200, unit 151.</figcaption></figure>
+  <h3 id="en-rivka-1871">1871: Rivka, probably another daughter of Pelta <span class="tag h">Index only</span></h3>
+  <p>The JRI-Poland index also lists Rivka, a daughter of Pelta (birth record 116, Warsaw 1871). For the mother it gives Fajwel and not Apelblat, so it is not clear whether she too was Sarah's daughter. In the 1847 record of Mordechai Lewek the mother is also "z Fajwlów". We have not seen Rivka's record, so there is no picture here.</p>
   <h3 id="en-uncle-1868">1895: Yitzchak Meir Markus, a son of Pelta and Sarah <span class="tag p">Proven</span></h3>
   <div class="note"><b>Not to be confused:</b> this is <b>not</b> our Yitzchak Meir Markuza, the great-grandfather, who was born in 1904 (<a href="#en-yitzchak-meir">page 17</a>). They are two different people with the same first names, about 35 years apart.</div>
   <p>In a marriage record from Warsaw, 1895, the groom is Yitzchak Meir Markus (Icyk Majer Markus), a shop assistant. He was born in Warsaw on 2 November 1868, and married Łaja Linde. His parents are Pelta and Sarah née Apelblat, and he lived in house 1312b on Ordynacka Street. <span class="tag p">Proven</span> These are the same parents and the same house as in the records of 1865 and 1880.</p>
@@ -1743,6 +1843,9 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
   <h3>April 1836: the son Herszek dies, and Mordechai Shaya signs in his own hand <span class="tag p">Proven</span></h3>
   <p>Herszek, son of Mordechai Shaya and Sheindla, died at the age of three. The father came to register the death and signed himself "markuza Mordka Szaie", in Latin letters. This is the earliest signature of a member of the Markuza family that we have found. The wife's name and the occupation are the same as in the 1830 record, so this is the same man.</p>
   <figure><img alt="Death record of Herszek Markuza, 1836, with the signature of his father Mordechai Shaya" height="809" loading="lazy" src="img/en/herszek-1836-ann.jpg" tabindex="0" width="1700"/><figcaption>Death record of Herszek, Warsaw 1836, record 177, marked and translated. Source: <a href="https://skanoteka.genealodzy.pl/index.php?op=pg&amp;id=1016&amp;sy=1836a&amp;kt=3&amp;plik=172-177.jpg">Skanoteka</a>.</figcaption></figure>
+  <h3 id="en-index-children">More children of Mordechai Shaya and Sheindla <span class="tag h">Index only</span></h3>
+  <p>The JRI-Poland index lists more children of theirs. We have not seen the records themselves, so there is no picture here:</p>
+  <ul><li><b>Hil Yosel</b> (Hil Josel): born 4 July 1824, died a baby in 1825. The grandfather field says Lajb, and it is not clear whose father he was, so the link is less certain.</li><li><b>Chaya Tema</b> (Chaia Tema): born 14 February 1832. The index gives the surname as Markuzer.</li><li><b>Hetzke</b>: born 20 October 1833. This is probably Herszek, who died in April 1836 and was recorded as aged three, so he does not appear separately in the tree. <span class="tag h">Hypothesis</span></li></ul>
   <h3>July 1836: Mordechai Shaya loses an identity booklet <span class="tag p">Proven</span></h3>
   <p>Three months later the Warsaw municipality announced in the newspaper that Mordechai Shaya Markuza had lost his identity booklet. The full name and the house number, 2137, are the same as in the death record.</p>
   <figure><img alt="Notice of the Warsaw municipality about Mordechai Shaya Markuza, 1836" height="905" loading="lazy" src="img/en/gazeta-1836-ann.jpg" tabindex="0" width="1700"/><figcaption>The notice in the newspaper, 1 August 1836, marked and translated. Source: <a href="https://polona.pl/item-view/3127593e-7808-413b-9136-b685ed101c92?page=3">Polona</a>.</figcaption></figure>
@@ -1779,6 +1882,10 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 </ul>
 <figure><img alt="Marriage record of Avraham Moshe Racimor and Bracha Alfus, Opoczno 1878" height="657" loading="lazy" src="img/en/marriage-1878-ann.jpg" tabindex="0" width="1700"/><figcaption>Marriage record of Avraham Moshe and Bracha, Opoczno 1878, record 24, marked and translated. Source: <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042966">szukajwarchiwach</a>, collection 48/332, unit 27.</figcaption></figure>
 <p>The dates of 1878 and 1880 are given as written in the records, which do not say which calendar they use.</p>
+  <h3 id="en-racimor-daughters">Chaya Perl's sisters <span class="tag p">Proven</span></h3>
+  <p>We found six daughters of Avraham Moshe and Bracha: Chaya Perl, the eldest of them, and five sisters. We read the birth records of all of them in scans, and in every one the mother is Bracha née Alfus:</p>
+  <ul><li><b>Yocheved:</b> born in 1883, Opoczno (record 30/1883).</li><li><b>Tzipora Gitla:</b> born in 1887, Tarczyn (record 16/1887).</li><li><b>Sarah:</b> born in 1888, registered in Tarczyn in 1895 (record 46/1895).</li><li><b>Shprintza:</b> born in 1891, registered in Tarczyn in 1892 (record 3/1892).</li><li><b>Chana:</b> born in 1902, Tarczyn (record 18/1902).</li></ul>
+  <p>In the books and indexes we checked for Opoczno and Tarczyn we found no other daughter. Not every year and town was checked.</p>
 <div class="folio">13</div>
 </div>
 </section>
@@ -1816,15 +1923,13 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 </ul>
 <figure><img alt="Birth record 140, Warsaw district VI, 1902: Henoch Markuza's daughter" data-full="img/birth-1901-ginda.jpg" height="973" loading="lazy" src="img/en/birth-1901-ginda-ann.jpg" tabindex="0" width="1700"/><figcaption>Ginda Machla's birth record, Warsaw 1902, record 140, marked and translated. Click to open the scan. Source: szukajwarchiwach, collection 72/200.</figcaption></figure>
 <figure><img alt="Record 139, Warsaw 1902, Henoch Markuza as a witness" data-full="img/witness-1902-139.jpg" height="616" loading="lazy" src="img/en/witness-1902-139-ann.jpg" tabindex="0" width="1700"/><figcaption>Record 139, Warsaw 1902: Henoch as a witness that same morning, marked and translated. <span class="tag p">Proven</span></figcaption></figure>
-<div class="note"><b>Perhaps another relative, but the link is weak:</b> six days later, in record 146, David was registered, son of Mordka Zalman Lifshitz and his wife "Putsa(?) <b>née Markus</b>", aged 36. <span class="tag p">Proven</span> One of the witnesses was the house manager of house 1147, where Henoch lived. Our family too was sometimes registered as Markus, but it was a common name. That she is a relative of Henoch is only <span class="tag h">Hypothesis</span></div>
-<figure><img alt="Record 146, Warsaw 1902, a mother née Markus" data-full="img/birth-1902-146.jpg" height="754" loading="lazy" src="img/en/birth-1902-146-ann.jpg" tabindex="0" width="1700"/><figcaption>Record 146, Warsaw 1902: a mother "née Markus", marked and translated.</figcaption></figure>
 <h3 id="en-birth-1908">Chaim Pelta, born 6 February 1908 <span class="tag p">Proven</span></h3>
 <ul>
 <li><b>The record:</b> number 2 in the birth register of Tarczyn, 1908. He was born on 24 January in the Russian calendar, which is 6 February 1908, at five in the morning.</li>
 <li><b>The father:</b> "Henoch Markuza, merchant, aged 27, living in Tarczyn". <b>The mother:</b> Chaya Perla née Racimor, aged 27.</li>
 <li><b>A note in the record:</b> "the declarant said that he cannot read or write", meaning in Russian, and therefore did not sign. In 1904 Henoch signed himself, so this probably refers to writing in Russian.</li>
 <li><b>The witnesses:</b> Avraham Levin and Chaim Yosek Samelson, the community's beadles.</li>
-<li><b>What is known about him:</b> a son the family had not known about. He has no death record in Tarczyn in 1908–1913, and no other document about him was found.</li>
+<li><b>What is known about him:</b> a son the family had not known about. We found no death record for him, neither in Tarczyn nor in the databases for Warsaw, and no other document about him.</li>
 </ul>
 <figure><img alt="Birth record of Chaim Pelta Markuza, Tarczyn 1908" height="1187" loading="lazy" src="img/en/birth-1908-chaim.jpg" tabindex="0" width="1700"/><figcaption>Chaim Pelta's birth record, Tarczyn 1908, record 2, marked and translated. Source: Skanoteka, collection 1400 (Tarczyn).</figcaption></figure>
 <div class="note"><b>The name Pelta:</b> this is the name of Henoch's grandfather, Pelta Markuza (see "Henoch's parents"). By Ashkenazi custom a child is named after a relative who has died, so the name also supports this link. <span class="tag c">Almost certain</span></div>
@@ -1990,7 +2095,7 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 <p>In May 1939 the newspaper "HaMashkif" wrote about the textile exhibition of the Land of Israel. Its list of sewing factories includes: "Sriga" (knitting): Y. M. Markuza. <span class="tag p">Proven</span> According to the family, "Y. M. Markuza" was the name of Yitzchak Meir's firm. <span class="tag s">Confirmed by family</span> He signed his passport with initials too: "I. M. Markuze".</p>
 <figure><img alt="The factory Sriga, Y. M. Markuza, in the newspaper HaMashkif, 23 May 1939, marked and translated" height="606" loading="lazy" src="img/en/sriga-1939-ann.jpg" tabindex="0" width="1700"/><figcaption><a href="https://www.nli.org.il/en/newspapers/hmf/1939/05/23/01/article/42/">HaMashkif, 23 May 1939, page 6</a>, marked and translated. Source: newspaper collection, National Library of Israel.</figcaption></figure>
 <h3 id="en-voters">1944 and 1947: Yitzchak Meir and Malka in Tel Aviv <span class="tag p">Proven</span></h3>
-<p>Yitzchak Meir is listed in two voters' registers of Tel Aviv, and the 1944 one says explicitly "Yitzchak son of Hanoch". The next line lists Malka daughter of Chaim, his second wife. <span class="tag s">Confirmed by family</span> The address is written "N.B. 16", that is 16 Nachalat Binyamin, the street of the factory. The ages in the registers are not exact. In 1971 a newspaper wrote that Yitzchak Meir was one of the veteran Ger Hasidim (<a href="#en-ger-1971">page 21</a>).</p>
+<p>Yitzchak Meir is listed in two voters' registers of Tel Aviv, and the 1944 one says explicitly "Yitzchak son of Hanoch". The next line lists Malka daughter of Chaim, his second wife and the mother of Chaim Markuza, our grandfather. <span class="tag s">Confirmed by family</span> The address is written "N.B. 16", that is 16 Nachalat Binyamin, the street of the factory. The ages in the registers are not exact. In 1971 a newspaper wrote that Yitzchak Meir was one of the veteran Ger Hasidim (<a href="#en-ger-1971">page 21</a>).</p>
 <figure><img alt="Yitzchak Meir and Malka Markuza in the voters' registers of Tel Aviv, 1944 and 1947" height="538" loading="lazy" src="img/en/voters-1944-1947-ann.jpg" tabindex="0" width="1700"/><figcaption>The voters' registers of Tel Aviv, 1944 and 1947, marked and translated. Source: Tel Aviv-Yafo Archive, via IGRA.</figcaption></figure>
 <h3 id="en-simcha-son">Simcha, the son of Yitzchak Meir and Devora</h3>
 <p>According to the family, Simcha died in 1949. <span class="tag s">Family testimony</span> In April 1949 two newspapers wrote about a Simcha Markuza. <span class="tag p">Proven</span> "HaTzofe" wrote about him seven days after his death: he was the son of a Hasidic family, commander of a youth battalion and a counsellor in "Bnei Akiva", and he left manuscripts behind. He was only 22.</p>
@@ -2100,7 +2205,6 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 <tr><td>Estera Fajgla, record 42, among eight Trembecki children registered in a row, records 38–45<br><small>Birth index of Chmielnik, 1914 (JRI-Poland)</small></td><td>Probably Esther and her brothers and sisters, registered late and together. <span class="tag s">Strong hypothesis</span> The index gives no date of birth, so Esther's age stays open. One of the children is Abram, who may be the Abie Trumbetzky who lived in the same house as Simcha in 1931 (<a href="#en-abie">page 19</a>). <span class="tag h">Hypothesis</span></td></tr>
 <tr><td>Trembecki Berek, number 407 in the list of people exempt from paying the community fee<br><small><a href="https://swietokrzyskisztetl.pl/asp/apel-poleglych,155">Świętokrzyski Sztetl</a>, a website about the Jews of the region</small></td><td>According to the website, the people on the list were exempt because of poverty. This fits the story that Esther went out to work in another home, but does not prove it. The website gives the list as a typed copy, without a source or a year, and we found no scan of the document. It is probably from 1933: <a href="https://www.swietokrzyskisztetl.pl/asp/chmielnik,36,,1">another page of the website</a> describes the payments of that year, and the sums and the number of exempt people match. <span class="tag s">Strong hypothesis</span></td></tr>
 <tr><td>Berek Trombecki, murdered in Chmielnik on 5 September 1939<br><small><a href="https://collections.yadvashem.org/en/names/10654325">Yad Vashem, 10654325</a></small></td><td>Probably Esther's father. <span class="tag s">Strong hypothesis</span> No age or parents are given.</td></tr>
-<tr><td>Berl Trombetzky of Chmielnik, married, murdered on 6 October 1942<br><small><a href="https://collections.yadvashem.org/en/names/10878598">Yad Vashem, 10878598</a></small></td><td>It is not known whether this is the same man. The dates contradict each other.</td></tr>
 <tr><td>Gerszon Jankiel Trembacki, born 1901, was in the Łódź ghetto, and was probably murdered<br><small><a href="https://collections.yadvashem.org/en/names/4656155">Yad Vashem, 4656155</a></small></td><td>Probably Esther's brother: the same double name is listed beside hers in the 1914 index. <span class="tag s">Strong hypothesis</span></td></tr>
 </tbody></table></div>
 <h3>1936: Esther Marcus is naturalized <span class="tag h">Hypothesis</span></h3>
@@ -2175,23 +2279,19 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 <li><b>"<bdi lang="he">מארקוזע און אייזענבערג</bdi>" (Markuze and Eisenberg), 1937–1938:</b> the entry in the trade register should show whether this was Henoch. We requested it on 18 December 2026.</li>
 <li><b>Simcha's passport, Warsaw 1930:</b> we asked the archive to check whether a record of it survives.</li>
 </ol>
-<h3>The cemetery database has answered, and the date is still missing</h3>
-<ol start="6">
-<li><b>When did Chaim Paltiel, son of Mordechai, die?</b> (Okopowa cemetery, 51/4/45, page 11): according to the neighbouring graves he probably died between 1905 and 1908. The database team answered that they do not have the full text of the inscription. They dug about 30 cm, read the father's name and confirmed the surname. <span class="tag p">Proven</span> The date may be deeper in the ground, but digging further is allowed only as part of paid professional conservation, supervised by the Rabbinical Commission for Jewish Cemeteries. We received no answer about the small lines beside the letters.</li>
-</ol>
 <h3>Awaiting an answer from the State Archive in Warsaw, Grodzisk branch</h3>
-<ol start="7">
+<ol start="6">
 <li><b>The annexes to the marriage of Henoch and Chaya Perl:</b> Tarczyn, 1899, record 13 (<a href="#en-wedding-1899">page 13</a>). On 24 December 2026 we asked whether the annexes survive, and whether they contain Henoch's birth record or another document about his parents. Such a document may finally settle that the Mordechai of the gravestone is Henoch's father.</li>
 </ol>
 <h3>Questions that the documents we have do not settle</h3>
-<ol start="8">
+<ol start="7">
 <li><b>Was Yaakov Shulim Markuza (1865–1935) Henoch's brother?</b> The mother's name and maiden name fit Henoch's mother. But the father is listed as "Mordka Majer Koze", aged 22, in the house where Daniel Markuza had lived earlier, so this may be a different Mordechai, Daniel's son (<a href="#en-yaakov">page 10</a>). <span class="tag h">Hypothesis</span></li>
 <li><b>Where did Yaakov die, and who were his two sons in America?</b> In the notice from 1935 the name of the place is blurred, and only the first letter, <bdi lang="he">מ</bdi> (M), is clear. The sons' names are not written, and the family had not heard of them.</li>
 <li><b>Who was "Ch. Markuze" of the Ger study house, 1930?</b> Probably Henoch, but only the first letter is written. The other possibility we know of is his son Chaim Pelta, who was then 22 (page 15). <span class="tag s">Strong hypothesis</span></li>
 <li><b>Was Daniel Markuza Pelta's brother?</b> Both had a father named Mordechai, but in those years there was another Mordechai Markuza in Warsaw (page 12). <span class="tag h">Hypothesis</span></li>
 </ol>
 <h3>We searched and did not find</h3>
-<ol start="12">
+<ol start="11">
 <li><b>The page with Pelta's birth record:</b> Warsaw, 1830, record 3. The page is missing from the scans, and we have only the line in the index (<a href="#en-birth-1820">page 12</a>). If it is found, the link between Mordechai Shaya and Pelta will be proven.</li>
 <li><b>Henoch's birth:</b> Warsaw, about 1878–1881. According to JRI-Poland, their index now covers the surviving records from 1864–1904. We searched it for both Markuze and Markus, and Henoch was not found. His volume may not have survived, but this is not proven. We have not read the books themselves page by page.</li>
 <li><b>The marriage of Mordechai Lewek and Hinda Machla</b> (probably no later than 1866): the record would show whether her maiden name was Goldfeld or Szydłower. It does not appear in the name indexes we checked. Some of the books have no index, and those we have not read.</li>
@@ -2200,7 +2300,6 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 <li><b>What became of Henoch and Chaya Perl?</b> We found no certain record of them after 1930. No death record for Henoch was found either (USC answer, 21 December 2026).</li>
 <li><b>What became of Chaim Pelta?</b> After the birth record of 1908 there is no record of him in the databases we checked. He may be the brother mentioned in the family story of Esther and Simcha, and then he was still alive in the mid-1920s (<a href="#en-love">page 20</a>). <span class="tag h">Hypothesis</span> If he perished in the Holocaust, a Page of Testimony can be filled in for him at Yad Vashem.</li>
 <li><b>What became of the daughter Ginda Machla (1901)?</b> Unknown. The death registers of district VI for 1901–1905 are not scanned online.</li>
-<li><b>Was the mother "née Markus" in record 146 (1902) a relative of Henoch?</b> No document shows a link between them, and Markus was a common name.</li>
 </ol>
 <p><b>The newspaper search, completed on 24 December 2026:</b> we searched for everyone who carried the surname, not only Henoch. No new mention of Henoch was found. From our branch one new thing was found, the death notice of Yaakov Shulim, who is perhaps his brother.</p>
 <ul>
@@ -2211,16 +2310,16 @@ ul,ol{padding-inline-start:22px;margin:0 0 14px}li{margin-bottom:6px}
 </ul>
 <p><b>What the search may miss:</b> the press was not checked in full. A name that was read with more than one or two wrong letters, or a line that was not captured, will not be found. Of the donor lists of 1930 we found only two, 33 and 34, and Ch. Markuze appears only in 33.</p>
 <h3>Not checked</h3>
-<ol start="21">
+<ol start="19">
 <li><b>Simcha's naturalization file in Canada</b> (probably certificate 141774 A, in the name of Samuel Marcus): the Canadian archive has no copies of the files themselves, and they are held by the Canadian immigration department (IRCC). Both surnames may be written in it. The file was not ordered.</li>
 </ol>
-<p><b>Archives that have already answered:</b> the Jewish Historical Institute (ŻIH) answered on 11 December 2026 that it has no material on the family. The Grodzisk archive answered on 3 December 2026 that the population registers of Tarczyn from before 1947 have not survived. The team of the Database of Jewish Cemeteries answered in December 2026 about the gravestone of Chaim Paltiel (item 6).</p>
+<p><b>Archives that have already answered:</b> the Jewish Historical Institute (ŻIH) answered on 11 December 2026 that it has no material on the family. The Grodzisk archive answered on 3 December 2026 that the population registers of Tarczyn from before 1947 have not survived. The team of the Database of Jewish Cemeteries answered in December 2026 about the gravestone of Chaim Paltiel (<a href="#en-stone-paltiel">page 11</a>).</p>
 <h3>Main sources</h3>
 <div class="scroll"><table>
 <thead><tr><th>Source</th><th>What it contains</th></tr></thead>
 <tbody>
 <tr><td><a href="https://skanoteka.genealodzy.pl/id1124">Skanoteka, registers of the Jewish community of Tarczyn</a></td><td>The 1899 marriage, births 1900, 1904, 1908 and 1909, death 1900, the Racimor family</td></tr>
-<tr><td>szukajwarchiwach: registers of the Jewish community of Opoczno, collection 48/332, <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042966">unit 27</a> (1878, record 24) and <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042968">unit 29</a> (1880, record 57)</td><td>The marriage of Avraham Moshe Racimor and Bracha Alfus, the birth of Chaya Perl</td></tr>
+<tr><td>szukajwarchiwach: registers of the Jewish community of Opoczno, collection 48/332, <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042966">unit 27</a> (1878, record 24), <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042968">unit 29</a> (1880, record 57) and <a href="https://www.szukajwarchiwach.gov.pl/jednostka/-/jednostka/10042972">the 1883 book</a> (record 30)</td><td>The marriage of Avraham Moshe Racimor and Bracha Alfus, the births of Chaya Perl and her sister Yocheved</td></tr>
 <tr><td><a href="https://recherche-collection-search.bac-lac.gc.ca/eng/Home/Record?app=paslisandborent&amp;IdNumber=5819197">Library and Archives Canada, passenger lists, item 5819197</a></td><td>Simcha Markuza arrives in Quebec, 1930</td></tr>
 <tr><td>FamilySearch, film 008399606, image 143</td><td>Simcha's original passenger list</td></tr>
 <tr><td><a href="https://www.findagrave.com/memorial/287559092/samuel-marcus">Find a Grave, 287559092</a></td><td>The gravestone of Simcha (Samuel Marcus) and Esther, Toronto</td></tr>
@@ -2320,8 +2419,8 @@ document.addEventListener('keydown',e=>{
  if(e.key==='ArrowLeft'){e.preventDefault();go(cur+d);}
  else if(e.key==='ArrowRight'){e.preventDefault();go(cur-d);}
 });
-// on narrow screens open the tree centred on Yitzchak Meir
-const centre=()=>{const tb=L[lang].tree,me=tb.querySelector('.bx.me');const a=tb.getBoundingClientRect(),m=me.getBoundingClientRect();tb.scrollLeft+=(m.left+m.width/2)-(a.left+a.width/2);};
+// on narrow screens open the tree centred on the direct line
+const centre=()=>{const tb=L[lang].tree,me=tb.querySelector('.bx.ctr');const a=tb.getBoundingClientRect(),m=me.getBoundingClientRect();tb.scrollLeft+=(m.left+m.width/2)-(a.left+a.width/2);};
 addEventListener('resize',centre);
 // language switch: same page in the other language
 const setLang=(k,save)=>{
